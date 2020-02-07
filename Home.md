@@ -21,7 +21,9 @@ If this is the first time you are installing the UI, i.e. you are not updating i
 
 # Configuration
 
-1. To configure the UI, open a text editor window in Blender, and open the mustard_ui.py (click on the book icon in the center of the upper part of the interface). Find the first lines and enter your model informations. You might also want to disable the options you wouldn't like to see in the UI or are not available in your UI. The options are
+To configure the UI:
+
+Open a text editor window in Blender, and open the mustard_ui.py (click on the book icon in the center of the upper part of the interface). Find the first lines and enter your model informations. You might also want to disable the options you wouldn't like to see in the UI or are not available in your UI. The options are
 * _Model name_: pretty self-explanatory. Be sure to insert the correct name!
 * _Model version_: if you use a versioning system for your model, you can put it here. If you don't, leave it blank and it won't be showed in the Information tab
 * _List of the body materials_: in this list you should insert all the materials of the nude body. The UI will use only these to set the subsurface scattering and the translucency effects.
@@ -31,4 +33,5 @@ If this is the first time you are installing the UI, i.e. you are not updating i
 * _List of the options_: with these, you can choose which options to show in the UI. **Note**: enable only the options which are available on your model.
 * _List of links_: if you have social network accounts, you can put their link here. This wil be shown in the Link tab.
 
-2. 
+***
+

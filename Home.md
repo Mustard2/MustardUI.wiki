@@ -51,8 +51,10 @@ Before running the script, you **must** rename the objects of your model in the 
 * If you want to enable the translucency effect slider, be sure to have it set as in the screenshot. Add the yellow nodes and the red one, and change the name of the red one as "Translucency Hue Saturation Value".
 ![](https://i.imgur.com/Ae1IhGY.png)
 * For the Smooth correction modifier, there's no need to rename anything, as the UI will find all the Smooth Correction modifier automatically.
-* The single outfit should be in a collection named as "model_name + ' ' + outfit_name", where the outfit name should be the same you put in the outfit list you wrote in the previous configuration step. The parts of the outfit should be put inside the collection and named as the collection with the addition of " ' - ' + outfit_part_name". The same name structure can be used fpr Armature. For instance, if the model name is Honoka and the outfit name id School, the structure should be like
+* The single outfit should be in a collection named as "model_name + ' ' + outfit_name", where the outfit name should be the same you put in the outfit list you wrote in the previous configuration step. The parts of the outfit should be put inside the collection and named as the collection with the addition of " ' - ' + outfit_part_name". The same name structure can be used for Armatures. For instance, if the model name is Honoka and the outfit name id School, the structure should be like
 ![](https://i.imgur.com/P8gAHMt.png)
+* The outfits materials should be renamed as "model_name + ' ' + outfit_name + ' ' + something_else". Remember that the outfit name should be the same you put in the outfit list you wrote in the previous configuration step.
+![](https://i.imgur.com/29BUk6A.png)
 * Similarly for the hair. Be careful about the Armature name which should not contain a '-'.
 ![](https://i.imgur.com/7gQ2sWc.png)
 * To enable the color slider for different textures of the outfits part, use the node available on [Open3DLab](https://open3dlab.com/project/573/). Implement it as in the screenshot and rename it with "Texture Selector" inside the name. You should do this for very material of the outfit, and for every outfit which should have the slider. For instance

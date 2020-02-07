@@ -27,7 +27,7 @@ To configure the UI:
 
 Open a text editor window in Blender, and open the mustard_ui.py (click on the book icon in the center of the upper part of the interface). Find the first lines and enter your model informations. You might also want to disable the options you wouldn't like to see in the UI or are not available in your UI.
 
-![](blob:https://mega.nz/47aeae90-8dcf-4734-9df8-415b3cd3db74)
+![](https://i.imgur.com/DySl56l.png)
 
 The options are
 * _Model name_: pretty self-explanatory. Be sure to insert the correct name!

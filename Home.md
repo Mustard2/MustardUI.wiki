@@ -9,3 +9,5 @@ All the features here mentioned needs you to follow the configuration guide.
 * Automatic mask switcher
 * Customization options
 * Information tab
+
+Be sure to follow the [configuration guide](https://github.com/Mustard2/MustardUI/wiki/Installation-and-Configuration)!

@@ -42,5 +42,7 @@ The options are
 ***
 
 Before running the script, you **must** rename the objects of your model in the following way.
-* The body mesh name should be in the format "model_name + Body"
+* The body mesh name should be in the format "model_name + ' ' + Body". For instance, if the model name is "Honoka"
 ![](https://i.imgur.com/GGkqvX2.png)
+* The single outfit should be in a collection named as "model_name + ' ' + outfit_name", where the outfit name should be the same you put in the outfit list you wrote in the previous configuration step. The parts of the outfit should be put inside the collection and named as the collection with the addition of " ' - ' + outfit_part_name". For instance, if the model name is Honoka and the outfit name id School, the structure should be like
+![](https://i.imgur.com/OMgqXpE.png)

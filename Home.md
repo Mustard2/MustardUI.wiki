@@ -42,4 +42,5 @@ The options are
 ***
 
 Before running the script, you **must** rename the objects of your model in the following way.
-* The body mesh should be in the 
+* The body mesh name should be in the format "model_name + Body"
+![](https://i.imgur.com/GGkqvX2.png)

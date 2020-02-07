@@ -1,5 +1,7 @@
 This is the wiki of MustardUI. To take full advantage of the UI, please follow the instructions of this guide.
 
+![](https://i.imgur.com/O9JmEc6.png)
+
 # Features
 
 All the features here mentioned needs you to follow the configuration guide.

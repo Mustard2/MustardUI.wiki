@@ -44,9 +44,19 @@ The options are
 Before running the script, you **must** rename the objects of your model in the following way.
 * The body mesh name should be in the format "model_name + ' ' + Body". For instance, if the model name is "Honoka"
 ![](https://i.imgur.com/GGkqvX2.png)
+* Rename the body materials as "model_name + ' ' + ". The other materials can be left as they are. For instance Honoka has three Body materials: Torso, Face and Neck. Therefore
+![](https://i.imgur.com/1cIth8f.png)
+* If you want to enable the Subsurface Scattering slider, be sure that the main node (the one whose SSS value should be changed) is named exactly "Principled BSDF" (no "Principled BSDF.001" etc..).
+![](https://i.imgur.com/UOGYzlm.png)
+* If you want to enable the translucency effect slider, be sure to have it set as in the screenshot. Add the yellow nodes and the red one, and change the name of the red one as "Translucency Hue Saturation Value".
+![](https://i.imgur.com/Ae1IhGY.png)
+* For the Smooth correction modifier, there's no need to rename anything, as the UI will find all the Smooth Correction modifier automatically.
 * The single outfit should be in a collection named as "model_name + ' ' + outfit_name", where the outfit name should be the same you put in the outfit list you wrote in the previous configuration step. The parts of the outfit should be put inside the collection and named as the collection with the addition of " ' - ' + outfit_part_name". The same name structure can be used fpr Armature. For instance, if the model name is Honoka and the outfit name id School, the structure should be like
 ![](https://i.imgur.com/P8gAHMt.png)
 * Similarly for the hair. Be careful about the Armature name which should not contain a '-'.
 ![](https://i.imgur.com/7gQ2sWc.png)
-* If you want to enable the Subsurface Scattering slider, be sure that the main node (the one whose SSS value should be changed) is named exactly "Principled BSDF" (no "Principled BSDF.001" etc..).
-![](https://i.imgur.com/UOGYzlm.png)
+* To enable the color slider for different textures of the outfits part, use the node available on [Open3DLab](https://open3dlab.com/project/573/). Implement it as in the screenshot and rename it with "Texture Selector" inside the name. You should do this for very material of the outfit, and for every outfit which should have the slider. For instance
+![](https://i.imgur.com/OhhITvW.png)
+* To enable the tan and tan lines mechanics, add some values nodes to control your tan implementation and rename them as "model_name + ' ' + Tan" and "model_name + ' ' + Tan Lines". For instance
+![](https://i.imgur.com/ZUJM4uj.png)
+![](https://i.imgur.com/1wFBvgm.png)

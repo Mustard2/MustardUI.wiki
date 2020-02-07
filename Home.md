@@ -23,6 +23,8 @@ If this is the first time you are installing the UI, i.e. you are not updating i
 
 To configure the UI:
 
+***
+
 Open a text editor window in Blender, and open the mustard_ui.py (click on the book icon in the center of the upper part of the interface). Find the first lines and enter your model informations. You might also want to disable the options you wouldn't like to see in the UI or are not available in your UI. The options are
 * _Model name_: pretty self-explanatory. Be sure to insert the correct name!
 * _Model version_: if you use a versioning system for your model, you can put it here. If you don't, leave it blank and it won't be showed in the Information tab

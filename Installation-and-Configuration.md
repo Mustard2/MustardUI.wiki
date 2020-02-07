@@ -50,3 +50,9 @@ Before running the script, you **must** rename the objects of your model in the 
 * To enable the tan and tan lines mechanics, add some values nodes to control your tan implementation and rename them as "model_name + ' ' + Tan" and "model_name + ' ' + Tan Lines". For instance
 ![](https://i.imgur.com/ZUJM4uj.png)
 ![](https://i.imgur.com/1wFBvgm.png)
+
+***
+
+To start the UI, go back in the text editor (mustard_ui.py). If you want the UI to always open when you load the model, check Register as in the screenshot. Then press Start Script.
+![](https://i.imgur.com/OOCgdT8.png)
+If you set up everything correctly, the interface should look like in the screeshots on Homepage of this wiki. If not, the first thing you might check is if you renamed everything correctly. If you think it's a bug, open an issue in this repository.

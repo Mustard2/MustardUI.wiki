@@ -8,21 +8,22 @@ In this page you can find a tutorial on how to use the MustardUI. Most of the op
 
 This section of the UI is used to change the outfit rendered and some of their properties.
 
-![](https://i.imgur.com/PmDHCct.png)  ![](https://i.imgur.com/TF8hf2B.png)
+![](https://i.imgur.com/PmDHCct.png)
 
-# Outfit list
+### Outfit list
 
 In the first drop down-menu you can choose the outfit you would like to display on the character. After choosing that (obviously with the "Nude" option as an exception) a list of the outfit parts will appear. You can choose to enable/disable the single outfit parts clicking on the objects of the list.
 
-**Functionalities**
+**Note**: enabling/disabling outfit pieces will enable/disable them in both viewport and render mode.
+
+**Functionalities:**
+* Enabling/disabling outfit pieces will automatically enable/disable body masks (if available) to avoid clipping.
 * If more texture options are available, a color selector will be available.
 * Near every outfit piece there's also a lock icon (untoggled by default). Clicking on the lock you will "lock" the model, i.e. changing the outfit in the drop-down menu will not disable the locked outfit pieces. This can be useful if you want an outfit with some pieces from a different outfit. You can unlock the locked outfit pieces in the list of the model (clicking on the toggled lock) or in the list of the locked item that will appear under the main outfit pieces list (as you can see in the figure).
 
-**Notes:**
-* enabling/disabling outfit pieces will enable/disable them in both viewport and render mode.
-* enabling/disabling outfit pieces will also enable/disable body masks (if any is available)
+![](https://i.imgur.com/TF8hf2B.png)
 
-# Outfit global properties
+### Outfit global properties
 
 These outfit global properties affects the available oufits linked with the model. No other object will be changed by these properties. For instance, if you append external models to the scene, these will not be affected by these properties and you will have to enable/disable the modifiers manually in the mesh properties tab.
 

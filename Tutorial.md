@@ -49,8 +49,9 @@ In the first drop down-menu you can choose the outfit you would like to display 
 These outfit global properties affects the available oufits linked with the model. No other object will be changed by these properties. For instance, if you append external models to the scene, these will not be affected by these properties and you will have to enable/disable the modifiers manually in the mesh properties tab.
 
 The available global properties are
-* **Smooth Correction**: this modifier smooth the outfits mesh when they are posed. This can decrease the performance of the viewport, therefore if you experience viewport lag while posing, disable this. But remember to re-enable it before rendering, otherwise the outfit might clip with the body.
-* **Shrinkwrap**: this modifier ensures that the outfit is always outside the body mesh, i.e. it does not clip with the body. This can decrease the performance of the viewport, therefore if you experience viewport lag while posing, disable this. But remember to re-enable it before rendering, otherwise the outfit might clip with the body.
+* **Smooth Correction**: this modifier smooth the outfits mesh when they are posed. This can decrease the performance in the viewport, therefore if you experience viewport lag while posing, disable this. But remember to re-enable it before rendering, otherwise the outfit might clip with the body.
+* **Shrinkwrap**: this modifier ensures that the outfit is always outside the body mesh, i.e. it does not clip with the body. This can decrease the performance in the viewport, therefore if you experience viewport lag while posing, disable this. But remember to re-enable it before rendering, otherwise the outfit might clip with the body.
+* **Maks**: this option hide some body mesh as a way to prevent clipping. This can greatly decrease the performance in the viewport, therefore if you experience viewport lag while posing, disable this. But remember to re-enable it before rendering, otherwise the outfit might clip with the body.
 
 ## Optimization
 
@@ -61,6 +62,7 @@ To quickly optimize viewport performance with the UI:
 * disable the Smooth Correction in the Body properties, but remember to re-enable it before rendering!
 * disable the Smooth Correction in the Outfit global properties, but remember to re-enable it before rendering!
 * disable the Shrinkwrap in the Outfit global properties, but remember to re-enable it before rendering!
+* if the above does not work, also disable the Masks in the Outfit global properties, but remember to re-enable it before rendering!
 
 With these settings the performances should immediatly increase. You might experience some clipping between the body and the outfits, but this can be easily fixed re-enabling the properties above before rendering (or for quick previews).
 

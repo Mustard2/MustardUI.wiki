@@ -8,7 +8,7 @@ In this page you can find a tutorial on how to use the MustardUI. Most of the op
 
 In the first drop down-menu you can choose the outfit you would like to display on the character. After choosing that (obviously with the "Nude" option as an exception) a list of the outfit parts will appear. You can choose to enable/disable the single outfit parts clicking on the objects of the list.
 
-![](https://i.imgur.com/PmDHCct.png)![](https://i.imgur.com/TF8hf2B.png)
+![](https://i.imgur.com/PmDHCct.png)  ![](https://i.imgur.com/TF8hf2B.png)
 
 **Functionalities**
 * If more texture options are available, a color selector will be available.

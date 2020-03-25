@@ -1,6 +1,6 @@
 # Tutorial
 
-In this page you can find a tutorial on how to use the MustardUI. Most of the options are already self-explenatory. Also, hovering the mouse cursor over any option you can see more informations about what it does. In the following I will explain in more details how some of the properties/functionalities work.
+In this page you can find a tutorial on how to use the MustardUI. Most of the options are already self-explenatory. Also, hovering the mouse cursor over any option you can see more informations about what it does. In the following I will explain in more details how some of the properties/functionalities work. If you are interested in a quick guide on how to increase viewport performaces/ render times and you don't bother about the details, go to the end of this page in the Optimization section.
 
 ## Body Settings
 
@@ -40,3 +40,20 @@ These outfit global properties affects the available oufits linked with the mode
 The available global properties are
 * **Smooth Correction**: this modifier smooth the outfits mesh when they are posed. This can decrease the performance of the viewport, therefore if you experience viewport lag while posing, disable this. But remember to re-enable it before rendering, otherwise the outfit might clip with the body.
 * **Shrinkwrap**: this modifier ensures that the outfit is always outside the body mesh, i.e. it does not clip with the body. This can decrease the performance of the viewport, therefore if you experience viewport lag while posing, disable this. But remember to re-enable it before rendering, otherwise the outfit might clip with the body.
+
+## Optimization
+
+### Viewport
+
+To quickly optimize viewport performance with the UI:
+* disable the Subdivision Surface (Viewport).
+* disable the Smooth Correction in the Body properties, but remember to re-enable it before rendering!
+* disable the Smooth Correction in the Outfit global properties, but remember to re-enable it before rendering!
+* disable the Shrinkwrap in the Outfit global properties, but remember to re-enable it before rendering!
+
+With these settings the performances should immediatly increase. You might experience some clipping between the body and the outfits, but this can be easily fixed re-enabling the properties above before rendering (or for quick previews).
+
+### Render
+
+To quickly optimize render times with the UI:
+* disable the Subdivision Surface (Render) or, if the result is bad (you can check this enabling Subdivision Surface (Viewport) for a quick preview), decrease the Level number.

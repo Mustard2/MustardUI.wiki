@@ -1,5 +1,7 @@
 # Tutorial
 
+**Updated for version: 0.3.0**
+
 In this page you can find a tutorial on how to use the MustardUI. Most of the options are already self-explenatory. Also, hovering the mouse cursor over any option you can see more informations about what it does. In the following I will explain in more details how some of the properties/functionalities work. If you are interested in a quick guide on how to increase viewport performaces/ render times and you don't bother about the details, go to the end of this page in the Optimization section.
 
 ## Appending in another project

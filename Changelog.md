@@ -1,3 +1,34 @@
+# Changelog
+
+### 0.3.0 (25/03/2020)
+- added check for outfits list (outfit list will be shown only if there are outfits available)
+- added sudivision surface options for the body
+- added smooth corr, shrinkwrap modifier and masks switchers for the outfits
+- added debug mode (logs registered in the console)
+- added link to the UI tutorial
+- the UI now checks the value of the main options already stored in the model properties
+- small changes to tabs naming
+
+### 0.2.2 (22/03/2020)
+- fixed the UI wrongly raising an error for not installed rig_tools
+- fixed a Blender crash when switching outfits
+- fixed memory problem with WM context (switched to scene)
+
+### 0.2.1 (10/03/2020)
+- added wet skin modifier
+- now all the skin/modifiers are consistent in the node implementation (with value node)
+
+### 0.2.0 (24/02/2020)
+- added possibility to enable parts from different outfits
+- new blush and makeup sliders
+- initial implementation for maintenance tools
+- bug fixes
+
+### 0.1.3 (08/02/2020)
+- added extras
+- added link to GitHub repository of the UI
+- fixed masks behaviour
+
 ### 0.1.2 (07/02/2020)
 
 - full compatibility with masks

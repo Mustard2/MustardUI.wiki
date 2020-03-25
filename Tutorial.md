@@ -4,6 +4,12 @@ In this page you can find a tutorial on how to use the MustardUI. Most of the op
 
 ## Body Settings
 
+Some body properties, which affect only the body mesh, are available:
+* **Smooth Correction**: this modifier smooth the body mesh when you pose the model. This can decrease the performance of the viewport, therefore if you experience viewport lag while posing, disable this. But remember to re-enable it before rendering, otherwise the outfit might clip with the body.
+* **Subdivision Surface (Render and Viewport)**: the subdivision surface modifier subdivides the body mesh in order to smooth it. This will also affect the rendering of the shadows in Cycles, helping to mitigate bad effects like the "terminator problem" (blocky shadows). You can control the modifier in both render and viewport mode. While it's common to enable it in render mode, it's a waste of computational resources to add in viewport if not to make quick previews of the result. In fact, this modifier is really computationally expensive and can greatly decrease not only the performance in viewport, but also rendering times. Therefore I advise to enable it only during the final rendering. Also note that enavling the modifier for in viewport will freeze Blender for a while (depending on your PC specs, up to several minutes).
+In addition to the switcher, there's also the level slider. With a level = 0 you are actually disabling the subdivision modifier, and therefore you won't see any effect even if the modifier is enabled. You can increase the level, but consider that a bigger number of levels means an increased stress on your PC, and there's no guarantee that the result will be appreciable. In some cases, a bigger number of level might lead to worse results!
+Finally note that changing the level number with the viewport modifier enabled will require a recomputation, and therefore will freeze Blender during this.
+
 ## Outfits & Hair Settings
 
 This section of the UI is used to change the outfit rendered and some of their properties.
@@ -17,8 +23,8 @@ In the first drop down-menu you can choose the outfit you would like to display 
 **Note**: enabling/disabling outfit pieces will enable/disable them in both viewport and render mode.
 
 **Functionalities:**
-* Enabling/disabling outfit pieces will automatically enable/disable body masks (if available) to avoid clipping.
-* If more texture options are available, a color selector will be available.
+* Enabling/disabling outfit pieces will automatically enable/disable **body masks** (if available) to avoid clipping.
+* If more texture options are available, a **color selector** will be available.
 * Near every outfit piece there's also a lock icon (untoggled by default). Clicking on the lock you will "lock" the model, i.e. changing the outfit in the drop-down menu will not disable the locked outfit pieces. This can be useful if you want an outfit with some pieces from a different outfit. You can unlock the locked outfit pieces in the list of the model (clicking on the toggled lock) or in the list of the locked item that will appear under the main outfit pieces list (as you can see in the figure).
 
 ![](https://i.imgur.com/TF8hf2B.png)
@@ -28,5 +34,5 @@ In the first drop down-menu you can choose the outfit you would like to display 
 These outfit global properties affects the available oufits linked with the model. No other object will be changed by these properties. For instance, if you append external models to the scene, these will not be affected by these properties and you will have to enable/disable the modifiers manually in the mesh properties tab.
 
 The available global properties are
-* Smooth Correction: this modifier smooth the outfits mesh when they are posed. This can decrease the performance of the viewport, therefore if you experience viewport lag while posing, disable this. But remember to re-enable it before rendering, otherwise the outfit might clip with the body.
-* Shrinkwrap: this modifier ensures that the outfit is always outside the body mesh, i.e. it does not clip with the body. This can decrease the performance of the viewport, therefore if you experience viewport lag while posing, disable this. But remember to re-enable it before rendering, otherwise the outfit might clip with the body.
+* **Smooth Correction**: this modifier smooth the outfits mesh when they are posed. This can decrease the performance of the viewport, therefore if you experience viewport lag while posing, disable this. But remember to re-enable it before rendering, otherwise the outfit might clip with the body.
+* **Shrinkwrap**: this modifier ensures that the outfit is always outside the body mesh, i.e. it does not clip with the body. This can decrease the performance of the viewport, therefore if you experience viewport lag while posing, disable this. But remember to re-enable it before rendering, otherwise the outfit might clip with the body.

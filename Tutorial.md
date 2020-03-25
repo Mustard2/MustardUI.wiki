@@ -2,6 +2,10 @@
 
 In this page you can find a tutorial on how to use the MustardUI. Most of the options are already self-explenatory. Also, hovering the mouse cursor over any option you can see more informations about what it does. In the following I will explain in more details how some of the properties/functionalities work. If you are interested in a quick guide on how to increase viewport performaces/ render times and you don't bother about the details, go to the end of this page in the Optimization section.
 
+## Appending in another project
+
+If you are appending a model with the MusardUI and you want to have it also in the new project, you should append also the UI script. To do this, firstly append the model (all the collections with the name of the character if you want all the outfits) and then append also the mustard_ui.py file, which is in the Text folder of the .blend file while appending. After that, open a Text editor in Blender, open mustard_ui.py, check Register and then hit Run Script.
+
 ## Body Settings
 
 Some body properties, which affect only the body mesh, are available:

@@ -6,6 +6,8 @@ In this page you can find a tutorial on how to use the MustardUI. Most of the op
 
 If you are appending a model with the MusardUI and you want to have it also in the new project, you should append also the UI script. To do this, firstly append the model (all the collections with the name of the character if you want all the outfits) and then append also the mustard_ui.py file, which is in the Text folder of the .blend file while appending. After that, open a Text editor in Blender, open mustard_ui.py, check Register and then hit Run Script.
 
+![](https://i.imgur.com/OOCgdT8.png)
+
 ## Body Settings
 
 Some body properties, which affect only the body mesh, are available:

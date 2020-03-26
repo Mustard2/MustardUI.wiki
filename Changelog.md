@@ -1,5 +1,8 @@
 # Changelog
 
+### 0.3.1 (26/03/2020)
+- fixed error that might occur during model and script appending
+
 ### 0.3.0 (25/03/2020)
 - added check for outfits list (outfit list will be shown only if there are outfits available)
 - added sudivision surface options for the body

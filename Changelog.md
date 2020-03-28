@@ -1,5 +1,11 @@
 # Changelog
 
+### 0.3.2 (26/03/2020)
+- added scratches and dirt sliders
+- now also hair masks can be toggled on/off by the outfit choice
+- fixed tanlines check
+- fixed hair property context
+
 ### 0.3.1 (26/03/2020)
 - fixed error that might occur during model and script appending
 

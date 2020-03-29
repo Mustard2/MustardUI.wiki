@@ -1,5 +1,8 @@
 # Changelog
 
+### 0.3.3 (30/03/2020)
+- fixed error which might occur using wet/dirt slider while the model is appended
+
 ### 0.3.2 (26/03/2020)
 - added scratches and dirt sliders
 - now also hair masks can be toggled on/off by the outfit choice

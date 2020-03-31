@@ -38,7 +38,7 @@ Before running the script, you **must** rename the objects of your model in the 
 ![](https://i.imgur.com/UOGYzlm.png)
 * If you want to enable the translucency effect slider, be sure to have it set as in the screenshot. Add the yellow nodes and the red one, and change the name of the red one as "Translucency Hue Saturation Value".
 ![](https://i.imgur.com/Ae1IhGY.png)
-* For the Smooth correction/Subdivision Surface/Smooth Correction modifiers, there's no need to rename anything, as the UI will find all the modifiers automatically.
+* For the Smooth correction/Subdivision Surface modifiers, there's no need to rename anything, as the UI will find all the modifiers automatically. The same goes for the Smooth Correction/Shrinkwrap modifiers of the outifits.
 * The single outfit should be in a collection named as "model_name + ' ' + outfit_name", where the outfit name should be the same you put in the outfit list you wrote in the previous configuration step. The parts of the outfit should be put inside the collection and named as the collection with the addition of " ' - ' + outfit_part_name". The same name structure can be used for Armatures. For instance, if the model name is Honoka and the outfit name id School, the structure should be like
 ![](https://i.imgur.com/P8gAHMt.png)
 * The outfits materials should be renamed as "model_name + ' ' + outfit_name + ' ' + something_else". Remember that the outfit name should be the same you put in the outfit list you wrote in the previous configuration step.

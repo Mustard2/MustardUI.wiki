@@ -38,7 +38,7 @@ Before running the script, you **must** rename the objects of your model in the 
 ![](https://i.imgur.com/UOGYzlm.png)
 * If you want to enable the translucency effect slider, be sure to have it set as in the screenshot. Add the yellow nodes and the red one, and change the name of the red one as "Translucency Hue Saturation Value".
 ![](https://i.imgur.com/Ae1IhGY.png)
-* For the Smooth correction modifier, there's no need to rename anything, as the UI will find all the Smooth Correction modifier automatically.
+* For the Smooth correction/Subdivision Surface/Smooth Correction modifiers, there's no need to rename anything, as the UI will find all the modifiers automatically.
 * The single outfit should be in a collection named as "model_name + ' ' + outfit_name", where the outfit name should be the same you put in the outfit list you wrote in the previous configuration step. The parts of the outfit should be put inside the collection and named as the collection with the addition of " ' - ' + outfit_part_name". The same name structure can be used for Armatures. For instance, if the model name is Honoka and the outfit name id School, the structure should be like
 ![](https://i.imgur.com/P8gAHMt.png)
 * The outfits materials should be renamed as "model_name + ' ' + outfit_name + ' ' + something_else". Remember that the outfit name should be the same you put in the outfit list you wrote in the previous configuration step.
@@ -47,10 +47,8 @@ Before running the script, you **must** rename the objects of your model in the 
 ![](https://i.imgur.com/7gQ2sWc.png)
 * To enable the color slider for different textures of the outfits part, use the node available on [Open3DLab](https://open3dlab.com/project/573/). Implement it as in the screenshot and rename it with "Texture Selector" inside the name. You should do this for very material of the outfit, and for every outfit which should have the slider. For instance
 ![](https://i.imgur.com/OhhITvW.png)
-* To enable the tan and tan lines mechanics, add some values nodes to control your tan implementation and rename them as "model_name + ' ' + Tan" and "model_name + ' ' + Tan Lines". For instance
-![](https://i.imgur.com/ZUJM4uj.png)
-![](https://i.imgur.com/1wFBvgm.png)
-
+* To enable the tan and tan lines mechanics, add some values nodes to control your tan implementation and rename them as "Tan" and "Tan Lines". The same procedure can be applied for the "Makeup", "Runny Makeup", "Blush", "Wet", "Dirt", "Scratches".
+![](https://i.imgur.com/jGDHJAK.png)
 ***
 
 To start the UI, go back in the text editor (mustard_ui.py). If you want the UI to always open when you load the model, check Register as in the screenshot. Then press Start Script.

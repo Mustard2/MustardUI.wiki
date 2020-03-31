@@ -6,7 +6,7 @@ MustardUI is (yet) very simple user interface for human models. The main feature
 
 * Automatic outfit and hair recognition
 * Automatic listing of the outfit parts and different textures
-* Automatic mask switcher
+* Automatic mask switcher for the body and the hair
 * Customization options
 * Information tab
 

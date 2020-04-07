@@ -1,5 +1,8 @@
 # Changelog
 
+### 0.4.0 (07/04/2020)
+- added lips shrinkwrap tool
+
 ### 0.3.3 (30/03/2020)
 - fixed error which might occur using wet/dirt slider while the model is appended
 

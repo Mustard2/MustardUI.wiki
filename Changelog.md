@@ -1,5 +1,13 @@
 # Changelog
 
+### 0.5.0 (14/04/2020)
+- added new bones parent tool
+- added new armature layer switchers (only for auto-rig armatures)
+- general interface improvements
+
+### 0.4.1 (10/04/2020)
+- the name of the UI now contains the name of the model
+
 ### 0.4.0 (07/04/2020)
 - added lips shrinkwrap tool
 

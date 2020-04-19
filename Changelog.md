@@ -1,5 +1,9 @@
 # Changelog
 
+### 0.5.2 (19/04/2020)
+- subsurface scattering should now be set with a value node, called "Subsurface"
+- fixed error preventing the addon to run if the Subsurface node was not inside the node tree of the body materials
+
 ### 0.5.0 (14/04/2020)
 - added new bones parent tool
 - added new armature layer switchers (only for auto-rig armatures)

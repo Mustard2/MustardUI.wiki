@@ -1,6 +1,6 @@
 # Changelog
 
-### 0.5.4 (03/05/2020)
+### 0.6.0 (03/05/2020)
 - added possibility to register the UI. For users, this means that the UI will now be automatically imported and register when appending a model. For model creators, there is a new tool in the maintenance tools that does that in one click
 - internal change: now the properties are bound to the armature rather than the scene. This way it will be possible to use more characters with different MustardUI without incompatibilities
 

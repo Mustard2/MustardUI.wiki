@@ -1,5 +1,15 @@
 # Changelog
 
+### 0.5.4 (03/05/2020)
+- added possibility to register the UI. For users, this means that the UI will now be automatically imported and register when appending a model. For model creators, there is a new tool in the maintenance tools that does that in one click
+- internal change: now the properties are bound to the armature rather than the scene. This way it will be possible to use more characters with different MustardUI without incompatibilities
+
+### 0.5.4 (01/05/2020)
+- fixed hair armature layer switcher when more hair styles are available
+
+### 0.5.3 (23/04/2020)
+- added check for autorig armature in the shrinkwrap tool
+
 ### 0.5.2 (19/04/2020)
 - subsurface scattering should now be set with a value node, called "Subsurface"
 - fixed error preventing the addon to run if the Subsurface node was not inside the node tree of the body materials

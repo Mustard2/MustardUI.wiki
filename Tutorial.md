@@ -6,6 +6,8 @@ In this page you can find a tutorial on how to use the MustardUI. Most of the op
 
 ## Appending in another project
 
+**Note: this part does not apply for models with UI version > 0.6.0. The Ui script will be appended and run automatically.**
+
 If you are appending a model with the MusardUI and you want to have it also in the new project, you should append also the UI script. To do this
 * firstly append the model (all the collections with the name of the character if you want all the outfits)
 * redo an append, but this time append the mustard_ui.py file, which is located in the Text folder

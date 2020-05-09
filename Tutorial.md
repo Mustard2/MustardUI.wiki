@@ -65,7 +65,7 @@ To quickly optimize viewport performance with the UI:
 * disable the Smooth Correction in the Outfit global properties, but remember to re-enable it before rendering!
 * disable the Shrinkwrap in the Outfit global properties, but remember to re-enable it before rendering!
 * if the above does not work, also disable the Masks in the Outfit global properties, but remember to re-enable it before rendering!
-* if Blender is slow in selecting bones, try to unchecl OpenGL Depth Picking
+* if Blender is slow in selecting bones, try to uncheck OpenGL Depth Picking
 ![](https://i.imgur.com/V14lyBz.png)
 
 With these settings the performances should immediatly increase. You might experience some clipping between the body and the outfits, but this can be easily fixed re-enabling the properties above before rendering (or for quick previews).

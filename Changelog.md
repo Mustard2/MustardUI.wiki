@@ -1,5 +1,13 @@
 # Changelog
 
+### 0.9.0 (06/06/2020) - Cumulative changelog
+- added Physics tool with cloth physics compatibility
+- added Body Shape tool (experimental) via Lattice modifications
+- completely internal rewrite, for more compatibility with other scripts/addons and models
+- new settings for experimental and advanced settings
+- added new tools for resetting the UI, and optimize the viewport (use them only if there are problems!)
+- tons of bug fixes
+
 ### 0.6.2 (12/05/2020)
 - added website link
 

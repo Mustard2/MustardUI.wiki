@@ -4,7 +4,7 @@
 - added Physics tool with cloth physics compatibility
 - added Body Shape tool (experimental) via Lattice modifications
 - added Pre-Rendering Checks tool to help check some options before final rendering (especially for new Blender users)
-- completely internal rewrite, for more compatibility with other scripts/addons and models
+- completely internal rewrite, for more compatibility with other scripts/addons and models. Moreover, more checks has been implemented, and the already available has been revisited
 - new settings for experimental and advanced settings
 - added new tools for resetting the UI, and optimize the viewport (use them only if there are problems!)
 - tons of bug fixes

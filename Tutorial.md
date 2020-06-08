@@ -55,6 +55,7 @@ The available global properties are
 * **Smooth Correction**: this modifier smooth the outfits mesh when they are posed. This can decrease the performance in the viewport, therefore if you experience viewport lag while posing, disable this. But remember to re-enable it before rendering, otherwise the outfit might clip with the body.
 * **Shrinkwrap**: this modifier ensures that the outfit is always outside the body mesh, i.e. it does not clip with the body. This can decrease the performance in the viewport, therefore if you experience viewport lag while posing, disable this. But remember to re-enable it before rendering, otherwise the outfit might clip with the body.
 * **Maks**: this option hide some body mesh as a way to prevent clipping. This can greatly decrease the performance in the viewport, therefore if you experience viewport lag while posing, disable this. But remember to re-enable it before rendering, otherwise the outfit might clip with the body.
+* **Normals Auto Smooth**: this function smooth the normals in order to obtain smoother shadows. This can affect performance and therefore it can be turned off. You can re-enable it before renderings or for previews.
 
 ## Optimization
 

@@ -1,5 +1,8 @@
 # Changelog
 
+### 0.10.1 (08/06/2020)
+- fixed initialization error
+
 ### 0.10.0 (08/06/2020)
 - added the possibility to show shape keys and materials properties independently for each piece of outfit
 - fixed the "clear shapekey" tool in the Body Shape tool cleaning also other shape keys

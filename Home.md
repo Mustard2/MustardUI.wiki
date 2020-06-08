@@ -12,6 +12,7 @@ MustardUI is (yet) very simple user interface for human models. The main feature
 
 **Note:** All the features here mentioned needs you to follow the configuration guide.
 
-![](https://i.imgur.com/O9JmEc6.png)
+![](https://i.ibb.co/4WhZDcH/1.png)
+![](https://i.ibb.co/BtYPDpR/5.png)
 
 Be sure to follow the [configuration guide](https://github.com/Mustard2/MustardUI/wiki/Installation-and-Configuration)!

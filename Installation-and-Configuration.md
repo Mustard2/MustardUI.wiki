@@ -28,7 +28,7 @@ The options are
 ## Objects and Nodes
 
 Before running the script, you **must** rename the objects of your model in the following way.
-* The rig should be in the format "model_name + "_rig". For instance, if the model name is "Honoka", the name should be "Honoka_rig"
+* The rig should be in the format "model_name + "_rig". For instance, if the model name is "Kara", the name should be "Kara_rig" (upper first letter)
 ![](https://i.ibb.co/KbGfRgn/11.png)
 * The body mesh name should be in the format "model_name + ' ' + Body". For instance, if the model name is "Honoka"
 ![](https://i.imgur.com/GGkqvX2.png)

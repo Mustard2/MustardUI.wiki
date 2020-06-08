@@ -10,4 +10,4 @@
 
 ## Developer
 
-[Installation and Configuration](Installation and Configuration)
+[Installation and Configuration](Installation-and-Configuration)

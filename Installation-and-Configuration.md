@@ -10,11 +10,7 @@ These are the steps to be followed in order to correctly install the UI in your 
 
 If this is the first time you are installing the UI, i.e. you are not updating it, **follow the configuration guide**, otherwise the UI will not work.
 
-# Configuration
-
-To configure the UI:
-
-***
+## Script
 
 Open a text editor window in Blender, and open the mustard_ui.py (click on the book icon in the center of the upper part of the interface). Find the first lines and enter your model informations. You might also want to disable the options you wouldn't like to see in the UI or are not available in your UI.
 
@@ -29,7 +25,7 @@ The options are
 * _List of the tools_: with these, you can choose to enable and show the tools. Be sure to use only the ones which are compatible with your model, otherwise the UI might not run correctly.
 * _List of links_: if you have social network accounts, you can put their link here. This wil be shown in the Link tab.
 
-***
+## Objects and Nodes
 
 Before running the script, you **must** rename the objects of your model in the following way.
 * The body mesh name should be in the format "model_name + ' ' + Body". For instance, if the model name is "Honoka"
@@ -49,8 +45,15 @@ Before running the script, you **must** rename the objects of your model in the 
 ![](https://i.imgur.com/OhhITvW.png)
 * To enable the tan and tan lines mechanics, add some values nodes to control your tan implementation and rename them as "Tan" and "Tan Lines". The same procedure can be applied for the "Makeup", "Runny Makeup", "Blush", "Wet", "Dirt", "Scratches".
 ![](https://i.imgur.com/jGDHJAK.png)
-***
+
+## Run
 
 To start the UI, go back in the text editor (mustard_ui.py). If you want the UI to always open when you load the model, check Register as in the screenshot. Then press Start Script.
 ![](https://i.imgur.com/OOCgdT8.png)
 If you set up everything correctly, the interface should look like in the screeshots on Homepage of this wiki. If not, the first thing you might check is if you renamed everything correctly. If you think it's a bug, open an issue in this repository.
+
+## Common Errors
+
+If the UI is not working, check if you made some of the most common mistakes:
+* the nodes has been renamed, but in the Label field instead of the Name field. Check the correct way to name a node as in the screenshot.
+![](https://i.ibb.co/ZBYMqnv/8.png)

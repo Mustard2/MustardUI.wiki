@@ -28,6 +28,8 @@ The options are
 ## Objects and Nodes
 
 Before running the script, you **must** rename the objects of your model in the following way.
+* The rig should be in the format "model_name + "_rig". For instance, if the model name is "Honoka", the name should be "Honoka_rig"
+![](https://i.ibb.co/KbGfRgn/11.png)
 * The body mesh name should be in the format "model_name + ' ' + Body". For instance, if the model name is "Honoka"
 ![](https://i.imgur.com/GGkqvX2.png)
 * If you want to enable the Subsurface Scattering slider, be sure that the create a Value node and connect it to the Principled BSDF node which you want to. Rename this node to be Subsurface.

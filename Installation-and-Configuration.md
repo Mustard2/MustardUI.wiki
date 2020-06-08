@@ -12,7 +12,7 @@ If this is the first time you are installing the UI, i.e. you are not updating i
 
 ## Script
 
-Open a text editor window in Blender, and open the mustard_ui_**model_name**.py (click on the book icon in the center of the upper part of the interface). Find the first lines and enter your model informations. You might also want to disable the options you wouldn't like to see in the UI or are not available in your UI.
+Open a text editor window in Blender, and open the mustard_ui_**model_name**.py (click on the book icon in the center of the upper part of the interface). Find the first lines and enter your model informations. You might also want to disable the options you wouldn't like to see in the UI or are not available in your model.
 
 ![](https://i.ibb.co/Qc3GL6R/7.png)
 

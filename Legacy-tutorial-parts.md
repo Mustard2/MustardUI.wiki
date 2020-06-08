@@ -1,4 +1,4 @@
-## Appending in another project (versions <0.6.0)
+## Appending in another project (version < 0.6.0)
 
 If you are appending a model with the MusardUI and you want to have it also in the new project, you should append also the UI script. To do this
 * firstly append the model (all the collections with the name of the character if you want all the outfits)

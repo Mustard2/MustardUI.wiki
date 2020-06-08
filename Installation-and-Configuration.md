@@ -57,3 +57,4 @@ If you set up everything correctly, the interface should look like in the screes
 If the UI is not working, check if you made some of the most common mistakes:
 * the nodes has been renamed, but in the Label field instead of the Name field. Check the correct way to name a node as in the screenshot.
 ![](https://i.ibb.co/ZBYMqnv/8.png)
+* if you still have problems setting up the UI, you can contact me on Twitter or Discord.

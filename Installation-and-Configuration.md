@@ -34,12 +34,10 @@ The options are
 Before running the script, you **must** rename the objects of your model in the following way.
 * The body mesh name should be in the format "model_name + ' ' + Body". For instance, if the model name is "Honoka"
 ![](https://i.imgur.com/GGkqvX2.png)
-* Rename the body materials as "model_name + ' ' + ". The other materials can be left as they are. For instance Honoka has three Body materials: Torso, Face and Neck. Therefore
-![](https://i.imgur.com/1cIth8f.png)
-* If you want to enable the Subsurface Scattering slider, be sure that the main node (the one whose SSS value should be changed) is named exactly "Principled BSDF" (no "Principled BSDF.001" etc..).
-![](https://i.imgur.com/UOGYzlm.png)
-* If you want to enable the translucency effect slider, be sure to have it set as in the screenshot. Add the yellow nodes and the red one, and change the name of the red one as "Translucency Hue Saturation Value".
-![](https://i.imgur.com/Ae1IhGY.png)
+* If you want to enable the Subsurface Scattering slider, be sure that the create a Value node and connect it to the Principled BSDF node which you want to. Rename this node to be Subsurface.
+![](https://i.ibb.co/ZBYMqnv/8.png)
+* If you want to enable the translucency effect slider, use the node structure in the screenshot below. Remember to rename the Value node to Translucency.
+![](https://i.ibb.co/17ZV31m/9.png)
 * For the Smooth correction/Subdivision Surface modifiers, there's no need to rename anything, as the UI will find all the modifiers automatically. The same goes for the Smooth Correction/Shrinkwrap modifiers of the outifits.
 * The single outfit should be in a collection named as "model_name + ' ' + outfit_name", where the outfit name should be the same you put in the outfit list you wrote in the previous configuration step. The parts of the outfit should be put inside the collection and named as the collection with the addition of " ' - ' + outfit_part_name". The same name structure can be used for Armatures. For instance, if the model name is Honoka and the outfit name id School, the structure should be like
 ![](https://i.imgur.com/P8gAHMt.png)

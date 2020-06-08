@@ -4,7 +4,7 @@
 
 These are the steps to be followed in order to correctly install the UI in your model.
 
-* Download the latest version of the UI (the mustard_ui_[model_name].py file)
+* Download the latest version of the UI (the mustard_ui__model_name_.py file)
 * Replace filename with the *lowered* name of the model (e.g. honoka or tifa)
 * Open your model in Blender, and append the file
 

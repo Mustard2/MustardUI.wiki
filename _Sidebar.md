@@ -4,7 +4,7 @@
 
 [Tutorial](Tutorial)
 
-[Legacy Tutorial](Legacy tutorial parts)
+[Legacy Tutorial](Legacy-tutorial-parts)
 
 [Changelog](Changelog)
 

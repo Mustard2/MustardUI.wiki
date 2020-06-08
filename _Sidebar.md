@@ -3,7 +3,9 @@
 ## User
 
 [Tutorial](Tutorial)
-[Legacy Tutorial Parts](Legacy Tutorial)
+
+[Legacy Tutorial](Legacy tutorial parts)
+
 [Changelog](Changelog)
 
 ## Developer

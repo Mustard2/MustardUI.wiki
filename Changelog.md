@@ -1,5 +1,11 @@
 # Changelog
 
+### 0.10.0 (08/06/2020)
+- added the possibility to show shape keys and materials properties independently for each piece of outfit
+- fixed the "clear shapekey" tool in the Body Shape tool cleaning also other shape keys
+- fixed the Lattice cleanup and install tools
+- fixed some errors with the Physics tool
+
 ### 0.9.0 (06/06/2020) - Cumulative changelog
 - added Physics tool with cloth physics compatibility
 - added Body Shape tool (experimental) via Lattice modifications

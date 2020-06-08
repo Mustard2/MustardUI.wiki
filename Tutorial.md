@@ -30,8 +30,6 @@ This section of the UI is used to change the outfit rendered and some of their p
 
 ![](https://i.imgur.com/PmDHCct.png)
 
-***
-
 ### Outfit list
 
 In the first drop down-menu you can choose the outfit you would like to display on the character. After choosing that (obviously with the "Nude" option as an exception) a list of the outfit parts will appear. You can choose to enable/disable the single outfit parts clicking on the objects of the list.
@@ -42,10 +40,9 @@ In the first drop down-menu you can choose the outfit you would like to display 
 * Enabling/disabling outfit pieces will automatically enable/disable **body masks** (if available) to avoid clipping.
 * If more texture options are available, a **color selector** will be available.
 * Near every outfit piece there's also a lock icon (untoggled by default). Clicking on the lock you will "lock" the model, i.e. changing the outfit in the drop-down menu will not disable the locked outfit pieces. This can be useful if you want an outfit with some pieces from a different outfit. You can unlock the locked outfit pieces in the list of the model (clicking on the toggled lock) or in the list of the locked item that will appear under the main outfit pieces list (as you can see in the figure).
-
 ![](https://i.imgur.com/TF8hf2B.png)
-
-***
+* From version 0.10.0, some outfits (or Extras) might have a cogwheel near the aformentioned lock. Clicking on this will show some additional settings that are specific for that part of the outfit.
+![](https://i.ibb.co/4FDj8fm/6.png)
 
 ### Outfit global properties
 

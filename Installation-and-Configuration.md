@@ -32,7 +32,7 @@ Before running the script, you **must** rename the objects of your model in the 
 ![](https://i.ibb.co/KbGfRgn/11.png)
 * The body mesh name should be in the format "model_name + ' ' + Body". For instance, if the model name is "Honoka"
 ![](https://i.imgur.com/GGkqvX2.png)
-* If you want to enable the Subsurface Scattering slider, be sure that the create a Value node and connect it to the Principled BSDF node which you want to. Rename this node to be Subsurface.
+* If you want to enable the Subsurface Scattering slider, be sure that the create a Value node and connect it to the Principled BSDF node which you want to. Rename this node to be Subsurface. Note that it's NOT needed to add this value node to all Body materials, and only the ones with it will be influenced by the slider.
 ![](https://i.ibb.co/ZBYMqnv/8.png)
 * If you want to enable the translucency effect slider, use the node structure in the screenshot below. Remember to rename the Value node to Translucency.
 ![](https://i.ibb.co/17ZV31m/9.png)
@@ -47,6 +47,7 @@ Before running the script, you **must** rename the objects of your model in the 
 ![](https://i.imgur.com/OhhITvW.png)
 * To enable the tan and tan lines mechanics, add some values nodes to control your tan implementation and rename them as "Tan" and "Tan Lines". The same procedure can be applied for the "Makeup", "Runny Makeup", "Blush", "Wet", "Dirt", "Scratches".
 ![](https://i.imgur.com/jGDHJAK.png)
+* To enable additional options for the single outfits, just rename your shape key or the Value node in any of that part of outfit material as "MustardUI Float - " + name of the property you want to show in the UI, if the property is float, or "MustardUI Bool - " + name of the property you want to show in the UI, if the property has a Boolean value.
 
 ## Run
 

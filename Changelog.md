@@ -1,6 +1,6 @@
 # Changelog
 
-### 0.10.2 (08/06/2020)
+### 0.10.2 (14/06/2020)
 - fixed mask behaviour with locked outfits
 - fixed locked outfits behaviour when unlocking pieces from the same outfit
 

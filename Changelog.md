@@ -1,5 +1,14 @@
 # Changelog
 
+### 0.10.4 (28/06/2020)
+- added check for Outfits panel visibility (panel will not be shown if the model does not have outfits/more than one hair style/extras)
+- fixed hair armature settings not being preserved when changing hair style
+- fixed UI initialization error with hair not having an armature
+
+### 0.10.3 (17/06/2020)
+- additional options also in the locked outfits menu
+- fixed wrong messages written on the console by the UI
+
 ### 0.10.2 (14/06/2020)
 - fixed mask behaviour with locked outfits
 - fixed locked outfits behaviour when unlocking pieces from the same outfit

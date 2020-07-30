@@ -1,5 +1,13 @@
 # Changelog
 
+### 0.11.0 (28/07/2020)
+- completely new custom properties UI
+- added possibility to create color custom properties
+- initial support for hair particles (only hide/show)
+- new message when the parent tool is successfully run
+- possibility to enable/disable all outfit global properties with one click
+- fixed masks not correctly switching on/off when Mask button was enabled in some particular cases
+
 ### 0.10.4 (28/06/2020)
 - added check for Outfits panel visibility (panel will not be shown if the model does not have outfits/more than one hair style/extras)
 - fixed hair armature settings not being preserved when changing hair style

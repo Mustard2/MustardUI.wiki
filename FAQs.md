@@ -8,7 +8,7 @@ Once the UI is successfully create, you can ask your users to download the add-o
 
 You can obviously contact me on Twitter or Discord, but for MustardUI bugs I would highly advise to create a GitHub account and open an issue on the [Issue page](https://github.com/Mustard2/MustardUI/issues). This will allow a better tracking of all errors. And you can also propose new features!
 
-* **Why an add-on? The script was a very clever implementation**
+* **Why an add-on? The script was a very clever implementation(?)**
 
 The add-on is necessary to comply with the Blender standard of the scripts. In principle you can also provide it as a Registered script, but this might generate some problems if several versions of the MustardUI script are on the scene (e.g. when more characters with the MustardUI are available on the scene).
 

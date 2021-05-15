@@ -71,6 +71,12 @@ An example and the result in the panel are shown in the images.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/GsgYjrD/configuration-hair.png" alt="configuration-hair" border="0"></a>
 
+In this section you can specify the Hair collection, where you should place all hair mesh (and eventually their armatures). The only constraint is to call the hair Armature with the same name as the hair object associated + " Armature" (with the space!). If more than one mesh-armature pair is specified, a list of Hair will be shown in the UI.
+
+**Note:** it is not necessary to have an Armature for each mesh object.
+
+In case you have particle hair, you can also enable the Particle Hair list, which will appear on the UI in the Outfit & Hair section.
+
 ## Armature Options
 
 ## Tools Options
@@ -78,9 +84,9 @@ An example and the result in the panel are shown in the images.
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/0Qq6WhR/configuration-tools.png" alt="configuration-tools" border="0"></a>
 
 In this section you can enable different tools that might be useful for the users. These are:
-* Child Of: selecting two bones, with this tool you can quickly create a Child Of modifier between the two (with Inverse transform applied).
-* Lips Shrinkwrap: using this tool you can quickly apply the Shrinkwrap modifier to all lips bones, in order to automatically move them as they hit an Object that can be specified in the tool. Note that at the moment it is only available for Auto-Rig Pro models. If enabled, you will be asked to provide the Armature Object: just select the armature object you are currently using on the model.
-* Lattice: once activated, you should provide a Lattice cage. With the tool you can quicky create body shapes modifying the Lattice cage, which will affect all the Object, i.e. the body and the outfits. Moreover, two tools are available: Lattice Setup and Lattice Clean. With the first you can quickly add a Lattice modifier, using the Lattice cage you specified above, on the body mesh and all outfit pieces. These modifiers will be placed at the first place in the modifier list of every object. The Lattice Clean is to delete the modifiers created with Lattice Setup in the case you want to delete the Lattice tool.
+* **Child Of**: selecting two bones, with this tool you can quickly create a Child Of modifier between the two (with Inverse transform applied).
+* **Lips Shrinkwrap**: using this tool you can quickly apply the Shrinkwrap modifier to all lips bones, in order to automatically move them as they hit an Object that can be specified in the tool. Note that at the moment it is only available for Auto-Rig Pro models. If enabled, you will be asked to provide the Armature Object: just select the armature object you are currently using on the model.
+* **Lattice**: once activated, you should provide a Lattice cage. With the tool you can quicky create body shapes modifying the Lattice cage, which will affect all the Object, i.e. the body and the outfits. Moreover, two tools are available: Lattice Setup and Lattice Clean. With the first you can quickly add a Lattice modifier, using the Lattice cage you specified above, on the body mesh and all outfit pieces. These modifiers will be placed at the first place in the modifier list of every object. The Lattice Clean is to delete the modifiers created with Lattice Setup in the case you want to delete the Lattice tool.
 
 ## Links Options
 

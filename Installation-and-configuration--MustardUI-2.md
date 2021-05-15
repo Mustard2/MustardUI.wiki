@@ -57,7 +57,8 @@ You can also add **Additional Properties** to the Body panel. To enable addition
 * if you want to add a **shape key**, rename it as "MustardUI Float - " + name of the property you want to show in the UI, if the property is float, or "MustardUI Bool - " + name of the property you want to show in the UI, if you want the property to be a Boolean value (a check in the UI).
 * if you want to add a **slider or a check from any of the Body materials**, add a **Value node** in the Node Editor of the material and rename it as "MustardUI Float - " + name of the property you want to show in the UI, if the property is float, or "MustardUI Bool - " + name of the property you want to show in the UI, if you want the property to be a Boolean value (a check in the UI).
 * if you want to add a **color from any of the Body materials**, you can also add a **RGB node**. In this case, rename it as "MustardUI - " + name of the property you want to show in the UI (therefore without any Bool/Float).
-After you correctly name these options, hit Check Additional Options to correctly import them in the UI.
+
+After you correctly name these options, hit **Check Additional Options** to correctly import them in the UI.
 
 An example and the result in the panel are shown in the images.
 
@@ -69,6 +70,28 @@ An example and the result in the panel are shown in the images.
 ## Outfit Options
 
 <a href="https://ibb.co/q9FSv6h"><img src="https://i.ibb.co/Gk36qmG/configuration-outfits.png" alt="configuration-outfits" border="0"></a>
+
+In this section we have some General Settings:
+* **Nude** outfit: turn on/off the Nude "outfit" in the Outfits list, which can be useful for SFW models
+* **Additional Outfit Options**: as for the Body additional options, you can name shape-keys and specif nodes to make some options appear in the UI. This is a global switcher for Oufit additional options: if disabled no additional option will be shown in the UI.
+
+The next part is the Outfit List. To add some outfits, just click on a Collection containing the outfit pieces and click on Add outfit. This will appear in the list as in the image.
+![](https://user-images.githubusercontent.com/60780948/117977234-e5cab000-b330-11eb-99dd-67b612f37e58.PNG)
+
+Analogously to the Body section, you can add additional properties to the single outfit piece. The procedure is the same:
+* if you want to add a **shape key**, rename it as "MustardUI Float - " + name of the property you want to show in the UI, if the property is float, or "MustardUI Bool - " + name of the property you want to show in the UI, if you want the property to be a Boolean value (a check in the UI).
+* if you want to add a **slider or a check from any of the outfit materials**, add a **Value node** in the Node Editor of the material and rename it as "MustardUI Float - " + name of the property you want to show in the UI, if the property is float, or "MustardUI Bool - " + name of the property you want to show in the UI, if you want the property to be a Boolean value (a check in the UI).
+* if you want to add a **color from any of the outfit materials**, you can also add a **RGB node**. In this case, rename it as "MustardUI - " + name of the property you want to show in the UI (therefore without any Bool/Float).
+
+After you correctly name these options, hit **Check Additional Options** to correctly import them in the UI. The additional options will be shown once you click on the cogwheel near an object piece.
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/98SqpsW/configuration-outfits-additiona-options.png" alt="configuration-outfits-additiona-options" border="0"></a>
+
+**Note**: if you make any change to the additional options (deletion, name change, type change, etc..), remember to click again on Check Additional Options to correctly modify them.
+
+Finally, you can specify an Extras collection, which will be a collection of objects in the UI not affected by the choice of the Outfit.
+
+**Note**: the same procedure for additional options can be applied also to the Extras objects, obtaining the same cogwheel menu.
 
 ## Hair Options
 

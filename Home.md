@@ -1,18 +1,29 @@
-This is the wiki of MustardUI. To take full advantage of the UI, please follow the instructions of this guide.
+# MustardUI
 
-# Features
+MustardUI is an user interface for human models.
 
-MustardUI is (yet) very simple user interface for human models. The main features are:
+## Features
 
+The main features are:
+
+* Configuration panel to create your UI without writing a single line of Python code
 * Automatic outfit and hair recognition
-* Automatic listing of the outfit parts and different textures
-* Automatic mask switcher for the body and the hair
-* Customization options
-* Information tab
-
-**Note:** All the features here mentioned needs you to follow the configuration guide.
+* Automatic listing of the outfit parts and different textures, with the possibility to "lock" parts of different outfits, to combine them
+* Automatic mask/armature layers switcher for the body and the hair on outfit selection
+* Settings like Subsurface Scattering and Normals Auto Smooth can be toggled on/off for all model parts in one click
+* Automatic recognition of additional body and outfits properties (shape keys and material settings)
+* Physics tool (only cloth at the moment), with 1-click bake and collision configurator (soon on version 0.20.0)
+* Lattice deformation tool compatibility, with a tool to simplify the addition of the modifier for all outfit parts
+* Additional tools for animators
 
 ![](https://i.ibb.co/4WhZDcH/1.png)
 ![](https://i.ibb.co/BtYPDpR/5.png)
 
-Be sure to follow the [configuration guide](https://github.com/Mustard2/MustardUI/wiki/Installation-and-Configuration)!
+## Installation and Configuration
+
+For creators of models, be sure to follow the [configuration guide](https://github.com/Mustard2/MustardUI/wiki/Installation-and-Configuration)!
+
+
+## Tutorial
+
+You can provide the users of the UI this [tutorial](https://github.com/Mustard2/MustardUI/wiki/Tutorial).

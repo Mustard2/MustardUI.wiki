@@ -4,11 +4,13 @@
 
 [Tutorial](Tutorial)
 
-[Changelog](Changelog)
-
 ## Developer
 
 [Installation and Configuration](Installation-and-Configuration)
+
+[FAQs](FAQs)
+
+[Changelog](Changelog)
 
 ## Legacy (version 0.11 and below)
 

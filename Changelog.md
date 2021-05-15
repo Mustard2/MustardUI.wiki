@@ -26,8 +26,6 @@ Changelog MustardUI 2
 - turn on/off Nude "outfit", which can be useful for SFW models.
 - the additional properties now work also for the Body mesh
 
-***
-
 ### Deprecated
 - the Pre-rendering checks tool has been removed, since most of its checks are obsolete.
 - the maintenance Optimize tool has been removed. You can achieve the same result using the Simplify Blender function.
@@ -41,6 +39,8 @@ Please report them in the [Issues](https://github.com/Mustard2/MustardUI/issues)
 ### To Do
 - Physics System panel
 - Armature Setting Panel: mirror option
+
+***
 
 # Version 0.10
 
@@ -73,6 +73,10 @@ Please report them in the [Issues](https://github.com/Mustard2/MustardUI/issues)
 - fixed the "clear shapekey" tool in the Body Shape tool cleaning also other shape keys
 - fixed the Lattice cleanup and install tools
 - fixed some errors with the Physics tool
+
+***
+
+# Older versions
 
 ## 0.9.0 (06/06/2020) - Cumulative changelog
 - added Physics tool with cloth physics compatibility

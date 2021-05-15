@@ -71,7 +71,7 @@ An example and the result in the panel are shown in the images.
 
 ## Outfit Options
 
-<a href="https://ibb.co/q9FSv6h"><img src="https://i.ibb.co/Gk36qmG/configuration-outfits.png" alt="configuration-outfits" border="0"></a>
+![](https://i.ibb.co/Gk36qmG/configuration-outfits.png)
 
 In this section we have some General Settings:
 * **Nude** outfit: turn on/off the Nude "outfit" in the Outfits list, which can be useful for SFW models
@@ -101,7 +101,7 @@ Finally, you can specify an Extras collection, which will be a collection of obj
 
 ## Hair Options
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/GsgYjrD/configuration-hair.png" alt="configuration-hair" border="0"></a>
+![](https://i.ibb.co/GsgYjrD/configuration-hair.png)
 
 In this section you can specify the Hair collection, where you should place all hair mesh (and eventually their armatures). The only constraint is to call the hair Armature with the same name as the hair object associated + " Armature" (with the space!). If more than one mesh-armature pair is specified, a list of Hair will be shown in the UI.
 
@@ -115,7 +115,7 @@ In case you have particle hair, you can also enable the Particle Hair list, whic
 
 ## Tools Options
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/0Qq6WhR/configuration-tools.png" alt="configuration-tools" border="0"></a>
+![](https://i.ibb.co/0Qq6WhR/configuration-tools.png)
 
 In this section you can enable different tools that might be useful for the users. These are:
 * **Child Of**: selecting two bones, with this tool you can quickly create a Child Of modifier between the two (with Inverse transform applied).
@@ -124,13 +124,13 @@ In this section you can enable different tools that might be useful for the user
 
 ## Links Options
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/0qXGfzh/configuration-links.png" alt="configuration-links" border="0"></a>
+![](https://i.ibb.co/0qXGfzh/configuration-links.png)
 
 In this section you can add your social network links that will be shown in the Links tab in the UI. All these fields are optional: if left void, nothing will be added.
 
 ## Others Options
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/BN539n2/configuration-others.png" alt="configuration-others" border="0"></a>
+![](https://i.ibb.co/BN539n2/configuration-others.png)
 
 The available options are:
 * MustardUI Naming Convention: see section above about this convention
@@ -155,4 +155,4 @@ If the UI is not working, check if you made some of the most common mistakes:
 
 * if some errors appear in the additional options menu, remember that: if you make any change to the additional options (deletion, name change, type change, etc..), remember to click again on Check Additional Options to correctly modify them. In fact, in the image we deliberately left an error. That appear when MustardUI can not find a property (which was for instance modified, eliminated, etc..). To solve these issues, go back in the Configuration panel and click again Check Additional Properties.
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/98SqpsW/configuration-outfits-additiona-options.png" alt="configuration-outfits-additiona-options" border="0"></a>
+![](https://i.ibb.co/98SqpsW/configuration-outfits-additiona-options.png)

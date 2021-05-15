@@ -26,6 +26,8 @@ Changelog MustardUI 2
 - turn on/off Nude "outfit", which can be useful for SFW models.
 - the additional properties now work also for the Body mesh
 
+***
+
 ### Deprecated
 - the Pre-rendering checks tool has been removed, since most of its checks are obsolete.
 - the maintenance Optimize tool has been removed. You can achieve the same result using the Simplify Blender function.

@@ -1,4 +1,4 @@
-### You are following a tutorial for a legacy version of MustardUI (version 0.11 and below). If you are interested in the new version
+### You are following a tutorial for a legacy version of MustardUI (version 0.11 and below). If you are interested in the new version, go to [Installation and Configuration](Installation-and-Configuration).
 
 # Installation and Configuration
 

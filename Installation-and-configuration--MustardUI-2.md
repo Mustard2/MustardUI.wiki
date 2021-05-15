@@ -57,11 +57,14 @@ You can also add **Additional Properties** to the Body panel. To enable addition
 * if you want to add a **shape key**, rename it as "MustardUI Float - " + name of the property you want to show in the UI, if the property is float, or "MustardUI Bool - " + name of the property you want to show in the UI, if you want the property to be a Boolean value (a check in the UI).
 * if you want to add a **slider or a check from any of the Body materials**, add a **Value node** in the Node Editor of the material and rename it as "MustardUI Float - " + name of the property you want to show in the UI, if the property is float, or "MustardUI Bool - " + name of the property you want to show in the UI, if you want the property to be a Boolean value (a check in the UI).
 * if you want to add a **color from any of the Body materials**, you can also add a **RGB node**. In this case, rename it as "MustardUI - " + name of the property you want to show in the UI (therefore without any Bool/Float).
+After you correctly name these options, hit Check Additional Options to correctly import them in the UI.
 
 An example and the result in the panel are shown in the images.
 
 ![](https://i.ibb.co/ZBtC0Fw/configuration-body-panel-additional-properties.png)
 ![](https://i.ibb.co/QHkGBf8/configuration-body-panel-additional-properties-res.png)
+
+**Note**: if you make any change to the additional options (deletion, name change, type change, etc..), remember to click again on Check Additional Options to correctly modify them.
 
 ## Outfit Options
 
@@ -101,6 +104,16 @@ In this section you can add your social network links that will be shown in the 
 The available options are:
 * MustardUI Naming Convention: see section above about this convention
 * Model Version: if you use a versioning system for your models, you can enter here the version of the model. This will be shown in the Settings tab of the UI. If left void, no version will be shown in the UI.
+
+# End of the Configuration
+
+At the end of the Configuration tool, there is the button to end the configuration and generate the MustardUI.
+
+* If you left something important, some erros will appear and the MustardUI will not be generated until you solve them. Check the error message to correct io.
+* If something was not correctly set, but did not prevent the generation of MustardUI, a warning message will appear. You can check these warnings enabling the Debug mode in the MustardIU Setting Panel or above the End of the Configuration button, and looking at the results in the Console window.
+* If everything was fine, a simple Info message will appear.
+
+**Note**: in the Settings panel of the MustardUI, if the Maintenance tool setting is enabled, you can always go back to the Configuration panel to change your settings.
 
 # Common Errors
 

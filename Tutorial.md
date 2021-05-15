@@ -7,7 +7,7 @@ In this page you can find a tutorial on how to use the MustardUI. Most of the op
 ## Installing MustardUI
 
 * download the latest MustardUI release from [releases](https://github.com/Mustard2/MustardUI/releases)
-* install it as a Blender [addon](https://docs.blender.org/manual/en/latest/editors/preferences/addons.html)
+* install it as a Blender [addon](https://docs.blender.org/manual/en/latest/editors/preferences/addons.html) (check also a [video on how to install add-ons](https://youtu.be/LzdoUTvAgXk?t=89), but remember to install the .py file directly and not any archive)
 * click on the model armature to start using the MustardUI
 
 ## Body Settings

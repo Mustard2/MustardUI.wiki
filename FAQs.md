@@ -2,7 +2,7 @@
 
 * **What should I provide to the users of my models?**
 
-Once the UI is successfully create, you can ask them to download the add-on from [releases page](https://github.com/Mustard2/MustardUI/releases), and provide them the [tutorial page](Tutorial) where some of the main features are explained.
+Once the UI is successfully create, you can ask your users to download the add-on from [releases page](https://github.com/Mustard2/MustardUI/releases), and provide them the [tutorial page](Tutorial) where some of the main features are explained.
 
 * **I found a bug, how can I contact you?**
 

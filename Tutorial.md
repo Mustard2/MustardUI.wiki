@@ -1,15 +1,17 @@
 ### Updated for version: 0.20.x
 If you need the guide for version 0.11 and below, read the [legacy Tutorial](Legacy-Tutorial).
 
-# Tutorial
+# Introduction
 
 In this page you can find a tutorial on how to use the MustardUI. Most of the options are already self-explenatory. Also, hovering the mouse cursor over any option you can see more informations about what it does. In the following I will explain in more details how some of the properties/functionalities work. If you are interested in a quick guide on how to increase viewport performaces/ render times and you don't bother about the details, go to the end of this page in the Optimization section.
 
-## Installing MustardUI
+# Installation
 
 * download the latest MustardUI release from [releases](https://github.com/Mustard2/MustardUI/releases)
 * install it as a Blender [addon](https://docs.blender.org/manual/en/latest/editors/preferences/addons.html) (check also a [video on how to install add-ons](https://youtu.be/LzdoUTvAgXk?t=89), but remember to install the .py file directly and not any archive)
 * click on the model armature to start using the MustardUI
+
+# Settings
 
 ## Body Settings
 
@@ -53,9 +55,9 @@ The available global properties are
 * **Maks**: this option hide some body mesh as a way to prevent clipping. This can greatly decrease the performance in the viewport, therefore if you experience viewport lag while posing, disable this. But remember to re-enable it before rendering, otherwise the outfit might clip with the body.
 * **Normals Auto Smooth**: this function smooth the normals in order to obtain smoother shadows. This can affect performance and therefore it can be turned off. You can re-enable it before renderings or for previews.
 
-## Optimization
+# Optimization
 
-### Viewport
+## Viewport
 
 To quickly optimize viewport performance with the UI:
 * disable the Subdivision Surface (Viewport).
@@ -70,7 +72,7 @@ To quickly optimize viewport performance with the UI:
 
 With these settings the performances should immediatly increase. You might experience some clipping between the body and the outfits, but this can be easily fixed re-enabling the properties above before rendering (or for quick previews).
 
-### Render
+## Render
 
 To quickly optimize render times with the UI:
 * disable the Subdivision Surface (Render) or, if the result is bad (you can check this enabling Subdivision Surface (Viewport) for a quick preview), decrease the Level number.

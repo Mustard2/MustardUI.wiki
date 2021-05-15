@@ -47,14 +47,53 @@ In this section you can also find the **Settings Smart Check** tool. If MustardU
 
 ## Body Options
 
-* If you want to enable the Subsurface Scattering slider, be sure that the create a Value node and connect it to the Principled BSDF node which you want to. Rename this node to be Subsurface. Note that it's NOT needed to add this value node to all Body materials, and only the ones with it will be influenced by the slider.
-![](https://i.ibb.co/ZBYMqnv/8.png)
-* For the Smooth correction/Subdivision Surface modifiers, there's no need to rename anything, as the UI will find all the modifiers automatically. The same goes for the Smooth Correction/Shrinkwrap modifiers of the outifits.
+![](https://i.ibb.co/nCskwXS/configuration-body-panel.png)
 
-* To enable additional options for the single outfits, just rename your shape key or the Value node in any of that part of outfit material as "MustardUI Float - " + name of the property you want to show in the UI, if the property is float, or "MustardUI Bool - " + name of the property you want to show in the UI, if the property has a Boolean value.
+The panel is divided in two main sections. The first is related to the **Global options**. All of them, except the Subsurface Scattering option, do not require additional configuration steps. However, if you want to enable the Subsurface Scattering slider, be sure that the create a Value node and connect it to the Principled BSDF node which you want to. Rename this node to be _Subsurface_. Note that it's NOT needed to add this value node to all Body materials, and only the ones with it will be influenced by the slider.
+
+![](https://i.ibb.co/ZBYMqnv/8.png)
+
+You can also add **Additional Properties** to the Body panel. To enable additional options for the single outfits:
+* if you want to add a **shape key**, rename it as "MustardUI Float - " + name of the property you want to show in the UI, if the property is float, or "MustardUI Bool - " + name of the property you want to show in the UI, if you want the property to be a Boolean value (a check in the UI).
+* if you want to add a **slider or a check from any of the Body materials**, add a **Value node** in the Node Editor of the material and rename it as "MustardUI Float - " + name of the property you want to show in the UI, if the property is float, or "MustardUI Bool - " + name of the property you want to show in the UI, if you want the property to be a Boolean value (a check in the UI).
+* if you want to add a **color from any of the Body materials**, you can also add a **RGB node**. In this case, rename it as "MustardUI - " + name of the property you want to show in the UI (therefore without any Bool/Float).
+
+An example and the result in the panel are shown in the images.
+
+![](https://i.ibb.co/ZBtC0Fw/configuration-body-panel-additional-properties.png)
+![](https://i.ibb.co/QHkGBf8/configuration-body-panel-additional-properties-res.png)
+
+## Outfit Options
+
+<a href="https://ibb.co/q9FSv6h"><img src="https://i.ibb.co/Gk36qmG/configuration-outfits.png" alt="configuration-outfits" border="0"></a>
+
+## Hair Options
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/GsgYjrD/configuration-hair.png" alt="configuration-hair" border="0"></a>
+
+## Armature Options
+
+## Tools Options
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/0Qq6WhR/configuration-tools.png" alt="configuration-tools" border="0"></a>
+
+## Links Options
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/0qXGfzh/configuration-links.png" alt="configuration-links" border="0"></a>
+
+In this section you can add your social network links that will be shown in the Links tab in the UI. All these fields are optional: if left void, nothing will be added.
+
+## Others Options
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/BN539n2/configuration-others.png" alt="configuration-others" border="0"></a>
+
+The available options are:
+* MustardUI Naming Convention: see section above about this convention
+* Model Version: if you use a versioning system for your models, you can enter here the version of the model. This will be shown in the Settings tab of the UI. If left void, no version will be shown in the UI.
 
 # Common Errors
 
 If the UI is not working, check if you made some of the most common mistakes:
 * if no additional option is found, it might be because the nodes has been renamed, but in the Label field instead of the Name field. Check the correct way to name a node as in the screenshot.
+
 ![](https://i.ibb.co/ZBYMqnv/8.png)

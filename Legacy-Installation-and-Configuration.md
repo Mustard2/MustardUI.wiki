@@ -1,3 +1,5 @@
+### You are following a tutorial for a legacy version of MustardUI (version 0.11 and below). If you are interested in the new version
+
 # Installation and Configuration
 
 **Updated to version: 0.10.4**

@@ -14,4 +14,6 @@
 
 [Installation and Configuration](Legacy-Installation-and-Configuration)
 
-[Legacy Tutorial](Legacy-tutorial-parts)
+[Tutorial](Tutorial)
+
+[Legacy Tutorial 2](Legacy-tutorial-parts)

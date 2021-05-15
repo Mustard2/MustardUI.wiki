@@ -87,11 +87,11 @@ Analogously to the Body section, you can add additional properties to the single
 
 After you correctly name these options, hit **Check Additional Options** to correctly import them in the UI. The additional options will be shown once you click on the cogwheel near an object piece.
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/98SqpsW/configuration-outfits-additiona-options.png" alt="configuration-outfits-additiona-options" border="0"></a>
+![](https://i.ibb.co/98SqpsW/configuration-outfits-additiona-options.png)
 
 An additional example with a RGB node.
 
-<a href="https://ibb.co/XkM19xq"><img src="https://i.ibb.co/dJxFS4R/configuration-outfits-additiona-options2.png" alt="configuration-outfits-additiona-options2" border="0"></a>
+![](https://i.ibb.co/5xwmdhP/configuration-outfits-additiona-options2.png)
 
 **Note**: if you make any change to the additional options (deletion, name change, type change, etc..), remember to click again on Check Additional Options to correctly modify them. In fact, in the image we deliberately left an error. That appear when MustardUI can not find a property (which was for instance modified, eliminated, etc..). To solve these issues, go back in the Configuration panel and click again Check Additional Properties.
 

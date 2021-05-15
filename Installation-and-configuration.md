@@ -12,7 +12,7 @@ These are the steps to be followed in order to correctly install the UI in your 
 
 ![](https://i.ibb.co/0K0d0gJ/configuration-panel-whereto.png)
 
-**Note:** the MustardUI Configuration panel is shown only if a MustardUI wasn't defined on the model. Otherwise the usual MustardUI panel will appear instead
+**Note:** the MustardUI Configuration panel is shown only if a MustardUI wasn't defined on the model. Otherwise the user MustardUI panel will appear instead
 
 If this is the first time you are installing the UI, i.e. you are not updating it, **follow the configuration guide**, otherwise the UI will not appear to users.
 

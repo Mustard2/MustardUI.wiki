@@ -111,7 +111,22 @@ In case you have particle hair, you can also enable the Particle Hair list, whic
 
 ## Armature Options
 
+![](https://i.ibb.co/PNzwS3q/configuration-armature.png)
 
+In this section you can create an Armature layer panel, where the user can show/hide amrature layers directly within an UI panel. To enable this, fistly click on Create Armature Panel, which will initialize the Armature panel settings. At the top of this section you can also enable the **Armature Hair detection**, which will automatically find Armatures for the hair and show/hide them with a button in the Armature panel.
+
+**Note:** if you have an ARP model and you used the **Settings Smart Check** tool, the panel might have been already created with default ARP layers.
+
+The set-up consists in selecting the layers we want to see in the UI from the layer panel. When you click on them, a new object will appear as in the figure. Here you can configure:
+* Name: name of the layer which will be shown in the UI
+* Advanced: if you want the layer to be shown only when the user asks for Advanced options, check this
+* Outfit Switcher: this option will enable automatic show/hide of layers depending on the visibility of the outfit piece selected. Note that if you only select a Collection, and the Object field is left void, the layer will be shown/hidden when accordingly to the collection visibility. If you select this option, the name and the advanced options will be disabled, as these layers will not be shown in the UI Armature panel.
+
+![](https://i.ibb.co/6ZC0Zgv/configuration-armature-zoom.png)
+
+The result will be similar to this. Note that the Outfit layers are hidden by default, since they are automatically shown/hidden.
+
+![](https://i.ibb.co/RSsxqwv/configuration-armature-result.png)
 
 ## Tools Options
 

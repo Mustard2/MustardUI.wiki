@@ -162,6 +162,8 @@ At the end of the Configuration tool, there is the button to end the configurati
 
 **Note**: in the Settings panel of the MustardUI, if the Maintenance tool setting is enabled, you can always go back to the Configuration panel to change your settings.
 
+![](https://i.ibb.co/9Y7XfR8/configuration-button.png)
+
 # What to provide to users
 
 Once the UI is successfully create, you can ask them to download the add-on from [releases page](https://github.com/Mustard2/MustardUI/releases), and provide them the [tutorial page](Tutorial) where some of the main features are explained.

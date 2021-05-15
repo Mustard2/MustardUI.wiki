@@ -14,7 +14,9 @@ In this page you can find a tutorial on how to use the MustardUI. Most of the op
 # Switching Model
 
 If more models are available on the scene, there are two ways you can switch from one character to another. The button to switch between the two settings is in the settings panel. If blue, it means that the first option (Viewport Model Selection) is enabled, otherwise, if not blue, the contrary (Panel Model Selection).
+
 ![](https://i.ibb.co/jgf22pp/switch-viewport.png)
+
 * **Viewport Model Selection**: selecting an armature, a tab will appear with all the settings of the selected model.
 This is useful when more models are available on the scene, and you want to quickly switch from one to another just clicking on the armatures.
 Note: the MustardUI will appear only when clicking on an armature (no panel will be shown if you click on Mesh/etc..).
@@ -23,6 +25,7 @@ If an armature does not have a MustardUI already configured, the Configuration p
 If Panel Model Selection is enabled, the UI with the armature selected in the Model Selection panel will be always shown, regardless if you click another Mesh/Armature/...
 However, if you select this method of selection and there is only one MustardUI ready model, the panel will not be shown (to avoid wasting precious viewport space).
 This is useful when only one model is on the scene, so only one UI is relevant. Or, if more models are available, you are focusing on just one of these.
+
 ![](https://i.ibb.co/CHfGHxx/switch-panel.png)
 
 # Settings

@@ -27,6 +27,8 @@ Even if not strictly necessary, it is highly advised to use the MustardUI naming
 
 ![](https://i.imgur.com/7gQ2sWc.png)
 
+**Note:** If you choose to use MustardUI Naming Convention, it is extremely important to use it for all outfits collections objects (outfits and hair), otherwise the generated result from the configuration might be impredictable. Therefore, if you do not want to use it, remember to disable it in the Other section of the Configuration panel, since MustardUI Naming Convention is enabled by default.
+
 # Configuration
 
 In this section we show all the possible settings of the configuration panel, which appears as in the image when all the sections are collapsed.
@@ -41,7 +43,7 @@ The first settings that should be set (they are compulsory) are
 * Name of the model: the name of the model, which will be used by the model for various tools. It is important to use the same name as the one considered in the MustardUI Naming Convention (see previous section) to rename collections and objects.
 * Model Body: the Object mesh used as body
 
-In this section you can also find the **Settings Smart Check** tool. If MustardUI Name Convention is enabled, and you correctly defined the collections/outfits as explained in the section above, this tool will automatically scan the collections and the objects in order to quickly fill the settings. In other sections of this guide, we will tell what properties are automatically set. The tool can be run from the button in the figure.
+In this section you can also find the **Settings Smart Check** tool. If MustardUI Name Convention is enabled, and you correctly defined the collections/outfits as explained in the section above, this tool will automatically scan the collections and the objects in order to quickly fill the settings. The tool can be run from the button in the figure.
 
 ![](https://i.ibb.co/Q9BsHLT/configuration-compulsory-settings-smartcheck.png)
 
@@ -89,6 +91,8 @@ After you correctly name these options, hit **Check Additional Options** to corr
 
 **Note**: if you make any change to the additional options (deletion, name change, type change, etc..), remember to click again on Check Additional Options to correctly modify them.
 
+**Note**: in the image we deliberately left an error. That appear when MustardUI can not find a property (which was for instance modified, eliminated, etc..). To solve these issues, go back in the Configuration panel and click again Check Additional Properties.
+
 Finally, you can specify an Extras collection, which will be a collection of objects in the UI not affected by the choice of the Outfit.
 
 **Note**: the same procedure for additional options can be applied also to the Extras objects, obtaining the same cogwheel menu.
@@ -104,6 +108,8 @@ In this section you can specify the Hair collection, where you should place all 
 In case you have particle hair, you can also enable the Particle Hair list, which will appear on the UI in the Outfit & Hair section.
 
 ## Armature Options
+
+
 
 ## Tools Options
 

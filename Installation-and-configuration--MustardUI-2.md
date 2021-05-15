@@ -64,7 +64,7 @@ After you correctly name these options, hit **Check Additional Options** to corr
 
 An example and the result in the panel are shown in the images.
 
-![](https://i.ibb.co/ZBtC0Fw/configuration-body-panel-additional-properties.png)
+![](https://i.ibb.co/QPzG4Tq/configuration-body-panel-additional-properties.png)
 ![](https://i.ibb.co/QHkGBf8/configuration-body-panel-additional-properties-res.png)
 
 **Note**: if you make any change to the additional options (deletion, name change, type change, etc..), remember to click again on Check Additional Options to correctly modify them.

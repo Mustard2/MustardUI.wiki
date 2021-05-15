@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-* Can I modify the UI myself?
+* **Can I modify the UI myself?**
 
 Sure you can! The Configuration panel is in the Settings, you can click on it and start modifying the UI. Remember to check the [Configuration guide](Installation-and-Configuration).
 

@@ -1,4 +1,4 @@
-### Updated to version: 0.20.0
+### Updated to version: 0.20.x
 
 # Installation
 

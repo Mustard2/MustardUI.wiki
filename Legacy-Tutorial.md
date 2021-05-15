@@ -1,3 +1,5 @@
+### You are reading a tutorial for a legacy version of MustardUI (version 0.11 and below). If you are interested in the new version, go to [Tutorial](Tutorial).
+
 # Tutorial
 
 **Updated for version: 0.10.4**

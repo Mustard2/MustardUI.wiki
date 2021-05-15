@@ -1,6 +1,6 @@
-# Installation
+### Updated to version: 0.20.0
 
-**Updated to version: 0.20.0**
+# Installation
 
 These are the steps to be followed in order to correctly install the UI in your model.
 

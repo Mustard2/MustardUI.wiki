@@ -2,8 +2,6 @@
 
 ## 0.20.0 - Alpha 1 (16/05/2021)
 
-Changelog MustardUI 2
-
 ### New features
 - new configuration panel
   General idea: With this panel you will not need to specify the outfit list, the panels to show, etc.. in the code anymore!

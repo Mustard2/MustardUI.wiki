@@ -6,9 +6,16 @@ If you need the guide for version 0.11 and below, read the [legacy Installation 
 These are the steps to be followed in order to correctly install the UI in your model.
 
 * Download the latest version of the UI (the mustard_ui.py file). You can download it from the [releases page](https://github.com/Mustard2/MustardUI/releases)
+
+You can either (either):
+
 * If you haven't, open Blender and install it as an add-on (remember to restart Blender after the add-on installation)
 * Open your model, click on the armature of the character you want to add the MustardUI
 * Press N to show the MustardUI configuration panel
+
+Or:
+
+* run the script from the Text editor
 
 ![](https://i.ibb.co/0K0d0gJ/configuration-panel-whereto.png)
 
@@ -166,4 +173,7 @@ At the end of the Configuration tool, there is the button to end the configurati
 
 # What to provide to users
 
-Once the UI is successfully create, you can ask them to download the add-on from [releases page](https://github.com/Mustard2/MustardUI/releases), and provide them the [tutorial page](Tutorial) where some of the main features are explained.
+Once the UI is successfully create, you can:
+
+* ask them to download the add-on from [releases page](https://github.com/Mustard2/MustardUI/releases), and provide them the [tutorial page](Tutorial) where some of the main features are explained.
+* an alternative is to register the script file in the .blend file itself. I advise to let people install the addon to keep track of eventual new additions to MustardUI, which might prevent incompatibilities if new features are added to the UI if more models with different MustardUI are on the same scene.

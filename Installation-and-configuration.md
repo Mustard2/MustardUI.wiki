@@ -15,7 +15,7 @@ You can either:
 
 Or:
 
-* run the script from the Text editor
+* run the script from the Text editor. Remember to register it if you want it to open automatically when the .blend file of your model is opened.
 
 ![](https://i.ibb.co/0K0d0gJ/configuration-panel-whereto.png)
 

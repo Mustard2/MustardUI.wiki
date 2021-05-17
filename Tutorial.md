@@ -7,6 +7,8 @@ In this page you can find a tutorial on how to use the MustardUI. Most of the op
 
 # Installation
 
+If the model does not have a MustardUI when you open the model (press N on Viewport and search for MustardUI tab), do the following:
+
 * download the latest MustardUI release from [releases](https://github.com/Mustard2/MustardUI/releases)
 * install it as a Blender [addon](https://docs.blender.org/manual/en/latest/editors/preferences/addons.html) (check also a [video on how to install add-ons](https://youtu.be/LzdoUTvAgXk?t=89), but remember to install the .py file directly and not any archive)
 * click on the model armature to start using the MustardUI

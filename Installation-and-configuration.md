@@ -7,7 +7,7 @@ These are the steps to be followed in order to correctly install the UI in your 
 
 * Download the latest version of the UI (the mustard_ui.py file). You can download it from the [releases page](https://github.com/Mustard2/MustardUI/releases)
 
-You can either (either):
+You can either:
 
 * If you haven't, open Blender and install it as an add-on (remember to restart Blender after the add-on installation)
 * Open your model, click on the armature of the character you want to add the MustardUI

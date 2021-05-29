@@ -88,6 +88,8 @@ In this section we have some General Settings:
 The next part is the Outfit List. To add some outfits, just click on a Collection containing the outfit pieces and click on Add outfit. This will appear in the list as in the image.
 ![](https://user-images.githubusercontent.com/60780948/117977234-e5cab000-b330-11eb-99dd-67b612f37e58.PNG)
 
+**MustardUI also support Mask modifiers on the Body mesh.** Be sure to name your Mask modifiers with something that contain the outfit **full** object name.
+
 Analogously to the Body section, you can add additional properties to the single outfit piece. The procedure is the same:
 * if you want to add a **shape key**, rename it as "MustardUI Float - " + name of the property you want to show in the UI, if the property is float, or "MustardUI Bool - " + name of the property you want to show in the UI, if you want the property to be a Boolean value (a check in the UI).
 * if you want to add a **slider or a check from any of the outfit materials**, add a **Value node** in the Node Editor of the material and rename it as "MustardUI Float - " + name of the property you want to show in the UI, if the property is float, or "MustardUI Bool - " + name of the property you want to show in the UI, if you want the property to be a Boolean value (a check in the UI).

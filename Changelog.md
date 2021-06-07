@@ -1,5 +1,12 @@
 # Version 0.20
 
+## 0.20.1 (07/06/2021)
+- new Physics panel
+- new Diffeomorphic addon support for Morphs
+- it is now possible to register the UI on the rig, so that the script is appended with the model
+- fixes for issues #7 and #8
+- other bug fixes
+
 ## 0.20.0 - Alpha 1 (16/05/2021)
 
 ### New features

@@ -84,6 +84,10 @@ The available global properties are
 * **Maks**: this option hide some body mesh as a way to prevent clipping. This can greatly decrease the performance in the viewport, therefore if you experience viewport lag while posing, disable this. But remember to re-enable it before rendering, otherwise the outfit might clip with the body.
 * **Normals Auto Smooth**: this function smooth the normals in order to obtain smoother shadows. This can affect performance and therefore it can be turned off. You can re-enable it before renderings or for previews.
 
+# Tools
+
+Some tools might be available in the UI. If you are not sure about the settings, over the mouse on the properties and buttons to show a description.
+
 # Optimization
 
 ## Viewport

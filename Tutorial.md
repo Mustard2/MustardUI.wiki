@@ -41,6 +41,16 @@ In addition to the switcher, there's also the level slider. With a level = 0 you
 Finally note that changing the level number with the viewport modifier enabled will require a recomputation, and therefore will freeze Blender during this.
 * **Normals Auto Smooth**: this function smooth the normals in order to obtain smoother shadows. This can affect performance and therefore it can be turned off. You can re-enable it before renderings or for previews.
 
+In addition to these settings, you can also find material settings and morphs, if the author of the model added them to the UI.
+
+## External Morphs
+
+If the model is Daz based and it was imported with Diffeomorphic, you might find an External Morphs tab.
+
+![](https://i.ibb.co/8K5YJ5K/ext-morphs.png)
+
+With the field (magnifier icon) you can search for specific morphs in all the available categories.
+
 ## Outfits & Hair Settings
 
 This section of the UI is used to change the outfit rendered and some of their properties.

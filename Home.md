@@ -14,6 +14,7 @@ The main features are:
 * Automatic recognition of additional body and outfits properties (shape keys and material settings)
 * Physics tool (only cloth at the moment), with 1-click bake and collision configurator (soon on version 0.20.0)
 * Lattice deformation tool compatibility, with a tool to simplify the addition of the modifier for all outfit parts
+# Diffeomorphic Daz Morphs support for Daz based models
 * Additional tools for animators
 
 ![](https://i.ibb.co/4WhZDcH/1.png)

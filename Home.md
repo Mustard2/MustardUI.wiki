@@ -12,7 +12,7 @@ The main features are:
 * Automatic mask/armature layers switcher for the body and the hair on outfit selection
 * Settings like Subsurface Scattering and Normals Auto Smooth can be toggled on/off for all model parts in one click
 * Automatic recognition of additional body and outfits properties (shape keys and material settings)
-* Physics tool (only cloth at the moment), with 1-click bake and collision configurator
+* Physics tool (only cloth at the moment)
 * Lattice deformation tool compatibility, with a tool to simplify the addition of the modifier for all outfit parts
 # Diffeomorphic Daz Morphs support for Daz based models
 * Additional tools for animators

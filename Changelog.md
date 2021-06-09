@@ -1,5 +1,10 @@
 # Version 0.20
 
+## 0.20.2 (10/06/2021)
+- added check for Diffeomorphic addon directly on the External Morphs panel
+- added button to restore default settings of the properties
+- fix: the UI does not show an error about rig_tools not installed if the rig is not ARP based
+
 ## 0.20.1 (07/06/2021)
 - new Physics panel
 - new Diffeomorphic addon support for Morphs

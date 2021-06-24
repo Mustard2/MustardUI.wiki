@@ -1,5 +1,10 @@
 # Version 0.20
 
+## 0.20.3 (24/06/2021)
+- added: MHX rigs are correctly recognized by the Smart Tool
+- fix: a mirror armature layer can not be recognized if its name is the same of another layer
+- fix: improved FACS emotions detection
+
 ## 0.20.2 (10/06/2021)
 - added check for Diffeomorphic addon directly on the External Morphs panel
 - added button to restore default settings of the properties

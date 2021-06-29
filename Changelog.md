@@ -1,6 +1,6 @@
 # Version 0.20
 
-## 0.20.3 (29/06/2021)
+## 0.20.5 (29/06/2021)
 - added IK/FK settings and snap tools (for MHX only, Diffeomorphic addon is required for this)
 - fix: an error was raised if an empty outfit colection was selected in the Outfit tab
 

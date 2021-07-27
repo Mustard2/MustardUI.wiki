@@ -1,11 +1,15 @@
 # Version 0.20
 
+## 0.20.8 (27/07/2021)
+- added Daz morphs enabler, in order to disable morphs increasing the performance
+- fix: various bugs fixed
+
 ## 0.20.5 (29/06/2021)
 - added IK/FK settings and snap tools (for MHX only, Diffeomorphic addon is required for this)
 - fix: an error was raised if an empty outfit colection was selected in the Outfit tab
 
 ## 0.20.3 (24/06/2021)
-- added: MHX rigs are correctly recognized by the Smart Tool
+- added MHX rigs are correctly recognized by the Smart Tool
 - fix: a mirror armature layer can not be recognized if its name is the same of another layer
 - fix: improved FACS emotions detection
 

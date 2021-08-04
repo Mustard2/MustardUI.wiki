@@ -4,7 +4,7 @@
 - added normal maps nodes switcher, which can boost performance by up to 100% in viewport rendered
 - added lips shrinkwrap tool compatibility with MHX
 - revisited the Diffeomorphic support panel in the configuration menu
-- it is now possible to specify drivers not to disable, inlusing the MustardUINotDisable string in the shape key name
+- it is now possible to specify drivers not to disable when the External Morphs are disabled, including the MustardUINotDisable string in the shape key name
 - fix: physics was not enabled/disabled correctly for single objects
 - fix: physics and binding operations were not carried on if the mesh deform modifier name was changed
 - fix: errors might occur in the configuration procedure when you delete some outfits collections directly from the outliner

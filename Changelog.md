@@ -3,6 +3,7 @@
 ## 0.20.11 (04/08/2021)
 - added normal maps nodes switcher, which can boost performance by up to 100% in viewport rendered
 - fix: physics was not enabled/disabled correctly for single objects
+- fix: physics and binding operations were not carried on if the mesh deform modifier name was changed
 - fix: errors might occur in the configuration procedure when you delete some outfits collections directly from the outliner
 - small UI adjustements
 

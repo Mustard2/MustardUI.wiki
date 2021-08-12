@@ -1,5 +1,8 @@
 # Version 0.20
 
+## 0.20.12 (13/08/2021)
+- fix: shape keys were not working as custom body properties
+
 ## 0.20.11 (04/08/2021)
 - added normal maps nodes switcher, which can boost performance by up to 100% in viewport rendered
 - added lips shrinkwrap tool compatibility with MHX

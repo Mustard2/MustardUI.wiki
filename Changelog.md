@@ -2,6 +2,7 @@
 
 ## 0.20.13 (15/08/2021)
 - compatibility with diffeomorphic 1.6 (fix to error in armature panel)
+
 Note: the IK/FK has been deleted if the users has Diffeomorphic 1.6 or above, because the MHX rig options are now available in the independent MHX panel.
 
 ## 0.20.12 (13/08/2021)

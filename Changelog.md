@@ -1,5 +1,13 @@
 # Version 0.20
 
+## 0.20.15 (20/08/2021)
+- feature: in the External morphs panel, if Maintenance settings are enabled, a new operator is available to compeltely reset the pose and all morphs of the model
+- fix: added more checks when diffeomorphic operators are used
+- fix: daz operators are more talkative in the console, to spot errors easily
+
+## 0.20.14 (19/08/2021)
+- feature: when no extra is selected, the Extras collection is hidden to improve viewport playback performance
+
 ## 0.20.13 (15/08/2021)
 - compatibility with diffeomorphic 1.6 (fix to error in armature panel)
 

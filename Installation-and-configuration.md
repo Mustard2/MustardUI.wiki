@@ -54,6 +54,8 @@ The panel is divided in two main sections. The first is related to the **Global 
 
 ![](https://i.ibb.co/ZBYMqnv/8.png)
 
+### Additional properties
+
 You can also add **Additional Properties** to the Body panel. To enable additional options for the single outfits:
 * if you want to add a **shape key**, rename it as "MustardUI Float - " + name of the property you want to show in the UI, if the property is float, or "MustardUI Bool - " + name of the property you want to show in the UI, if you want the property to be a Boolean value (a check in the UI).
 * if you want to add a **slider or a check from any of the Body materials**, add a **Value node** in the Node Editor of the material and rename it as "MustardUI Float - " + name of the property you want to show in the UI, if the property is float, or "MustardUI Bool - " + name of the property you want to show in the UI, if you want the property to be a Boolean value (a check in the UI).
@@ -67,6 +69,12 @@ An example and the result in the panel are shown in the images.
 ![](https://i.ibb.co/QHkGBf8/configuration-body-panel-additional-properties-res.png)
 
 **Note**: if you make any change to the additional options (deletion, name change, type change, etc..), remember to click again on Check Additional Options to correctly modify them.
+
+### Sections
+
+You can assign the additional properties loaded above with sections. Once created, you can sort them, modify their settings and assign the properties as in the figures below. Note that the section box will appear only if the number of additional body properties is > 0.
+![](https://i.ibb.co/rHKtBRk/mui2.png)
+![](https://i.ibb.co/C5W9hSz/mui1.png)
 
 ## Outfit Options
 

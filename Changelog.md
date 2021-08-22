@@ -1,5 +1,11 @@
 # Version 0.20
 
+## 0.20.16 (20/08/2021)
+- feature: initial implementation of sections for additional body properties
+. internal changes to avoid functions repetitions
+- fix: armature layer sorting
+- several other small fixes
+
 ## 0.20.15 (20/08/2021)
 - feature: in the External morphs panel, if Maintenance settings are enabled, a new operator is available to compeltely reset the pose and all morphs of the model
 - fix: added more checks when diffeomorphic operators are used

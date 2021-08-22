@@ -73,6 +73,7 @@ An example and the result in the panel are shown in the images.
 ### Sections
 
 You can assign the additional properties loaded above with sections. Once created, you can sort them, modify their settings and assign the properties as in the figures below. Note that the section box will appear only if the number of additional body properties is > 0.
+
 ![](https://i.ibb.co/rHKtBRk/mui2.png)
 ![](https://i.ibb.co/C5W9hSz/mui1.png)
 

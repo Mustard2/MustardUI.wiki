@@ -77,6 +77,8 @@ You can assign the additional properties loaded above with sections. Once create
 ![](https://i.ibb.co/rHKtBRk/mui2.png)
 ![](https://i.ibb.co/C5W9hSz/mui1.png)
 
+Each option can be assigned to only one section. If a property is not assigned to any section, they will be automatically listed as material or body (shape key) properties.
+
 ## Outfit Options
 
 ![](https://i.ibb.co/Gk36qmG/configuration-outfits.png)
@@ -89,6 +91,8 @@ The next part is the Outfit List. To add some outfits, just click on a Collectio
 ![](https://user-images.githubusercontent.com/60780948/117977234-e5cab000-b330-11eb-99dd-67b612f37e58.PNG)
 
 **MustardUI also support Mask modifiers on the Body mesh.** Be sure to name your Mask modifiers with something that contain the outfit **full** object name.
+
+### Additional properties
 
 Analogously to the Body section, you can add additional properties to the single outfit piece. The procedure is the same:
 * if you want to add a **shape key**, rename it as "MustardUI Float - " + name of the property you want to show in the UI, if the property is float, or "MustardUI Bool - " + name of the property you want to show in the UI, if you want the property to be a Boolean value (a check in the UI).
@@ -104,6 +108,8 @@ An additional example with a RGB node.
 ![](https://i.ibb.co/5xwmdhP/configuration-outfits-additiona-options2.png)
 
 **Note**: if you make any change to the additional options (deletion, name change, type change, etc..), remember to click again on Check Additional Options to correctly modify them. In fact, in the image we deliberately left an error. That appear when MustardUI can not find a property (which was for instance modified, eliminated, etc..). To solve these issues, go back in the Configuration panel and click again Check Additional Properties.
+
+### Extras
 
 Finally, you can specify an Extras collection, which will be a collection of objects in the UI not affected by the choice of the Outfit.
 

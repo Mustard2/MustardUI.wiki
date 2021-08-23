@@ -6,6 +6,8 @@
 - fix: armature layer sorting
 - several other small fixes
 
+![](https://i.ibb.co/RYQ5HNQ/a.png) ![](https://i.ibb.co/6mkrhbz/b.png)
+
 ## 0.20.15 (20/08/2021)
 - feature: in the External morphs panel, if Maintenance settings are enabled, a new operator is available to compeltely reset the pose and all morphs of the model
 - fix: added more checks when diffeomorphic operators are used

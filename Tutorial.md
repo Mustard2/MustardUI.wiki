@@ -5,14 +5,6 @@ If you need the guide for version 0.11 and below, read the [legacy Tutorial](Leg
 
 In this page you can find a tutorial on how to use the MustardUI. Most of the options are already self-explenatory. Also, hovering the mouse cursor over any option you can see more informations about what it does. In the following I will explain in more details how some of the properties/functionalities work. If you are interested in a quick guide on how to increase viewport performaces/ render times and you don't bother about the details, go to the end of this page in the Optimization section.
 
-# Installation
-
-**ONLY IF the model does not have a MustardUI when you open the model** (press N on Viewport and search for MustardUI tab), do the following:
-
-* download the latest MustardUI release from [releases](https://github.com/Mustard2/MustardUI/releases)
-* install it as a Blender [addon](https://docs.blender.org/manual/en/latest/editors/preferences/addons.html) (check also a [video on how to install add-ons](https://youtu.be/LzdoUTvAgXk?t=89), but remember to install the .py file directly and not any archive)
-* click on the model armature to start using the MustardUI
-
 # Switching Model
 
 If more models are available on the scene, there are two ways you can switch from one character to another. The button to switch between the two settings is in the settings panel. If blue, it means that the first option (Viewport Model Selection) is enabled, otherwise, if not blue, the contrary (Panel Model Selection).

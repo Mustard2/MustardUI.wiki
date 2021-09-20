@@ -1,5 +1,15 @@
 # Version 0.20
 
+## 0.20.19 (21/09/2021)
+- fix: the shrinkwrap tool for MHX was not working properly if the name of the bones had lower case l/r
+
+## 0.20.18 (18/09/2021)
+- external morphs button now it's shown only if diffeomorphic is installed
+- fix: locked objects in a scene with more characters with MustardUI are not shared anymore
+
+## 0.20.17 (14/09/2021)
+- added new icons for the sections
+
 ## 0.20.16 (20/08/2021)
 - feature: initial implementation of sections for additional body properties (see an example in the pictures below, before and after the implementation of sections)
 . internal changes to avoid functions repetitions

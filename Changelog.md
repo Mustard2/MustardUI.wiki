@@ -1,5 +1,14 @@
 # Version 0.20
 
+## 0.20.20 (08/10/2021)
+- feature: the additional properties can now be added to hair (similarly to outfits)
+- feature: the hair collection can now be disabled directly from the UI
+- feature: new log file operator. This will create a human readable log file in the current .blend folder with debug informations
+- feature: (thanks to coderestricted) for material body properties, you can now also define BigFloat additional properties (Calling the value node as MustardUI BigFloat instead of MustardUI Float). This new property has a maximum of 10 instead of 1
+- fix: body additional properties in the section menu are now sorted by name instead of randomly
+- fix: the visibility operator might result in two different values for hide_viewport and hide_render
+- fix: removed part of the code not used in the lips shrinkwrap tool
+
 ## 0.20.19 (21/09/2021)
 - fix: the shrinkwrap tool for MHX was not working properly if the name of the bones had lower case l/r
 

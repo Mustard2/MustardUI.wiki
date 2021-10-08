@@ -8,6 +8,10 @@ Once the UI is successfully create, you can ask your users to download the add-o
 
 You can obviously contact me on Twitter or Discord, but for MustardUI bugs I would highly advise to create a GitHub account and open an issue on the [Issue page](https://github.com/Mustard2/MustardUI/issues). This will allow a better tracking of all errors. And you can also propose new features!
 
+* **The script is too long!**
+
+At the moment there is no way to create a script that can be divided in several files. Since I want to keep it a script and not an addon (for which a splitting in several files is possible), at the moment there's nothing I can do about it. :(
+
 # Common Errors
 
 If the UI is not working, check if you made some of the most common mistakes:

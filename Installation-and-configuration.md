@@ -171,7 +171,7 @@ In this section you can enable different tools that might be useful for the user
 
 In this section you can add your social network links that will be shown in the Links tab in the UI. All these fields are optional: if left void, nothing will be added.
 
-## Diffeomorphic Support (Experimental)
+## Diffeomorphic Support
 
 If you have the addon Diffeomorphic enabled, and your model is Daz based, you might want to include some morphs from Diffeomorphic on MustardUI.
 You can find this tool in the Others section.

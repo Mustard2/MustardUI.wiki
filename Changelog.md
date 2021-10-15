@@ -21,7 +21,7 @@
 
 ## 0.20.16 (20/08/2021)
 - feature: initial implementation of sections for additional body properties (see an example in the pictures below, before and after the implementation of sections)
-. internal changes to avoid functions repetitions
+- internal changes to avoid functions repetitions
 - fix: armature layer sorting
 - several other small fixes
 

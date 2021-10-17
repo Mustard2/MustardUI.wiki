@@ -2,6 +2,6 @@
 
 * **Can I modify the UI myself?**
 
-Sure you can! The Configuration panel is in the Settings, you can click on it and start modifying the UI. Remember to check the [Configuration guide](Installation-and-Configuration).
+Sure you can! The Configuration panel is in the Settings (if Maintenance Tools is enabled), you can click on it and start modifying the UI. Remember to check the [Configuration guide](Installation-and-Configuration).
 
 ![](https://i.ibb.co/9Y7XfR8/configuration-button.png)

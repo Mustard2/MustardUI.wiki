@@ -1,5 +1,3 @@
-# MustardUI
-
 MustardUI is an user interface for human models.
 
 ## Features

@@ -7,3 +7,9 @@ If the author of the model provide the mustard_ui.py script and register it, you
 Sure you can! The Configuration panel is in the Settings (if Maintenance Tools is enabled), you can click on UI Configuration and start modifying the UI. Remember to check the [Configuration guide](Installation-and-Configuration).
 
 ![](https://i.ibb.co/9Y7XfR8/configuration-button.png)
+
+* **How can I generate a log file?**
+
+To generate a log file, enable Maintenance tools in the Settings panel of MustardUI. A button called "Create Log file" will appear, that can be sent to the model provider for assistance.
+
+![](https://i.ibb.co/8zVGjYB/Cattura.png)

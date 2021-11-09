@@ -22,7 +22,7 @@ This is useful when only one model is on the scene, so only one UI is relevant. 
 
 ![](https://i.ibb.co/CHfGHxx/switch-panel.png)
 
-Note that when you append the model in a new Blender file, Viewport Model Selection will always be enabled by default. Disable it to make the UI appear always, and not only when you click on the model armature.
+**Note that when you append the model in a new Blender file, Viewport Model Selection will always be enabled by default. Disable it to make the UI appear always, and not only when you click on the model armature.**
 
 # Settings
 

@@ -1,8 +1,8 @@
 * **I appended the model in another blend file, but the UI is not appearing!**
 
-Make sure to follow these steps
-* after append, save the file and restart Blender. Then reopen the file where you appended the model. Now the UI will appear when you click on the armature
-* if you want to always show the UI, and not only when you click on the armature: click on the model armature (any of the model bone either in Object or Pose mode), and be sure that Viewport Model Selection is disabled. For instance in the following image, Viewport Model Selection is enabled, click on it to disable (the button will be gray instead of blue)
+Make sure to follow these steps:
+1. after append, save the file and restart Blender. Then reopen the file where you appended the model. Now the UI will appear when you click on the armature
+2. if you want to always show the UI, and not only when you click on the armature: click on the model armature (any of the model bone either in Object or Pose mode), and be sure that Viewport Model Selection is disabled. For instance in the following image, Viewport Model Selection is enabled, click on it to disable (the button will be gray instead of blue)
 ![](https://i.ibb.co/GQNzgcF/Cattura.png)
 
 * **Do I have to install something?**

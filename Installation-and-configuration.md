@@ -48,8 +48,6 @@ In this section you can also find the **Settings Smart Check** tool. If MustardU
 
 ## Body Options
 
-![](https://i.ibb.co/nCskwXS/configuration-body-panel.png)
-
 The panel is divided in two main sections. The first is related to the **Global options**. All of them, except the Subsurface Scattering option, do not require additional configuration steps. However, if you want to enable the Subsurface Scattering slider, be sure that the create a Value node and connect it to the Principled BSDF node which you want to. Rename this node to be _Subsurface_. Note that it's NOT needed to add this value node to all Body materials, and only the ones with it will be influenced by the slider.
 
 ![](https://i.ibb.co/ZBYMqnv/8.png)
@@ -57,7 +55,9 @@ The panel is divided in two main sections. The first is related to the **Global 
 ### Custom properties
 
 You can also add **Custom Properties** to the Body panel. To do so, remember to go in Configuration mode, and then right click on any Blender property and a menu like the following will appear.
+
 ![](https://i.ibb.co/cgpRts9/custom-props-menu.png)
+
 There are a couple of functions:
 * Add to MustardUI (Un-sorted): adds the custom property to the body properties, but do not add it to any section
 * Add to _outfits name_: the custom property will be added to the specific outfit instead. This button has been added to simplify the addition of new properties to the single outfit pieces, and it will be available only when you select in Viewport an outfit piece that has been added to MustardUI (see below how to add outfits). More about outfits custom properties below
@@ -68,13 +68,17 @@ There are a couple of functions:
 #### Custom properties panel
 
 After you add the custom property to the UI, you can modify their settings in the Configuration menu. The panel will look like
+
 ![](https://i.ibb.co/wrnG5QG/custom-props-settings-body.png)
+
 From this panel you can:
 * use the operator "Smart addition" (see next paragraph)
 * modify the order of the custom properties
 * delete custom properties
 * change its settings.
+
 ![](https://i.ibb.co/CtD2h42/custom-props-settings-body-expand.png)
+
 Depending on the data type of the property, you can change min/max value, default value, description. Moreover, you can force the type of FLOAT properties to be INT or BOOLEAN. This might be useful for instance if you have a material node value (which is always FLOAT in Blender), but you want it to be a switcher of some effects (BOOLEAN), or the index for choosing a particular texture (INT), instead of a continous value slider.
 At the bottom you can also see the list of linked properties, which you can remove if needed.
 
@@ -96,33 +100,31 @@ Each option can be assigned to only one section. If a property is not assigned t
 
 ## Outfit Options
 
-![](https://i.ibb.co/Gk36qmG/configuration-outfits.png)
-
 In this section we have some General Settings:
 * **Nude** outfit: turn on/off the Nude "outfit" in the Outfits list, which can be useful for SFW models
 * **Additional Outfit Options**: as for the Body additional options, you can name shape-keys and specif nodes to make some options appear in the UI. This is a global switcher for Oufit additional options: if disabled no additional option will be shown in the UI.
 
 The next part is the Outfit List. To add some outfits, just click on a Collection containing the outfit pieces and click on Add outfit. This will appear in the list as in the image.
+
 ![](https://user-images.githubusercontent.com/60780948/117977234-e5cab000-b330-11eb-99dd-67b612f37e58.PNG)
 
 **MustardUI also support Mask modifiers on the Body mesh.** Be sure to name your Mask modifiers with something that contain the outfit **full** object name.
 
 ### Additional properties
 
-Analogously to the Body section, you can add additional properties to the single outfit piece. The procedure is the same:
-* if you want to add a **shape key**, rename it as "MustardUI Float - " + name of the property you want to show in the UI, if the property is float, or "MustardUI Bool - " + name of the property you want to show in the UI, if you want the property to be a Boolean value (a check in the UI).
-* if you want to add a **slider or a check from any of the outfit materials**, add a **Value node** in the Node Editor of the material and rename it as "MustardUI Float - " + name of the property you want to show in the UI, if the property is float, or "MustardUI Bool - " + name of the property you want to show in the UI, if you want the property to be a Boolean value (a check in the UI).
-* if you want to add a **color from any of the outfit materials**, you can also add a **RGB node**. In this case, rename it as "MustardUI - " + name of the property you want to show in the UI (therefore without any Bool/Float).
+Analogously to the Body section, you can add additional properties right-clicking on any Blender property. See Body custom properties for the options in the menu that appears when right clicking.
 
-After you correctly name these options, hit **Check Additional Options** to correctly import them in the UI. The additional options will be shown once you click on the cogwheel near an object piece.
+![](https://i.ibb.co/L8tpjPn/custom-props-settings-outfits-global.png)
 
-![](https://i.ibb.co/98SqpsW/configuration-outfits-additiona-options.png)
+Note that you can add custom properties to the single outfit pieces, but also as global options of the outfit. For the latter, the custom property will appear on top of all outfit pieces in the Outfit panel of the UI.
 
-An additional example with a RGB node.
+After adding the custom properties, a panel will appear.
 
-![](https://i.ibb.co/5xwmdhP/configuration-outfits-additiona-options2.png)
+![](https://i.ibb.co/fp4R58Y/custom-props-settings-outfits.png)
 
-**Note**: if you make any change to the additional options (deletion, name change, type change, etc..), remember to click again on Check Additional Options to correctly modify them. In fact, in the image we deliberately left an error. That appear when MustardUI can not find a property (which was for instance modified, eliminated, etc..). To solve these issues, go back in the Configuration panel and click again Check Additional Properties.
+The options are similar to the body panel (see above), with the exception of the possibility to select the outfit in the settings, if needed.
+
+![](https://i.ibb.co/qYydM1y/custom-props-settings-outfits-expand.png)
 
 ### Extras
 

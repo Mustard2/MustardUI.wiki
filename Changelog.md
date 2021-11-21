@@ -2,7 +2,7 @@
 
 ## 0.21.0 (21/11/2021)
 
-- complete new UI and custom properties implementations (now with drivers instead of custom functions, for better efficiency)
+- complete new UI and custom properties implementations (now with drivers instead of custom functions, for better efficiency): right click on any property in Blender to add it to the UI (note that should be in configuration mode)!
 - possibility to sort the custom properties
 - smart custom properties import, so that if you miss the MustardUI naming of the properties you will import those in one click too
 - all animatable properties (except for booleans and colors, this is a Blender limitation) will allow to change description, max/min to any valye, default value

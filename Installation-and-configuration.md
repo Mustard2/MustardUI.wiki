@@ -1,4 +1,4 @@
-### Updated to version: 0.20.x
+### Updated to version: 0.21.x
 If you need the guide for version 0.11 and below, read the [legacy Installation and Configuration guide](Legacy-Installation-and-Configuration).
 
 # Installation

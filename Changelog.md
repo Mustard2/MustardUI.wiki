@@ -1,3 +1,16 @@
+# Version 0.21
+
+## 0.21.0 (21/11/2021)
+
+- complete new UI and custom properties implementations (now with drivers instead of custom functions, for better efficiency)
+- possibility to sort the custom properties
+- smart custom properties import, so that if you miss the MustardUI naming of the properties you will import those in one click too
+- all animatable properties (except for booleans and colors, this is a Blender limitation) will allow to change description, max/min to any valye, default value
+- the outfits will have not only single pieces properties, but now you will have new custom properties that will affect all outfits pieces (for instance a texture set)
+- full support for hair (in 0.20.20 there was an initial implementation based on the same outfits implementation)
+- Diffeomorphic 1.6 support
+- revised particle systems support
+
 # Version 0.20
 
 ## 0.20.20 (08/10/2021)

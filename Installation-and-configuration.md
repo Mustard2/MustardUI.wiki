@@ -140,7 +140,7 @@ In this section you can specify the Hair collection, where you should place all 
 
 **Note:** it is not necessary to have an Armature for each mesh object.
 
-**Note**: the same procedure for additional options can be applied also to the Extras objects.
+**Note**: the same procedure for additional options can be applied also to the Hair objects. If custom properties are added, a panel similar to the body and outfit ones will appear in the Hair configuration panel, to tweak the single custom properties settings.
 
 In case you have particle hair, you can also enable the Particle Hair list, which will appear on the UI in the Outfit & Hair section.
 

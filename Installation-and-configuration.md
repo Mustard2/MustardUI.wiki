@@ -130,7 +130,7 @@ The options are similar to the body panel (see above), with the exception of the
 
 Finally, you can specify an Extras collection, which will be a collection of objects in the UI not affected by the choice of the Outfit.
 
-**Note**: the same procedure for additional options can be applied also to the Extras objects, obtaining the same cogwheel menu.
+**Note**: the same procedure for additional options can be applied also to the Extras objects.
 
 ## Hair Options
 
@@ -139,6 +139,8 @@ Finally, you can specify an Extras collection, which will be a collection of obj
 In this section you can specify the Hair collection, where you should place all hair mesh (and eventually their armatures). The only constraint is to call the hair Armature with the same name as the hair object associated + " Armature" (with the space!). If more than one mesh-armature pair is specified, a list of Hair will be shown in the UI.
 
 **Note:** it is not necessary to have an Armature for each mesh object.
+
+**Note**: the same procedure for additional options can be applied also to the Extras objects.
 
 In case you have particle hair, you can also enable the Particle Hair list, which will appear on the UI in the Outfit & Hair section.
 

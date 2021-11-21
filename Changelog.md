@@ -10,6 +10,9 @@
 - full support for hair (in 0.20.20 there was an initial implementation based on the same outfits implementation)
 - Diffeomorphic 1.6 support
 - revised particle systems support
+- tons of bug fixes
+
+**Note:** although this version is compatible with 0.20, some things should be redone. To readd custom properties for the body, you'll need to use the Custom Properties Smart Check button (https://github.com/Mustard2/MustardUI/wiki/Installation-and-configuration#custom-properties-smart-check) to re-add them. Unfortunately due to incompatibilities with the new/old system, you will have do add outfit properties again with the new system.
 
 # Version 0.20
 

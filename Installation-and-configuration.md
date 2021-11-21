@@ -72,7 +72,7 @@ After you add the custom property to the UI, you can modify their settings in th
 ![](https://i.ibb.co/wrnG5QG/custom-props-settings-body.png)
 
 From this panel you can:
-* use the operator "Smart addition" (see next paragraph)
+* use the operator **Custom Properties Smart Check** (see next paragraph), which is the one with the looking glass icon
 * modify the order of the custom properties
 * delete custom properties
 * change its settings. Depending on the data type of the property, you can change min/max value, default value, description. Moreover, you can force the type of FLOAT properties to be INT or BOOLEAN. This might be useful for instance if you have a material node value (which is always FLOAT in Blender), but you want it to be a switcher of some effects (BOOLEAN), or the index for choosing a particular texture (INT), instead of a continous value slider.
@@ -84,7 +84,7 @@ Finally, you can enable:
 * show the icons in the UI (not advised if you use sections, because it can clutter the UI)
 * sort the properties by name instead of the order in the custom properties list
 
-#### Smart custom properties addition
+#### Custom Properties Smart Check
 
 If you already set up your materials in 0.20, or you simply don't want to manually re-add each time all properties to the UI, you can use this operator to add in one click all properties you want from your materials/shape keys. In order for the operator to find the correct values to add to the UI, you should follow this convention in naming the nodes/shape keys:
 * if you want to add a **shape key**, rename it as "MustardUI Float - " + name of the property you want to show in the UI, if the property is float, or "MustardUI Bool - " + name of the property you want to show in the UI, if you want the property to be a Boolean value (a check in the UI).

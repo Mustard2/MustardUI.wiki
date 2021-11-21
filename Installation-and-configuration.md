@@ -75,12 +75,14 @@ From this panel you can:
 * use the operator "Smart addition" (see next paragraph)
 * modify the order of the custom properties
 * delete custom properties
-* change its settings.
+* change its settings. Depending on the data type of the property, you can change min/max value, default value, description. Moreover, you can force the type of FLOAT properties to be INT or BOOLEAN. This might be useful for instance if you have a material node value (which is always FLOAT in Blender), but you want it to be a switcher of some effects (BOOLEAN), or the index for choosing a particular texture (INT), instead of a continous value slider.
+At the bottom you can also see the list of linked properties, which you can remove if needed.
 
 ![](https://i.ibb.co/CtD2h42/custom-props-settings-body-expand.png)
 
-Depending on the data type of the property, you can change min/max value, default value, description. Moreover, you can force the type of FLOAT properties to be INT or BOOLEAN. This might be useful for instance if you have a material node value (which is always FLOAT in Blender), but you want it to be a switcher of some effects (BOOLEAN), or the index for choosing a particular texture (INT), instead of a continous value slider.
-At the bottom you can also see the list of linked properties, which you can remove if needed.
+Finally, you can enable:
+* show the icons in the UI (not advised if you use sections, because it can clutter the UI)
+* sort the properties by name instead of the order in the custom properties list
 
 #### Smart custom properties addition
 

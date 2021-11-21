@@ -43,7 +43,11 @@ If the model is Daz based and it was imported with Diffeomorphic, you might find
 
 ![](https://i.ibb.co/JqMsNmy/reset-pose.png)
 
-With the field (magnifier icon) you can search for specific morphs in all the available categories.
+There are a couple of useful functions:
+* Writing in the field (magnifier icon) you can search for specific morphs in all the available categories.
+* The filter button can be used to show only the morphs that are currently not null
+* The arrow button is useful to reset all morphs to 0
+* The button at the bottom of the panel (Clear settings) can be used to reset all morphs AND the pose. This button is enabled only when the Maintenance Tools are enabled in the Settings
 
 ## Outfits & Hair Settings
 

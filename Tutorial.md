@@ -1,4 +1,4 @@
-### Updated for version: 0.20.x
+### Updated for version: 0.21.x
 If you need the guide for version 0.11 and below, read the [legacy Tutorial](Legacy-Tutorial).
 
 # Introduction
@@ -41,7 +41,7 @@ In addition to these settings, you can also find material settings and morphs, i
 
 If the model is Daz based and it was imported with Diffeomorphic, you might find an External Morphs tab.
 
-![](https://i.ibb.co/8K5YJ5K/ext-morphs.png)
+![](https://i.ibb.co/JqMsNmy/reset-pose.png)
 
 With the field (magnifier icon) you can search for specific morphs in all the available categories.
 

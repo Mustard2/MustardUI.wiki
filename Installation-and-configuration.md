@@ -1,4 +1,4 @@
-### Updated to version: 0.21.x
+### Updated to version: 0.22.x
 If you need the guide for version 0.11 and below, read the [legacy Installation and Configuration guide](Legacy-Installation-and-Configuration).
 
 # Installation
@@ -48,9 +48,7 @@ In this section you can also find the **Settings Smart Check** tool. If MustardU
 
 ## Body Options
 
-The panel is divided in two main sections. The first is related to the **Global options**. All of them, except the Subsurface Scattering option, do not require additional configuration steps. However, if you want to enable the Subsurface Scattering slider, be sure that the create a Value node and connect it to the Principled BSDF node which you want to. Rename this node to be _Subsurface_. Note that it's NOT needed to add this value node to all Body materials, and only the ones with it will be influenced by the slider.
-
-![](https://i.ibb.co/ZBYMqnv/8.png)
+The panel is divided in two main sections. The first is related to the **Global options**. All of them do not require additional configuration steps.
 
 ### Custom properties
 

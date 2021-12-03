@@ -48,7 +48,10 @@ In this section you can also find the **Settings Smart Check** tool. If MustardU
 
 ## Body Options
 
-The panel is divided in two main sections. The first is related to the **Global options**. All of them do not require additional configuration steps.
+The panel is divided in three main sections:
+- the first is related to the **Global options**. All of them do not require additional configuration steps.
+- the second is needed to manage custom properties
+- the latter can be used to create/manage sections for custom properties
 
 ### Custom properties
 

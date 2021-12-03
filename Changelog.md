@@ -1,6 +1,22 @@
-# Version 0.21
+# Version 0.21/22
+
+## 0.22.0 (03/12/2021)
+
+**Note: this version will work only with Blender 3.0 and above!**
+
+- custom properties should now be fully Blender 3.0 compatible (it needed a complete rework due to the deprecation of RNA_UI)
+- better informations about the property when linking (with outfit/hair name)
+- fixed colors not being able to set description is settings
+- fixed default color change in settings
+- fixed data type force that might have failed in some cases, and added message when switching from bool to another force type
+- fixed log file not being created in the model folder in Blender 3.0
+- fixed scalar properties linkable with array properties, but not the opposite. Now both can not be linked, as it should be
+- fixed ENUM properties not being added
+- fixed bool arrays properties not being added
 
 ## 0.21.0 (21/11/2021)
+
+**Note: this is the last version working with 2.93. Future versions will work only with Blender 3.0 and above!**
 
 - complete new UI and custom properties implementations (now with drivers instead of custom functions, for better efficiency): right click on any property in Blender to add it to the UI (note that should be in configuration mode)!
 - possibility to sort the custom properties

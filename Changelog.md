@@ -1,5 +1,19 @@
 # Version 0.21/22
 
+## 0.22.1 (07/01/2022)
+
+The main focus of this release is on the new Clean Model tool, and on some UI improvements
+
+- added tool to get a lighter version of the model (without morphs, too many outfits, etc..)
+- added global preserve volume option
+- added possibility to switch off the material notmals tool button in the UI
+- Outfits and Hair has been splitted in two different tabs
+- Subdivision surface buttons has been moved in a separate box
+- switched to "compact" UI in some places
+- better default handling of descriptions when adding custom properties (for material and shape keys)
+- fixed extras not being affected by outfit global options
+- fixed fatal error in the UI when no outfits or hair were available for the model
+
 ## 0.22.0 (03/12/2021)
 
 **Note: this version will work only with Blender 3.0 and above!**

@@ -7,6 +7,7 @@ These are the steps to be followed in order to correctly install the UI in your 
 
 * Download the latest version of the UI (the mustard_ui.py file). You can download it from the [releases page](https://github.com/Mustard2/MustardUI/releases)
 * run the script from the Text editor. Remember to register it if you want it to open automatically when the .blend file of your model is opened.
+* **click on the model armature** and the following tab should appear (press N on viewport if tabs are not available)
 
 ![](https://i.ibb.co/3v1vWJP/configuration-panel-whereto.png)
 

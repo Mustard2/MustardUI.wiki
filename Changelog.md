@@ -1,5 +1,13 @@
 # Version 0.21/22
 
+## 0.22.2 (27/01/2022)
+- added possibility to collapse Extras (issue #21)
+- fixed issue #22: error when adding ColorRamp RGB color
+- fixed issue #19: several errors when deleting an outfit collection
+- fixed some properties names
+- fixed issue #20: 1.5 morphs not being usable with Diffeomorphic 1.6.1 or above
+Note: creators should provide the morphs support script daz_morphs.py
+
 ## 0.22.1 (07/01/2022)
 
 The main focus of this release is on the new Clean Model tool, and on some UI improvements

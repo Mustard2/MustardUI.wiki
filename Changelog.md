@@ -6,6 +6,8 @@
 - fixed issue #19: several errors when deleting an outfit collection
 - fixed some properties names
 - fixed issue #20: 1.5 morphs not being usable with Diffeomorphic 1.6.1 or above
+- fixed Diffeomorhic not being recognized if installed from bitbucket repository downloads
+- fixed rare context error that might happen when the Morphs are enabled/disabled without selecting the armature
 
 **Note**: creators should provide the morphs support script daz_morphs.py
 

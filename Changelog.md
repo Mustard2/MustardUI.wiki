@@ -9,7 +9,7 @@
 - fixed Diffeomorhic not being recognized if installed from bitbucket repository downloads
 - fixed rare context error that might happen when the Morphs are enabled/disabled without selecting the armature
 
-**Note**: creators should provide the morphs support script daz_morphs.py
+**Note**: creators should provide the morphs support script daz_morphs.py (it's in the external_addons folder of this repository). This is because from Diffeomorphic 1.6.1, the 1.5.1 morphs are not supported. The scripts provide the necessary functions to let it work also with 1.6.1.
 
 ## 0.22.1 (07/01/2022)
 

@@ -1,5 +1,14 @@
 # Version 0.21/22
 
+## 0.22.3 (26/02/2022)
+- fix #23: Deleting all layers remove armature panel
+- fix #25: Error when registering UI with different name
+- fix #26: Change name in Clean menu
+- fix #27: Rebuilding fails with custom properties
+- fix #28: Linked custom properties for outfits and hair deletion error
+- fix #29: Errors generated when armature panel is removed
+- fix #31: Custom property rebuild fails
+
 ## 0.22.2 (27/01/2022)
 - added possibility to collapse Extras (issue #21)
 - fixed issue #22: error when adding ColorRamp RGB color

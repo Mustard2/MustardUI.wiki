@@ -1,3 +1,5 @@
+From version 0.23, the changelog is available in the [Releases page](https://github.com/Mustard2/MustardUI/releases).
+
 # Version 0.21/22
 
 ## 0.22.3 (26/02/2022)

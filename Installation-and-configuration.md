@@ -226,6 +226,7 @@ At the end of the Configuration tool, there is the button to end the configurati
 * If you left something important, some erros will appear and the MustardUI will not be generated until you solve them. Check the error message to correct io.
 * If something was not correctly set, but did not prevent the generation of MustardUI, a warning message will appear. You can check these warnings enabling the Debug mode in the MustardIU Setting Panel or above the End of the Configuration button, and looking at the results in the Console window.
 * If everything was fine, a simple Info message will appear.
+* As last step, if you want the UI to be available every time you Append the model, enable Maintenance Mode and click on Register UI.
 
 **Note**: in the Settings panel of the MustardUI, if the Maintenance tool setting is enabled, you can always go back to the Configuration panel to change your settings.
 

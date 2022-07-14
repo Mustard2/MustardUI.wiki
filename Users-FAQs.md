@@ -1,1 +1,1 @@
-User FAQs has been moved to (**MustardUI** section): https://mustard3d.eu/faqs/
+User FAQs has been moved to (**MustardUI** section): https://mustard3d.eu/faqs/#3-mustardui-

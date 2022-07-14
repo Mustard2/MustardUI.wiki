@@ -1,1 +1,1 @@
-The full User tutorial is now available as part of the Documentation at: https://mustard3d.eu/documentation/
+The full User tutorial is now available as part of the Documentation (**MustardUI and Tools** section) at: https://mustard3d.eu/documentation/

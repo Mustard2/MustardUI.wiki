@@ -8,11 +8,11 @@
 
 ## Developer
 
-* [Installation and Configuration](Installation-and-Configuration)
+[Installation and Configuration](Installation-and-Configuration)
 
-* [FAQs](FAQs)
+[FAQs](FAQs)
 
-* [Changelog](Changelog)
+[Changelog](Changelog)
 
 ## Legacy (version 0.11 and below)
 

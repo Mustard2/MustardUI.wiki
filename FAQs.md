@@ -1,6 +1,6 @@
 * **MustardUI is not appearing after running the script/addon!**
 
-In order to make MustardUI appear, especially if the scene does not have any Ui configured yet, y**ou need to click on an armature** to start configuring/use MustardUI!
+Especially if the scene does not have any Ui configured yet, **you must to click on an armature** to start configuring/use MustardUI!
 
 * **What should I provide to the users of my models?**
 

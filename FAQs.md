@@ -1,6 +1,10 @@
+* **MustardUI is not appearing after running the script/addon!**
+
+In order to make MustardUI appear, especially if the scene does not have any Ui configured yet, y**ou need to click on an armature** to start configuring/use MustardUI!
+
 * **What should I provide to the users of my models?**
 
-Once the UI is successfully create, you can ask your users to download the add-on from [releases page](https://github.com/Mustard2/MustardUI/releases), and provide them the [tutorial page](Tutorial) where some of the main features are explained.
+Once the UI is successfully created and the script registered in the UI, users can start using MustardUI just opening the .blend file! You can also provide your users the [tutorial page](Tutorial) where some of the main features are explained.
 
 * **I found a bug, how can I contact you?**
 

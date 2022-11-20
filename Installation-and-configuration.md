@@ -236,10 +236,11 @@ At the end of the Configuration tool, there is the button to end the configurati
 
 ![](https://i.ibb.co/9Y7XfR8/configuration-button.png)
 
-# What to provide to users
+# Final operations/what to provide to users
 
 Once the UI is successfully create, you can:
 
-* in the Text Editor, register the script file in the .blend file. This will run the MustardUI script every time the model is opened;
-* if you want the UI to be automatically appended when you append a model with MustardUI, you should register the UI also on the rig. TO do so, go in the MustardUI Settings section, enable Maintenance Tools and on the operators that appears, click on Register MustardUI;
-* optional: to avoid people making unwanted changes to the UI, disable Maintenance Tools in the Settings section before releasing your model.
+* if you want the UI to be automatically appended when you append a model with MustardUI, you should register the UI on the rig. To do so, go in the MustardUI Settings section, enable Maintenance Tools and click on Register MustardUI;
+* **optional**: to avoid people making unwanted changes to the UI, remember to disable Maintenance Tools in the Settings section before releasing your model.
+
+If you leave the script in the .blend file and you correctly register it, users will not have to do anything else to access MustardUI! Note that if the model is appended in a new scene, Blender might need a restart and you must select the Armature for the UI to appear. You can then turn off Viewport selection if you wish the UI to be always available regardless of the selection.

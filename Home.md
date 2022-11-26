@@ -25,4 +25,4 @@ For creators of models, be sure to follow the [configuration guide](https://gith
 
 ## Tutorial
 
-You can provide the users of the UI this [tutorial](https://github.com/Mustard2/MustardUI/wiki/Tutorial).
+You can provide the users of the UI this [tutorial](https://mustard3d.eu/documentation/#mustardui-and-tools) (MustardUI section).

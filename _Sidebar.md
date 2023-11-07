@@ -4,7 +4,7 @@
 
 [Installation](Installation)
 
-[Configuration](Configuration)
+[Configuration Mode](Configuration)
 
 ## User
 

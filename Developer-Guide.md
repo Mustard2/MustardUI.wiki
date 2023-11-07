@@ -7,3 +7,6 @@ The guide provides a documentation for developers and creators to help them crea
 * [Installation](Installation)
 * [MustardUI Naming Convention](MustardUI-Naming-Convention)
 * [Configuration Mode](Configuration)
+  *  [Body](Body)
+  *  [Outfits](Outfits)
+  *  [Hair](Hair)

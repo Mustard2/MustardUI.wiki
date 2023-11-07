@@ -10,3 +10,6 @@ The guide provides a documentation for developers and creators to help them crea
   *  [Body](Body)
   *  [Outfits](Outfits)
   *  [Hair](Hair)
+  *  [Armature](Armature)
+  *  [Links](Links)
+  *  [Version and Others](version-and-others)

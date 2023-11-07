@@ -1,4 +1,4 @@
-The panel is divided in three main sections.
+The panel is divided in following sections.
 
 * [Global Properties](#global-properties)
 * [Custom Properties](#custom-properties)

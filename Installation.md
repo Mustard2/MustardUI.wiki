@@ -1,5 +1,3 @@
-# Installation
-
 These are the steps to be followed in order to correctly install the UI in your model.
 
 * [Install MustardUI as a standard Blender add-on](https://docs.blender.org/manual/en/latest/editors/preferences/addons.html#installing-add-ons)

@@ -4,7 +4,11 @@
 
 [Installation](Installation)
 
+[MustardUI Naming Convention](MustardUI-Naming-Convention)
+
 [Configuration Mode](Configuration)
+
+* [Body](Body)
 
 ## User
 

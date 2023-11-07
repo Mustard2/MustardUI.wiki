@@ -1,6 +1,6 @@
 The panel is divided in following sections.
 
-* [General Properties](#general-properties)
+* [General Settings](#general-settings)
 * [Outfits List (How to add Outfits)](#outfits-list)
 * [Global Properties](#global-properties)
 * [Additional properties](#additional-properties)

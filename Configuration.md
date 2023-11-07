@@ -23,3 +23,4 @@ In this section you can also find the **Settings Smart Check** tool. If [Mustard
 Different sections are available to customize the UI
 
 - [Body](Body)
+- [Outfits](Outfits)

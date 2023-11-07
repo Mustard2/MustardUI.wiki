@@ -11,7 +11,7 @@ Once enabled, you can select which kind of Morphs you would like to see on the U
 
 After that remember to Check Morphs. This will search for available morphs, and show the number of morphs found.
 
-### Prevent Drivers disabling
+### Prevent Drivers disabling on Morphs disabling
 
 Finally note that an External Morphs enable/disable button will be added near the name of the new tab. This disables all body drivers. To prevent some drivers to be disabled, insert the string `MustardUINotDisable` in the shape key name.
 

@@ -2,6 +2,7 @@ This section is divided in the following parts:
 
 * [General Properties](#general-properties)
 * [Outfits List (How to add Outfits)](#outfits-list)
+* [Global Properties](#global-properties)
 * [Additional properties](#additional-properties)
 * [Extras](#extras)
 
@@ -28,6 +29,12 @@ There are several buttons:
 * the first two buttons can be used to move the Outfits in the list (the order in this list is used as the order in the UI)
 * the X button removes the Outfit from the UI
 * the trash button removes **and delete** the Outfit from the UI. This means that the collection and the Objects are completely deleted from the Blender file
+
+## Global Properties
+
+Similarly to Body, the Global properties add some options in the UI to quickly enable/disable the selected settings on the Outfits
+
+![image](https://github.com/Mustard2/MustardUI/assets/60780948/8ea76b19-763a-458b-b708-eef9c8cec402)
 
 ## Additional properties
 

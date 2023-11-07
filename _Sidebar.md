@@ -9,6 +9,7 @@
 * [Configuration Mode](Configuration)
 
   *  [Body](Body)
+  *  [Outfits](Outfits)
 
 ## User
 

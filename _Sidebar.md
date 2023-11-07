@@ -2,9 +2,9 @@
 
 ## [Developer Guide](Developer-Guide)
 
-[Installation and Configuration](Installation-and-Configuration)
+[Installation](Installation)
 
-[FAQs](FAQs)
+[Configuration](Configuration)
 
 ## User
 

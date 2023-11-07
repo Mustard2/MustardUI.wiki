@@ -8,6 +8,7 @@
   *  [Body](Body)
   *  [Outfits](Outfits)
   *  [Hair](Hair)
+  *  [Armature](Armature)
 
 ## User
 

@@ -53,10 +53,18 @@ If you already set up your materials in 0.20, or you simply don't want to manual
 * if you want to add a **slider or a check from any of the Body materials**, add a **Value node** in the Node Editor of the material and rename it as "MustardUI Float - " + name of the property you want to show in the UI, if the property is float, or "MustardUI Bool - " + name of the property you want to show in the UI, if you want the property to be a Boolean value (a check in the UI).
 * if you want to add a **color from any of the Body materials**, you can also add a **RGB node**. In this case, rename it as "MustardUI - " + name of the property you want to show in the UI (therefore without any Bool/Float).
 
-### Sections
+## Sections
 
-You can assign the additional properties loaded above with sections. Once created, you can sort them, modify their settings and assign the properties as in the figures below. Note that the section box will appear only if the number of additional body properties is > 0.
+You can assign the additional properties loaded above with sections.
+
+Once created, you can sort them, modify their settings and assign the properties as in the figures below. Note that the section box will appear only if the number of additional body properties is > 0.
 
 ![Screenshot 2023-11-07 224449](https://github.com/Mustard2/MustardUI/assets/60780948/1bab2e26-8415-427c-9205-e2e31d545fdd)
 
 Each option can be assigned to only one section. If a property is not assigned to any section, they will be automatically listed as material or body (shape key) properties.
+
+### Additional Options:
+* **Add Geometry Nodes**: Enabling this option, the Geometry nodes of the Body object are added to the Body as sections with hide/show buttons. Moreover, the Geometry Node attributes are listed
+
+![image](https://github.com/Mustard2/MustardUI/assets/60780948/14b3688d-98a8-48e5-8a98-0e2e9ef6390e)
+

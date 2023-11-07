@@ -3,13 +3,14 @@ At the moment, only one add-on is supported.
 ## Diffeomorphic Support
 
 If you have the addon Diffeomorphic enabled, and your model is Daz based, you might want to include some morphs from Diffeomorphic on MustardUI.
-You can find this tool in the Others section.
 
-![](https://i.ibb.co/5M0vxNp/external-morphs.png)
+![image](https://github.com/Mustard2/MustardUI/assets/60780948/06d19b02-e5f5-44e8-a5cd-b32d587e9ff8)
 
 Once enabled, you can select which kind of Morphs you would like to see on the UI. Some default morphs are automatically checked, but you can add new morphs writing their initials on the Custom Morphs. Create them separated by commas, and remember that spaces are considered. If you write "A, B", it will search for properties which contain "A" and " B" (note the space): therefore if you want to search for "A" and "B" (without space), write "A,B".
 
-After that remember to Check Morphs. This will search for available morphs, and show the number of morphs found.
+To actually add the morphs to the UI, use the Check Morphs button. This searches for available morphs, and shows the number of morphs found.
+
+Since the Diffeomorphic support of MustardUI includes the possibility to disable the Morphs entirely (to get better performance), we might also want to define exceptions to this process. In fact, with **Disable Exceptions** it is possible to specify some specific morphs to not disable when morphs are disabled.
 
 ### Prevent Drivers disabling on Morphs disabling
 

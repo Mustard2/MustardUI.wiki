@@ -1,3 +1,10 @@
+This section is divided in the following parts:
+* [General Properties](#general-properties)
+* [Additional properties](#additional-properties)
+* [Extras](#extras)
+
+## General properties
+
 In this section we have some General Settings:
 * **Nude** outfit: turn on/off the Nude "outfit" in the Outfits list, which can be useful for SFW models
 * **Additional Outfit Options**: as for the Body additional options, you can name shape-keys and specif nodes to make some options appear in the UI. This is a global switcher for Oufit additional options: if disabled no additional option will be shown in the UI.

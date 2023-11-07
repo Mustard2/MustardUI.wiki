@@ -14,8 +14,6 @@ The properties in this section enables some buttons in the UI that can automatic
 
 **Note**: The Eevee Optimized Normals tool changes the Normal nodes of all materials in the scene. It **should** be switched off when using Cycles, otherwise artifacts might appear in the scene.
 
-<br /><br />
-
 ## Custom properties
 
 You can also add **Custom Properties** to the Body panel. To do so, remember to go in Configuration mode, and then right click on any Blender property and a menu like the following will appear.
@@ -28,8 +26,6 @@ There are a couple of functions:
 * **Add to MustardUI (Section)**: similar to Add to MustardUI (Un-sorted), but you will be asked to specify the section where to add the custom property. This button has been added to simplify the addition of custom properties to specific sections, and will appear only if a section has been already created. Note that you can always change the section of any property (see below)
 * **Add to MustardUI Outfit/Hair**: these two buttons are similar to the previous one, and you will be asked to specify the Hair or Outfit where to add the custom property
 * **Link to Property**: with this button you can link the selected property to a property that has already been added to MustardUI. This is useful to create only one button/slider in the UI which will be modify the custom property and all its linked properties. Obviously, you can link only properties with the same data type (e.g. you can not link COLOR properties with BOOLEAN properties)
-
-<br /><br /><br /><br />
 
 #### Custom properties panel
 

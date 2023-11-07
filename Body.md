@@ -1,5 +1,3 @@
-## Body Options
-
 The panel is divided in three main sections:
 - the first is related to the **Global options**. All of them do not require additional configuration steps.
 - the second is needed to manage custom properties

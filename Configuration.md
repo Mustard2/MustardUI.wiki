@@ -12,6 +12,8 @@ The first settings that should be set (they are compulsory) are
 * Name of the model: the name of the model, which will be used by the model for various tools. It is important to use the same name as the one considered in the MustardUI Naming Convention (see previous section) to rename collections and objects.
 * Model Body: the Object mesh used as body
 
+## Smart Check tool
+
 In this section you can also find the **Settings Smart Check** tool. If [MustardUI Naming Convention](MustardUI-Naming-Convention) is enabled this tool automatically scans the collections and the objects and quickly fill the settings. The tool can be run from the button in the figure.
 
 ![](https://i.ibb.co/Q9BsHLT/configuration-compulsory-settings-smartcheck.png)

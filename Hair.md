@@ -9,7 +9,9 @@ The panel is divided in following sections.
 
 ## Hair Collection
 
-In this section you can specify the Hair collection, where you should place all hair mesh (and eventually their armatures). The only constraint is to call the hair Armature with the same name as the hair collection and the name of the object associated + " Armature" (with the space!). If more than one mesh-armature pair is specified, a list of Hair will be shown in the UI.
+In this section you can specify the Hair collection, where you should place all hair mesh (and eventually their armatures).
+
+The naming convention in this case is the following: the Hair Armature should have the same name as the Hair collection and the name of the object associated + " Armature" (with the space!). If more than one mesh-armature pair is specified, a list of Hair will be shown in the UI.
 
 ![image](https://github.com/Mustard2/MustardUI/assets/60780948/b70838d7-c766-4b91-84d8-cfcba3ce4bac)
 

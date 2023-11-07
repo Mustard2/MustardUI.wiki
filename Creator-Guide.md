@@ -1,4 +1,4 @@
-# Creators Guide
+# Index
 
 * Installation
 * Configuration

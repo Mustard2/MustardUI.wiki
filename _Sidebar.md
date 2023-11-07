@@ -1,6 +1,6 @@
 [Home](Home)
 
-## Developer
+## [Developer Guide](Developer-Guide)
 
 [Installation and Configuration](Installation-and-Configuration)
 

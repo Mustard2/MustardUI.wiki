@@ -5,8 +5,6 @@ The panel is divided in following sections.
 * [Custom Properties](#custom-properties)
 * [Other Hair](#other-hair)
 
-![image](https://github.com/Mustard2/MustardUI/assets/60780948/ed7a90d0-0db2-44ed-beaf-c56ccf658bec)
-
 ## Hair Collection
 
 In this section you can specify the Hair collection, where you should place all hair mesh (and eventually their armatures).

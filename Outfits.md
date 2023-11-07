@@ -1,4 +1,4 @@
-This section is divided in the following parts:
+The panel is divided in following sections.
 
 * [General Properties](#general-properties)
 * [Outfits List (How to add Outfits)](#outfits-list)

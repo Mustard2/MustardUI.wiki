@@ -9,6 +9,8 @@
   *  [Outfits](Outfits)
   *  [Hair](Hair)
   *  [Armature](Armature)
+  *  [Links](Links)
+  *  [Version and Others](version-and-others)
 
 ## User
 

@@ -1,5 +1,9 @@
 The panel is divided in three main sections.
 
+* [Global Properties](#global-properties)
+* [Custom Properties](#custom-properties)
+* [Sections](#sections)
+
 ## Global Properties
 
 <img align="right" src="https://github.com/Mustard2/MustardUI/assets/60780948/6fc064f7-225d-4c3f-9cd7-b8c293e160ac" alt="drawing" width="270"/>

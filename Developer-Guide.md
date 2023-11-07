@@ -5,5 +5,5 @@ The guide provides a documentation for developers and creators to help them crea
 # Content
 
 * [Installation](Installation)
-* [MustardUI Naming Convention]([MustardUI-Naming-Convention])
+* [MustardUI Naming Convention](MustardUI-Naming-Convention)
 * [Configuration](Configuration)

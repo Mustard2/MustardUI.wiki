@@ -1,7 +1,12 @@
 This section is divided in the following parts:
+
 * [General Properties](#general-properties)
+* [Outfits List (How to add Outfits)](#outfits-list)
 * [Additional properties](#additional-properties)
 * [Extras](#extras)
+
+Additional features:
+* [Mask Support](#mask-support)
 
 ## General properties
 
@@ -9,11 +14,15 @@ In this section we have some General Settings:
 * **Nude** outfit: turn on/off the Nude "outfit" in the Outfits list, which can be useful for SFW models
 * **Additional Outfit Options**: as for the Body additional options, you can name shape-keys and specif nodes to make some options appear in the UI. This is a global switcher for Oufit additional options: if disabled no additional option will be shown in the UI.
 
-The next part is the Outfit List. To add some outfits, just click on a Collection containing the outfit pieces and click on Add outfit. This will appear in the list as in the image.
+## Outfits List (How to add Outfits)
 
-![](https://user-images.githubusercontent.com/60780948/117977234-e5cab000-b330-11eb-99dd-67b612f37e58.PNG)
+The next part is the Outfit List. To add some outfits, just click on a Collection containing the outfit pieces and click on Add outfit.
 
-**MustardUI also support Mask modifiers on the Body mesh.** Be sure to name your Mask modifiers with something that contain the outfit **full** object name.
+![Screenshot 2023-11-07 225805](https://github.com/Mustard2/MustardUI/assets/60780948/8508c766-beb5-4bfb-a1fa-7254e022e341)
+
+The Outfit then appears in the list and is shown in the UI.
+
+![image](https://github.com/Mustard2/MustardUI/assets/60780948/09a1777e-fd9b-4466-91fe-af7215677e48)
 
 ## Additional properties
 
@@ -36,3 +45,11 @@ The options are similar to the body panel (see above), with the exception of the
 Finally, you can specify an Extras collection, which will be a collection of objects in the UI not affected by the choice of the Outfit.
 
 **Note**: the same procedure for additional options can be applied also to the Extras objects.
+
+## Features: Mask Support
+
+With this feature, masks on the body can be activated depending on which Outfit piece is visible.
+
+In order to use this feature, name your Mask modifiers with something that contain the outfit **full** object name.
+
+![Screenshot 2023-11-07 230230](https://github.com/Mustard2/MustardUI/assets/60780948/d30f5f7d-8514-4387-ac09-d57c325b5cd5)

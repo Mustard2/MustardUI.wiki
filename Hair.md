@@ -1,11 +1,11 @@
-<img align="right" src="https://github.com/Mustard2/MustardUI/assets/60780948/ed7a90d0-0db2-44ed-beaf-c56ccf658bec" alt="drawing" width="400"/>
-
 The panel is divided in following sections.
 
 * [Hair Collection](#hair-collection)
 * [Global Properties](#global-properties)
 * [Custom Properties](#custom-properties)
 * [Other Hair](#other-hair)
+
+![image](https://github.com/Mustard2/MustardUI/assets/60780948/ed7a90d0-0db2-44ed-beaf-c56ccf658bec)
 
 ## Hair Collection
 

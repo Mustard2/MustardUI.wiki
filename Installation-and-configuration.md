@@ -1,4 +1,4 @@
-### Updated to version: 0.22.x
+### Updated to version: 0.30.x
 If you need the guide for version 0.11 and below, read the [legacy Installation and Configuration guide](Legacy-Installation-and-Configuration).
 
 # Installation
@@ -7,6 +7,9 @@ These are the steps to be followed in order to correctly install the UI in your 
 
 * [Install MustardUI as a standard Blender add-on](https://docs.blender.org/manual/en/latest/editors/preferences/addons.html#installing-add-ons)
 * In the add-on settings, enable the Developement mode
+
+![Screenshot 2023-11-07 221630](https://github.com/Mustard2/MustardUI/assets/60780948/723cebdc-9d20-4093-9745-a7bb36b50cac)
+
 * **click on the model armature** and the following tab should appear (press N on viewport if tabs are not available)
 
 ![](https://i.ibb.co/3v1vWJP/configuration-panel-whereto.png)

@@ -1,4 +1,4 @@
-MustardUI is a Blender script that provides an intuitive and easy-to-use user interface for human models.
+MustardUI is a Blender add-on that provides an intuitive and easy-to-use user interface for human models.
 
 ## Features
 

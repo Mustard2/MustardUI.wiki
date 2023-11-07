@@ -1,9 +1,17 @@
-# Configuration
+The Configuration mode can be activated clicking on the Ui Configuration button (if Developer Tools in the add-on settings is active)
 
-In this section we show all the possible settings of the configuration panel, which appears as in the image when all the sections are collapsed.
+![Screenshot 2023-11-07 222446](https://github.com/Mustard2/MustardUI/assets/60780948/c58f9777-1451-4ffe-b02f-89d2be0186de)
 
-![](https://i.ibb.co/VD24yBG/configuration-panel.png)
+In the configuration mode, the Ui should appear as
 
-After the first configuration, you can open the Configuration mode going in the Settings panel, enabling the Maintenance mode and clicking on Configure UI.
+![image](https://github.com/Mustard2/MustardUI/assets/60780948/84eb5567-b03e-4326-9304-dbfed9f490da)
 
-![](https://user-images.githubusercontent.com/60780948/202578994-a47312ca-6c31-4ad7-87b2-810c4fa644ae.png)
+## General model settings
+
+The first settings that should be set (they are compulsory) are
+* Name of the model: the name of the model, which will be used by the model for various tools. It is important to use the same name as the one considered in the MustardUI Naming Convention (see previous section) to rename collections and objects.
+* Model Body: the Object mesh used as body
+
+In this section you can also find the **Settings Smart Check** tool. If [MustardUI Naming Convention](MustardUI-Naming-Convention) is enabled this tool automatically scans the collections and the objects and quickly fill the settings. The tool can be run from the button in the figure.
+
+![](https://i.ibb.co/Q9BsHLT/configuration-compulsory-settings-smartcheck.png)

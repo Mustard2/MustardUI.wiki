@@ -2,7 +2,7 @@
 
 The guide provides a documentation for developers and creators to help them create a UI for their models.
 
-### Documentation for version 0.30.x
+**Documentation version: 0.30.x**
 
 # Content
 

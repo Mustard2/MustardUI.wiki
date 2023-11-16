@@ -22,7 +22,7 @@ Several options are available once a bone collection is selected in the list.
 
 ![image](https://github.com/Mustard2/MustardUI/assets/60780948/66343265-704b-4e7f-9f4a-465fb24c2ee3)
 
-* **Advanced**: if you want the layer to be shown only when the user asks for Advanced options, check this
+* **Advanced**: if you want the layer to be shown only when the user enables Advanced options, check this
 * **Outfit Switcher**: this option will enable automatic show/hide of layers depending on the visibility of the outfit piece selected. Note that if you only select a Collection, and the Object field is left void, the layer will be shown/hidden when accordingly to the collection visibility.
 
 **Note**: The settings for the UI are not disabled if the bone collection is not visible in the UI, therefore always remember to click on the pencil button to add them.

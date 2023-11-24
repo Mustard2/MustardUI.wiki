@@ -16,7 +16,7 @@
   *  [Version and Others](version-and-others)
 * [Hints](Hints)
 * [Contribute](Contribute)
-* [Migrating from Version 0.27](Migrating-from-Version-0.27)
+* [Migrating from Version 0.2x](Migrating-from-Version-0.2x)
 
 ## User
 

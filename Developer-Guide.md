@@ -19,4 +19,4 @@ The guide provides a documentation for developers and creators to help them crea
   *  [Links](Links)
   *  [Version and Others](version-and-others)
 * [Hints](Hints)
-* [Migrating from Version 0.27](Migrating-from-Version-0.27)
+* [Migrating from Version 0.2x](Migrating-from-Version-0.2x)

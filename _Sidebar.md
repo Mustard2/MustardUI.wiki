@@ -17,6 +17,7 @@
 * [Hints](Hints)
 * [Contribute](Contribute)
 * [Migrating from Version 0.2x](Migrating-from-Version-0.2x)
+* [Common Issues](Common-Issues)
 
 ## User
 

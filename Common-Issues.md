@@ -1,3 +1,7 @@
+
+***
+
+
 ### The add-on does not activate
 
 ![image](https://github.com/Mustard2/MustardUI/assets/60780948/4f7b4444-37f2-4a8a-b70a-cad44c77e7b5)

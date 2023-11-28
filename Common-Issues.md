@@ -1,6 +1,10 @@
+### Duplicating models not working correctly
+
+Duplicating a model inside a scene will not create a new instance of the drivers necessary to correctly drive custom properties.
+In order to have another instance working as an independent model in MustardUI, do not duplicate an existing model in the scene, but Append a new one.
+
 
 ***
-
 
 ### The add-on does not activate
 

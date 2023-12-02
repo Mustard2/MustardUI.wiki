@@ -6,7 +6,7 @@ The panel is divided in following sections.
 ## General Settings
 
 The following options are available:
-* **Mirror from Collection Name**: if two bone collections are named with .R and .L, and this option is enabled, they appear in the UI one near the other.
+* **Mirror from Collection Name**: if two bone collections are named with last letters ".R" and ".L" or first letters "Right" and "Left", and this option is enabled, they appear in the UI one near the other.
 
 ![image](https://github.com/Mustard2/MustardUI/assets/60780948/2f73213d-61bd-40f7-b8ac-644e24a46a5c)
 

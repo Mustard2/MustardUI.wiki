@@ -26,3 +26,8 @@ Several options are available once a bone collection is selected in the list.
 * **Outfit Switcher**: this option will enable automatic show/hide of layers depending on the visibility of the outfit piece selected. Note that if you only select a Collection, and the Object field is left void, the layer will be shown/hidden when accordingly to the collection visibility.
 
 **Note**: The settings for the UI are not disabled if the bone collection is not visible in the UI, therefore always remember to click on the pencil button to add them.
+
+## WARNING
+
+At the moment, using the **Outfit Switcher** might create performance issues and error in the console. Unfortunately this is a [current Blender issue](https://projects.blender.org/blender/blender/issues/116061), and until it's fixes, I advise to pause the use of this functionality.
+

@@ -29,5 +29,5 @@ Several options are available once a bone collection is selected in the list.
 
 ## WARNING
 
-At the moment, using the **Outfit Switcher** might create performance issues and error in the console. Unfortunately this is a [current Blender issue](https://projects.blender.org/blender/blender/issues/116061), and until it's fixes, I advise to pause the use of this functionality.
+At the moment, using the **Outfit Switcher** might create performance issues and error in the console. Unfortunately this is a [current Blender issue](https://projects.blender.org/blender/blender/issues/116061), and until it's fixes, I advise to pause the use of this functionality. See [this issue](https://github.com/Mustard2/MustardUI/issues/141) for more info.
 

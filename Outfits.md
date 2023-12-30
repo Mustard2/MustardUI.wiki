@@ -58,7 +58,7 @@ Finally, you can specify an Extras collection, which will be a collection of obj
 
 **Note**: the same procedure for additional options can be applied also to the Extras objects.
 
-## Features: Mask Support
+## Mask Support
 
 With this feature, masks on the body can be activated depending on which Outfit piece is visible.
 

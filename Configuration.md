@@ -1,4 +1,4 @@
-The Configuration mode can be activated clicking on the Ui Configuration button (if Developer Tools in the add-on settings is active)
+The Configuration mode can be activated clicking on the UI Configuration button (if Developer Tools in the add-on settings is active)
 
 ![Screenshot 2023-11-07 222446](https://github.com/Mustard2/MustardUI/assets/60780948/c58f9777-1451-4ffe-b02f-89d2be0186de)
 

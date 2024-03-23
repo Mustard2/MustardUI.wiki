@@ -14,6 +14,7 @@
   *  [External Add-ons](External-Add-ons)
   *  [Links](Links)
   *  [Version and Others](version-and-others)
+* [Releasing the Model](releasing-the-model)
 * [Hints](Hints)
 * [Common Issues](Common-Issues)
 * [Contribute](Contribute)

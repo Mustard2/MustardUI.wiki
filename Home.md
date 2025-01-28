@@ -1,10 +1,3 @@
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/066fa6fc-a872-4989-9c76-10b9c48f6722" width="200" />
-</p>
-
-
-# MustardUI
-
 MustardUI is a Blender script that provides an intuitive and easy-to-use user interface for human models.
 
 **Note: do not download the file from the Code button, use the .zip file on the [latest release](https://github.com/Mustard2/MustardUI/releases/latest) instead.**

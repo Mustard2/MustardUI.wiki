@@ -1,6 +1,14 @@
 These are the steps to be followed in order to correctly install the UI in your model.
 
-* [Install MustardUI as a standard Blender add-on](https://docs.blender.org/manual/en/latest/editors/preferences/addons.html#installing-add-ons)
+## How to install
+
+There are two supported ways to install the add-on:
+
+- (Recommended) Install the add-on as a Blender extension, either from the [website](https://extensions.blender.org/add-ons/mustardui/) or in the Get Extensions panel of Blender settings. **This is the recommended method for installing the add-on, as it ensures automatic updates.**
+- Download the [latest version](https://github.com/Mustard2/MustardUI/releases/latest) from the Releases page, and install it as a Blender Extension or a Legacy Blender add-on. **Do not download the code from the repository! Only use the .zip files in the Release page.**
+
+## Developement Mode
+
 * In the add-on settings, enable the Developer Tools
 
 ![Screenshot 2023-11-07 221630](https://github.com/Mustard2/MustardUI/assets/60780948/723cebdc-9d20-4093-9745-a7bb36b50cac)

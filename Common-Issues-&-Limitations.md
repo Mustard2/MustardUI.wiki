@@ -1,10 +1,9 @@
+# Common Issues
+
 ### Duplicating models not working correctly
 
 Duplicating a model inside a scene will not create a new instance of the drivers necessary to correctly drive custom properties.
 In order to have another instance working as an independent model in MustardUI, do not duplicate an existing model in the scene, but Append a new one.
-
-
-***
 
 ### The add-on does not activate
 
@@ -12,3 +11,11 @@ In order to have another instance working as an independent model in MustardUI, 
 
 Cloning the repository generates a .zip file with the wrong MustardUI folder name, as the name of the branch is appended.
 Either download the [latest version](https://github.com/Mustard2/MustardUI/releases/latest) or rename the folder inside the zip to simply MustardUI.
+
+# Limitations
+
+### Armature Sub-Collections
+
+The sub-collections can be added to the UI only if they are at the second level. This is due to a Blender limitation on the UI.
+
+![Screenshot 2025-02-01 225132](https://github.com/user-attachments/assets/14ee239c-47f6-4e92-b877-c7da5bade1d3)

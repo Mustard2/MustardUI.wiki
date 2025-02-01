@@ -16,6 +16,6 @@ Either download the [latest version](https://github.com/Mustard2/MustardUI/relea
 
 ### Armature Sub-Collections
 
-The sub-collections can be added to the UI only if they are at the second level. This is due to a Blender limitation on the UI.
+The sub-collections can be added to the UI only if they are at most at the second level. This is due to a Blender limitation on the UI.
 
 ![Screenshot 2025-02-01 225132](https://github.com/user-attachments/assets/14ee239c-47f6-4e92-b877-c7da5bade1d3)

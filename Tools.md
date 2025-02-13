@@ -1,7 +1,5 @@
 ## Tools Options
 
-![image](https://github.com/Mustard2/MustardUI/assets/60780948/0c101e57-47ec-4b0f-bb2a-c93bcacf2577)
-
 In this section you can enable different tools that might be useful for the users. These are:
 * **Simplify**: this tool disables all the Blender features that might be useless when animating, to improve performance.
 * **Auto-Breath**: tool to animate a bone controlling the breath.

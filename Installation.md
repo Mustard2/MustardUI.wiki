@@ -4,7 +4,7 @@ These are the steps to be followed in order to correctly install the UI in your 
 
 There are two supported ways to install the add-on:
 
-- (Recommended) Install the add-on as a Blender extension, either from the [website](https://extensions.blender.org/add-ons/mustardui/) or in the Get Extensions panel of Blender settings. **This is the recommended method for installing the add-on, as it ensures automatic updates.**
+- (Recommended) Install the add-on as a Blender extension, either from the [website](https://extensions.blender.org/add-ons/mustardui/) or in the Get Extensions panel of Blender settings. **This is the recommended method for installing the add-on, as it ensures automatic updates.**. [More information on how to install Extensions is available on the official website.](https://extensions.blender.org/about/)
 - Download the [latest version](https://github.com/Mustard2/MustardUI/releases/latest) from the Releases page, and install it as a Blender Extension or a Legacy Blender add-on. **Do not download the code from the repository! Only use the .zip files in the Release page.**
 
 ## Developement Mode

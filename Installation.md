@@ -19,7 +19,7 @@ or alternatively if you are in Get Extensions panel, firstly open the Extension 
 
 * **click on the model armature** and the following tab should appear (press N on viewport if tabs are not available)
 
-![](https://i.ibb.co/3v1vWJP/configuration-panel-whereto.png)
+<img width="1003" alt="Screenshot 2025-03-30 at 23 03 21" src="https://github.com/user-attachments/assets/3ec6e3c8-bab7-4935-a1b7-c7826e384d0e" />
 
 **Note:** the MustardUI Configuration panel is shown only if a MustardUI wasn't defined on the model. Otherwise, if you enable the Developement Tools, the user MustardUI panel appears instead.
 

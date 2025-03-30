@@ -8,6 +8,8 @@ The guide provides a documentation for developers and creators to help them crea
 
 * [Installation](Installation)
 * [MustardUI Naming Convention](MustardUI-Naming-Convention)
+
+### Panels
 * [Configuration Mode](Configuration)
   *  [Quick Start](Quick-Start)
   *  [Body](Body)
@@ -19,6 +21,9 @@ The guide provides a documentation for developers and creators to help them crea
   *  [External Add-ons](External-Add-ons)
   *  [Links](Links)
   *  [Version and Others](version-and-others)
+* [Creator Tools](Creator-Tools)
+
+### Hints and others
 * [Releasing the Model](releasing-the-model)
 * [Hints](Hints)
 * [Common Issues & Limitations](Common-Issues-&-Limitations)

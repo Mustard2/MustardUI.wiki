@@ -4,6 +4,8 @@
 
 * [Installation](Installation)
 * [MustardUI Naming Convention](MustardUI-Naming-Convention)
+
+### Panels
 * [Configuration Mode](Configuration)
   *  [Quick Start](Quick-Start)
   *  [Body](Body)
@@ -16,6 +18,8 @@
   *  [Links](Links)
   *  [Version and Others](version-and-others)
 * [Creator Tools](Creator-Tools)
+
+### Hints and others
 * [Releasing the Model](releasing-the-model)
 * [Hints](Hints)
 * [Common Issues & Limitations](Common-Issues-&-Limitations)
@@ -28,6 +32,6 @@
 * [Model Selection](Model-Selection)
 * [Body](Body-Panel)
 
-### Useful Links
+### Hints and others
 * [Documentation](https://mustard3d.eu/documentation/#mustardui-and-tools)
 * [FAQs](https://mustard3d.eu/faqs/#3-mustardui-)

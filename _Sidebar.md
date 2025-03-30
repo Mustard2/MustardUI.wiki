@@ -37,6 +37,7 @@
 * [Outfits](Outfits-Panel)
 * [Hair](Hair-Panel)
 * [Armature](Armature-Panel)
+* [Simplify](Simplify-Panel)
 * [Physics](Physics-Panel)
 
 ### Hints and others

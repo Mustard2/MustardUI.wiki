@@ -28,6 +28,8 @@
 
 ## [User Guide](User-Guide)
 
+* [Installation](Installation)
+
 ### Panels
 * [Model Selection](Model-Selection)
 * [Body](Body-Panel)

@@ -1,6 +1,6 @@
 ## Clean Model tool
 
-![mustardui-clean-tool](https://github.com/user-attachments/assets/6c372a0b-179d-40dc-a588-7953d058a380)
+<img width="1263" alt="Screenshot 2025-03-31 at 00 09 46" src="https://github.com/user-attachments/assets/eb5db512-653a-4262-850b-5957d4f57567" />
 
 
 This tool cleans some settings and meshes in order to make the model lighter. Note that using this tool might delete some features of the model.

@@ -28,6 +28,3 @@ Several options are available once a bone collection is selected in the list.
 * **Default**: when the Armature bones are reset in the Armature panel, bone collections flagged as Default are shown, while the others are hidden.
 * **Outfit Switcher**: this option will enable automatic show/hide of layers depending on the visibility of the outfit piece selected. Note that if you only select a Collection, and the Object field is left void, the layer will be shown/hidden when accordingly to the collection visibility.
 
-**Note**: The settings for the UI are not disabled if the bone collection is not visible in the UI, therefore always remember to click on the pencil button to add them.
-
-

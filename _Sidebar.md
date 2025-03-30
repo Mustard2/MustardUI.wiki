@@ -22,7 +22,7 @@
 * [Contribute](Contribute)
 * [Migrating from Version 0.2x](Migrating-from-Version-0.2x)
 
-## User
+## [User Guide](User-Guide)
 
 * [Documentation](https://mustard3d.eu/documentation/#mustardui-and-tools)
 * [FAQs](https://mustard3d.eu/faqs/#3-mustardui-)

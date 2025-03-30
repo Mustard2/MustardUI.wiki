@@ -33,7 +33,11 @@
 ### Panels
 * [Model Selection](Model-Selection)
 * [Body](Body-Panel)
-* [Physics](Physics)
+* [Morphs](Morphs-Panel)
+* [Outfits](Outfits-Panel)
+* [Hair](Hair-Panel)
+* [Armature](Armature-Panel)
+* [Physics](Physics-Panel)
 
 ### Hints and others
 * [Documentation](https://mustard3d.eu/documentation/#mustardui-and-tools)

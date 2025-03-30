@@ -1,8 +1,10 @@
-Clean Model tool
+## Clean Model tool
 
-You can find a Clean model tool in the Developement Panel, after [enabling Developer Tools in the addon settings](Installation).
+This tool cleans some settings and meshes in order to make the model lighter. Note that using this tool might delete some features of the model.
 
-The tools are the following.
+You can find the Clean model tool in the Developement Panel, after [enabling Developer Tools in the addon settings](Installation).
+
+The tool settings are the following.
 
 - Deleted Unselected Outfits/Extras/Hair: with this option you can delete all the Outfits/Extras/Hair from the scene, except the ones selected in MustardUI. The tool will completely delete all data related to those objects. You might need to go to File -> Clean Up -> Recursive Un-used Data Blocks to remove also materials and images associated with the objects.
 - Remove Body/Outfit/Hair Custom Properties: with this option you delete all custom properties of the selected categories from the UI. This will delete data only in the UI, and will not modify or delete any external object/property.

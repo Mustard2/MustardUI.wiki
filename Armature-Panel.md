@@ -1,0 +1,1 @@
+In this section you can find the list of all layers of the character. You can safely switch them on/off depending on the bones you need, no performance impact here!

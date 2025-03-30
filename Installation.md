@@ -23,4 +23,4 @@ or alternatively if you are in Get Extensions panel, firstly open the Extension 
 
 **Note:** the MustardUI Configuration panel is shown only if a MustardUI wasn't defined on the model. Otherwise, if you enable the Developement Tools, the user MustardUI panel appears instead.
 
-If this is the first time you are installing the UI, i.e. you are not updating it, **follow the configuration guide**, otherwise the UI will not appear to users.
+If this is the first time you are installing the UI on your own model, **follow the configuration guide**, otherwise the UI will not appear to users.

@@ -5,7 +5,7 @@
 * [Installation](Installation)
 * [MustardUI Naming Convention](MustardUI-Naming-Convention)
 * [Configuration Mode](Configuration)
-  *  [Quick Start](Quick Start)
+  *  [Quick Start](Quick-Start)
   *  [Body](Body)
   *  [Outfits](Outfits)
   *  [Hair](Hair)

@@ -33,6 +33,7 @@
 ### Panels
 * [Model Selection](Model-Selection)
 * [Body](Body-Panel)
+* [Physics](Physics)
 
 ### Hints and others
 * [Documentation](https://mustard3d.eu/documentation/#mustardui-and-tools)

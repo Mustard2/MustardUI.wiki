@@ -7,6 +7,6 @@ In the Body properties, you can find all the properties related to the main char
 * Note: if deactivated, also the outfits normal nodes will be changed to the custom node.
 * Subdivision Surface: it decreases performance when activated. It smooths the mesh, at the cost of a high impact on performance. The bigger the level, the smoother the mesh will be, but also the performance hit. I suggest to enable it only when you need to check the details of collisions (for instance the skin on a outfit) and for renderings.
 * Note: disabling this for renderings, if the model uses Random Walk Subsurface Scattering, might create visible artifacts on the skin!
-* The remaining sections can contain various properties of the model, and depends on the model considered.
+* The remaining sections can contain various properties of the model, and depends on how the model has been configured by its creator.
 
 Note: some properties might be hidden until Advanced options is enabled (see Settings section of the documentation). For instance, the shader options of most of Mustard models are not available if Advanced options is disabled.

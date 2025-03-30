@@ -24,10 +24,10 @@
 
 ## [User Guide](User-Guide)
 
-Panels:
+### Panels
 * [Model Selection](Model-Selection)
 * [Body](Body-Panel)
 
-Useful Links:
+### Useful Links
 * [Documentation](https://mustard3d.eu/documentation/#mustardui-and-tools)
 * [FAQs](https://mustard3d.eu/faqs/#3-mustardui-)

@@ -1,3 +1,6 @@
+<img width="272" alt="Screenshot 2025-03-30 at 23 25 27" src="https://github.com/user-attachments/assets/d769c450-d5e9-4463-8270-ccc481117d9f" />
+
+
 In this section you can find the Morphs available, and related tools.
 
 - Morphs main switcher: the button near the Morphs panel activate/deactivate the morphs for the selected character. In order to use this button you should select the armature related to character considered. Activating the morphs can have a great negative impact on performance. I suggest to disable them when making the main animation, and switch it on for facial animations.

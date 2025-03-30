@@ -6,7 +6,6 @@ Click on the model Armature and press N in the Viewport to show the panels on th
 
 Some notes:
 
-* Properties/tools that can affect performance if activated/deactivated, are colored in red, to be more easy to spot in the text.
 * If (Advanced) is in front of a property, it will be available only if Advanced settings is enabled (see Settings panel in MustardUI).
 * If you put the mouse over any property in the MustardUI and wait some instants, an explanation of what that property is doing will appear.
 * If you have more MustardUI enabled models on the scene, and Viewport Model Selection is deactivated (see Settings section of the documentation), there will be an additional first panel where you can choose whose the model considered by MustardUI.

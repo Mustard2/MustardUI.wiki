@@ -1,6 +1,6 @@
 ## Check-list
 
-* End the configuration (click on the End Configuration button)
+* End the configuration (click on the End Configuration button). Do not leave a model in Configuration mode, as in some older MustardUI version this status might create issues.
 
 ## Useful links for users
 

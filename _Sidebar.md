@@ -15,6 +15,7 @@
   *  [External Add-ons](External-Add-ons)
   *  [Links](Links)
   *  [Version and Others](version-and-others)
+* [Creator Tools](Creator-Tools)
 * [Releasing the Model](releasing-the-model)
 * [Hints](Hints)
 * [Common Issues & Limitations](Common-Issues-&-Limitations)

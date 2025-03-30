@@ -23,6 +23,13 @@ Similarly to Body, the Global properties add some options in the UI to quickly e
 
 Similar to Outfits, [see the Outfits guide](Outfits#additional-properties).
 
-## Other Hair
+## Particle and Curve hair
+
+<img width="427" alt="Screenshot 2025-03-30 at 22 46 50" src="https://github.com/user-attachments/assets/14ca4e7f-1fb2-436a-bafb-a9c06c6eb02f" />
 
 In case Particle or Curves hair are available in the model, with these options enabled, they appear on the UI in the Hair section.
+
+<img width="963" alt="Screenshot 2025-03-30 at 22 44 52" src="https://github.com/user-attachments/assets/2503274c-9218-45e1-b5e6-1a16886c4dd7" />
+
+In the Particle Hair case, it is possible to enable the Hair Simulation for some particle systems (as in general not all hair systems might need physics simulation). Rename the Particle Hair system with an ending Dynamic to enable the button in the UI.
+

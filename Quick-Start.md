@@ -14,7 +14,9 @@ Depending on the options requested:
 
 Some other minor checks and additions are also set. All the settings imported with this operator can be changed in the Configuration menu.
 
-Also note that the same button is available in some other places of the Configuration panel. These other Smart Check buttons only checks settings for the associated panel.
+The same button is available in some other places of the Configuration panel. These other Smart Check buttons only checks settings for the associated panel.
+
+**Warning**: most of the Smart Check operations override available settings! Click on the button only if you can lose the options already set manually.
 
 ## Presets
 

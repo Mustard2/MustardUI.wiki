@@ -10,7 +10,7 @@ Some notes:
 * If you put the mouse over any property in the MustardUI and wait some instants, an explanation of what that property is doing will appear.
 * If you have more MustardUI enabled models on the scene, and Viewport Model Selection is deactivated (see Settings section of the documentation), there will be an additional first panel where you can choose whose the model considered by MustardUI.
 
-## Content
+# Content
 
 * [Installation](Installation)
 

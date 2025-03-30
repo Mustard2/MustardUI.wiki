@@ -19,5 +19,8 @@ The guide provides a documentation for developers and creators to help them crea
   *  [External Add-ons](External-Add-ons)
   *  [Links](Links)
   *  [Version and Others](version-and-others)
+* [Releasing the Model](releasing-the-model)
 * [Hints](Hints)
+* [Common Issues & Limitations](Common-Issues-&-Limitations)
+* [Contribute](Contribute)
 * [Migrating from Version 0.2x](Migrating-from-Version-0.2x)

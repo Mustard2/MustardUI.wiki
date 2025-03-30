@@ -12,7 +12,6 @@ Some notes:
 
 # Content
 
-* [Introduction](User-Guide)
 * [Installation](Installation)
 
 ### Panels

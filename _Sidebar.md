@@ -28,6 +28,7 @@
 
 ## [User Guide](User-Guide)
 
+* [Introduction](User-Guide)
 * [Installation](Installation)
 
 ### Panels

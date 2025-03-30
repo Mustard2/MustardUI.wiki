@@ -3,7 +3,7 @@ The panel is divided in following sections.
 * [Hair Collection](#hair-collection)
 * [Global Properties](#global-properties)
 * [Custom Properties](#custom-properties)
-* [Other Hair](#other-hair)
+* [Particle and Curve hair](#particle-and-curve-hair)
 
 ## Hair Collection
 

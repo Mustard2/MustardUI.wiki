@@ -9,3 +9,21 @@ Some notes:
 * If (Advanced) is in front of a property, it will be available only if Advanced settings is enabled (see Settings panel in MustardUI).
 * If you put the mouse over any property in the MustardUI and wait some instants, an explanation of what that property is doing will appear.
 * If you have more MustardUI enabled models on the scene, and Viewport Model Selection is deactivated (see Settings section of the documentation), there will be an additional first panel where you can choose whose the model considered by MustardUI.
+
+## Content
+
+* [Installation](Installation)
+
+### Panels
+* [Model Selection](Model-Selection)
+* [Body](Body-Panel)
+* [Morphs](Morphs-Panel)
+* [Outfits](Outfits-Panel)
+* [Hair](Hair-Panel)
+* [Armature](Armature-Panel)
+* [Simplify](Simplify-Panel)
+* [Physics](Physics-Panel)
+
+### Hints and others
+* [Performance Issues](Performance)
+* [FAQs](FAQs)

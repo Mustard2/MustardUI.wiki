@@ -12,6 +12,7 @@ Some notes:
 
 # Content
 
+* [Introduction](User-Guide)
 * [Installation](Installation)
 
 ### Panels
@@ -26,4 +27,5 @@ Some notes:
 
 ### Hints and others
 * [Performance Issues](Performance)
+* [Hints](User-Hints)
 * [FAQs](FAQs)

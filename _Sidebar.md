@@ -43,4 +43,5 @@
 
 ### Hints and others
 * [Performance Issues](Performance)
+* [Hints](User-Hints)
 * [FAQs](FAQs)

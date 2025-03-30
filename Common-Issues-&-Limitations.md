@@ -14,6 +14,10 @@ Either download the [latest version](https://github.com/Mustard2/MustardUI/relea
 
 # Limitations
 
+### Hierarchy for Outfits/Extras
+
+The maximum hierarchy levels from the main parent is three childrens (children of children of children). This is to avoid cluttering the UI with unnecessary complex hierarchies. If you want to change this paramenter for your model, search and change MustardUI_RigSettings.objects_max_hierarchy_level from the Python console.
+
 ### Armature Sub-Collections
 
 The sub-collections can be added to the UI only if they are at most at the second level. This is due to a Blender limitation on the UI.

@@ -9,9 +9,13 @@ There are two supported ways to install the add-on:
 
 ## Developement Mode
 
-* In the add-on settings, enable the Developer Tools
+* In the Add-ons settings, enable the Developer Tools
 
 ![Screenshot 2023-11-07 221630](https://github.com/Mustard2/MustardUI/assets/60780948/723cebdc-9d20-4093-9745-a7bb36b50cac)
+
+or alternatively if you are in Get Extensions panel, firstly open the Extension details
+
+<img width="670" alt="Screenshot 2025-03-31 at 00 12 30" src="https://github.com/user-attachments/assets/14f6d394-6c78-4c25-a88c-267f96ef61be" />
 
 * **click on the model armature** and the following tab should appear (press N on viewport if tabs are not available)
 

@@ -1,5 +1,8 @@
 ## Clean Model tool
 
+![mustardui-clean-tool](https://github.com/user-attachments/assets/6c372a0b-179d-40dc-a588-7953d058a380)
+
+
 This tool cleans some settings and meshes in order to make the model lighter. Note that using this tool might delete some features of the model.
 
 You can find the Clean model tool in the Developement Panel, after [enabling Developer Tools in the addon settings](Installation).

@@ -14,6 +14,8 @@ Depending on the options requested:
 
 Some other minor checks and additions are also set. All the settings imported with this operator can be changed in the Configuration menu.
 
+Also note that the same button is available in some other places of the Configuration panel. These other Smart Check buttons only checks settings for the associated panel.
+
 ## Presets
 
 <img width="385" alt="Screenshot 2025-03-30 at 22 18 19" src="https://github.com/user-attachments/assets/e6c0c7b3-2249-444f-b2a7-b5c7e56b74ca" />

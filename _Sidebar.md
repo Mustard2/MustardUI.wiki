@@ -41,5 +41,5 @@
 * [Physics](Physics-Panel)
 
 ### Hints and others
-* [Documentation](https://mustard3d.eu/documentation/#mustardui-and-tools)
+* [Performance Issues](Performance)
 * [FAQs](FAQs)

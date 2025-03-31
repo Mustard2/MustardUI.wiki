@@ -1,3 +1,7 @@
+## Simplify
+
+If the model provides this function, you can enable this feature. [More information in the dedicated user guide page.](Simplify)
+
 ## Clean Model tool
 
 <img width="1263" alt="Screenshot 2025-03-31 at 00 09 46" src="https://github.com/user-attachments/assets/eb5db512-653a-4262-850b-5957d4f57567" />

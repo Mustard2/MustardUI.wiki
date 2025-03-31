@@ -1,6 +1,8 @@
 ## Simplify
 
-If the model provides this function, you can enable this feature. [More information in the dedicated user guide page.](Simplify)
+If the model provides this function, you can enable this feature. [More information in the dedicated user guide page.](Simplify-Panel)
+
+If the model does not provide a Simplify panel, you can try to enable it yourself. [Check the Developer guide for more information.](Tools)
 
 ## Clean Model tool
 

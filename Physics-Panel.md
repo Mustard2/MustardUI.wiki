@@ -40,3 +40,5 @@ In this panel you can bake the simulation for the objects in the scene (not only
 - In some cases, the cages might show an odd behaviour. In particular, this might happen if the body/outfit mesh is changed by Morphs or manually via shape keys/sculpting/edit mode. Most of the times, the issues can be solved with a rebinding. A rebinding button is available in the Physics Panel to rebind all the available Mesh/Surface deform and Smooth correction modifiers associated to the Physics items of the current (selected) model.
 
 <img width="262" alt="Screenshot 2025-03-30 at 23 41 13" src="https://github.com/user-attachments/assets/b6f15a6d-0c0c-4eae-b2de-82f1ecac2fe9" />
+
+- If a full body collision cage is available, and Collision Collections are not assigned to other cages, issues such as distorted/odd physics simulations might appear. In order to solve this issue, create a Collection and assign it as the Collision Collection in the Collision settings of the Physics item (either in MustardUI or in the standard Blender Physics settings of the object).

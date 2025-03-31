@@ -1,13 +1,31 @@
 Additional tools for creators are available.
 
-- Hair Cage tool (https://s3.gifyu.com/images/b2AXy.gif).
-- IK Spline tool.
+## Hair Cage tool
+
+Create a cage around a very dense mesh, in order to get cheaper physics simulations. One notable example is the hair, from which the name of the tool.
+
+Example [video](https://s3.gifyu.com/images/b2AXy.gif).
+
+## IK Spline tool
+
+Add an IK Spline tool to a chain of bones (not necessarily connected).
 
 ![Image](https://github.com/user-attachments/assets/038412e4-7f3a-4e7c-90ac-83c005ddbe34)
 
-- Jiggle Cage tool (https://s3.gifyu.com/images/b2AXG.gif).
-- Bone Physics tool.
+## Jiggle Cage tool
+
+Tool to quickly create a jiggle cage from the selection of vertices on edit mode. This cage might be good if no collision with the body mesh is expected, otherwise more precise solution than this tool might be preferred.
+
+Example [video](https://s3.gifyu.com/images/b2AXG.gif).
+
+## Bone Physics tool
+
+Tool to assign cloth physics simulation to a chain of bones. Only a chain of connected bones can be used.
 
 ![Image](https://github.com/user-attachments/assets/b0a24bf4-fb63-435b-a5f4-7c053152f9d0)
 
-- Collision Cage tool.
+## Collision Cage tool
+
+Tool to create a cage collision from the selected object in Object mode, or from part of a body using the vertices selected in Edit mode.
+
+**Note**: Adding a whole body collision cage might create issues with the jiggle and other body cages, especially if those collides at frame 0 by default. It is highly suggested to create a Collection and assign it to all cages that collides with the body collision cage, as the Collision Collection in the Physics settings. In this way only the object within this collection will act as colliders. For instance, cages for thighs collides with full body collision cages, and should have a Collision Collection assigned; but a hair cage might not need a Collision Cage as in general it does not collide with the body (and if it does, it can be quickly solved with a bit of sculpting).

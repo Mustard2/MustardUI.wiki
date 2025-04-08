@@ -18,6 +18,10 @@ The same button is available in some other places of the Configuration panel. Th
 
 **Warning**: most of the Smart Check operations override available settings! Click on the button only if you can lose the options already set manually.
 
+## MustardUI Naming Convention
+
+See the [previous chapter](MustardUI-Naming-Convention) for more information.
+
 ## Presets
 
 <img width="385" alt="Screenshot 2025-03-30 at 22 18 19" src="https://github.com/user-attachments/assets/e6c0c7b3-2249-444f-b2a7-b5c7e56b74ca" />

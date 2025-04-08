@@ -1,7 +1,3 @@
-At the moment, only one add-on is supported.
-
-## Diffeomorphic Support
-
 If you have the addon Diffeomorphic enabled, and your model is Daz based, you might want to include some morphs from Diffeomorphic on MustardUI.
 
 ![image](https://github.com/Mustard2/MustardUI/assets/60780948/06d19b02-e5f5-44e8-a5cd-b32d587e9ff8)

@@ -18,7 +18,7 @@ The guide provides a documentation for developers and creators to help them crea
   *  [Armature](Armature)
   *  [Physics](Physics)
   *  [Tools](Tools)
-  *  [External Add-ons](External-Add-ons)
+  *  [Morphs (Diffeomorphic)](Morphs-(Diffeomorphic))
   *  [Links](Links)
   *  [Version and Others](version-and-others)
 * [Creator Tools](Creator-Tools)

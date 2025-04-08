@@ -12,7 +12,9 @@ Additional features:
 ## General properties
 
 In this section we have some General Settings:
-* **Nude** outfit: turn on/off the Nude "outfit" in the Outfits list, which can be useful for SFW models
+* **Nude outfit**: turn on/off the Nude "outfit" in the Outfits list, which can be useful for SFW models
+* **Physics Support**: if enabled, a physics button is added near all outfit pieces with a cloth, soft body or collision modifier. Moreover, the physics frames of the outfits are affected by changes in the Cache panel in the Physics panel (if enabled)
+* **Add Objects in sub-collections**: if enabled, also sub-collections of the main outfit collection are considered to create the list of outfit pieces
 * **Additional Outfit Options**: as for the Body additional options, you can name shape-keys and specif nodes to make some options appear in the UI. This is a global switcher for Oufit additional options: if disabled no additional option will be shown in the UI.
 
 ## Outfits List (How to add Outfits)

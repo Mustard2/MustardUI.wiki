@@ -42,3 +42,5 @@ In this panel you can bake the simulation for the objects in the scene (not only
 <img width="262" alt="Screenshot 2025-03-30 at 23 41 13" src="https://github.com/user-attachments/assets/b6f15a6d-0c0c-4eae-b2de-82f1ecac2fe9" />
 
 - If a full body collision cage is available, and Collision Collections are not assigned to other cages, issues such as distorted/odd physics simulations might appear. In order to solve this issue, create a Collection and assign it as the Collision Collection in the Collision settings of the Physics item (either in MustardUI or in the standard Blender Physics settings of the object).
+
+- Collisions might not work if the collision mesh is not visible. Make it visible by clicking on the cage button near the collision one in the Physics panel. Unfortunately this is a Blender bug.

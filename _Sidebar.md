@@ -43,5 +43,6 @@
 
 ### Hints and others
 * [Performance Issues](Performance)
+* [Outfits and Physics](Outfits-And-Physics)
 * [Hints](User-Hints)
 * [FAQs](FAQs)

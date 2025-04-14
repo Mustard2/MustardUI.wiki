@@ -13,7 +13,7 @@ The main features are:
 * Any Blender property can be added with a simple right-click to Body, Outfit and Hair panels
 * Simplify button to quickly turn off modifiers and settings that can decrease Viewport performance
 * Diffeomorphic Daz Morphs support for Daz based models
-* Various other tools for animators (physics panel, lattice tool, and many others)
+* Various other tools for creators and animators (physics panel, and many others)
 
 ![](https://i.ibb.co/2v8m743/Immagine-2022-11-26-011024.png)
 ![](https://i.ibb.co/z7gbkC9/Immagine-2022-11-26-011007.png)

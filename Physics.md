@@ -15,3 +15,10 @@ The item added should be visible in the Physics list. It is important to choose 
 - **Single Item**: An item with Physics modifiers acting only on itself.
 - **Bone Driver**: An item with Physics which drives the motion of bones.
 
+## Setup Outfit Physics tool (Experimental)
+
+This tool can be used to add Surface Deform modifiers to the outfits. In other words, it allows the Physics items to also affect the Outfits.
+
+The tool checks if the outfit intersects with the physics item before adding the Surface Deform modifier, in order to avoid adding expensive modifiers that would not affect the mesh.
+
+In addition, the intersections are saved to be used by the Physics panel when physics is enabled/disabled (globally or by single physics items). It is then important to use again the Setup Outfit Physics tool is some physics items are added/removed, or if their mesh is changed. If you wish, this feature can be completely disabling by clicking on the X button near the Setup Outfit Physics: this will remove the intersection data (but **not** the Surface Deform modifiers!).

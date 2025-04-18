@@ -16,9 +16,11 @@ Add an IK Spline tool to a chain of bones (not necessarily connected).
 
 Tool to quickly create a jiggle cage from the selection of vertices on edit mode. This cage might be good if no collision with the body mesh is expected, otherwise more precise solution than this tool might be preferred.
 
+Example [video](https://s3.gifyu.com/images/b2AXG.gif).
+
 **Note**: if the direction of the pin group is inverted, try to use the opposite sign, e.g. "-Y" if you tried "+Y". If needed, you can also change the axis, e.g. "+Z" if you need the pin group to increase from up up to down.
 
-Example [video](https://s3.gifyu.com/images/b2AXG.gif).
+**Note**: sometime the cage generation might fail to bind, and it happens if the model body has dependency cycles. This is not a bug of the tool, but a Blender constraint to avoid the Surface Deform modifiers to create further dependency cycles. In order to solve the issue, the dependency cycles must be fixed, and then the cage generation can be re-attempted.
 
 ## Bone Physics tool
 

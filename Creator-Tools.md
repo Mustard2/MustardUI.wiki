@@ -28,6 +28,8 @@ Tool to assign cloth physics simulation to a chain of bones. Only a chain of con
 
 ![Image](https://github.com/user-attachments/assets/b0a24bf4-fb63-435b-a5f4-7c053152f9d0)
 
+**Note**: Do NOT parent the armature to the model armature by Child Of constraints: this will break the Bone Physics tool! Use the correct Parent option in Blender. For instance, in the video above, select the Hair Armature in Object mode (not in Pose mode!), select the head bone, press Ctrl + P and select Bone.
+
 ## Collision Cage tool
 
 Tool to create a cage collision from the selected object in Object mode, or from part of a body using the vertices selected in Edit mode.

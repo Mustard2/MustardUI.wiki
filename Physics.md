@@ -15,10 +15,16 @@ The item added should be visible in the Physics list. It is important to choose 
 - **Single Item**: An item with Physics modifiers acting only on itself.
 - **Bone Driver**: An item with Physics which drives the motion of bones.
 
-## Setup Outfit Physics tool (Experimental)
+## Setup Outfit Physics tool
 
 This tool can be used to add Surface Deform modifiers to the outfits. In other words, it allows the Physics items to also affect the Outfits.
 
 The tool checks if the outfit intersects with the physics item before adding the Surface Deform modifier, in order to avoid adding expensive modifiers that would not affect the mesh.
 
 In addition, the intersections are saved to be used by the Physics panel when physics is enabled/disabled (globally or by single physics items). It is then important to use again the Setup Outfit Physics tool is some physics items are added/removed, or if their mesh is changed. If you wish, this feature can be completely disabling by clicking on the X button near the Setup Outfit Physics: this will remove the intersection data (but **not** the Surface Deform modifiers!).
+
+#### Note on the Attempt Fix
+
+There are two possible fixes for the Concave faces binding error provided in this tool:
+- **Subdivision** (Hacky and not always effective, non-destructive): Attempt the binding with a higher level of subdivision. This is not guaranteed to succeed, and it requires the subdivision modifier to be on for the mesh to follow the body. However, this tool do not modify the mesh.
+- **Concave Split**: Attempt a binding using a Concave Split on the body mesh first. This has a much higher success rate, and it does not require expensive modifiers to be on to use the cages. However, it does modify the mesh: make a backup before using this option!

@@ -14,7 +14,7 @@
   *  [Armature](Armature)
   *  [Physics](Physics)
   *  [Tools](Tools)
-  *  [Morphs (Diffeomorphic)](Morphs-(Diffeomorphic))
+  *  [Morphs](Morphs)
   *  [Links](Links)
   *  [Version and Others](version-and-others)
 * [Creator Tools](Creator-Tools)

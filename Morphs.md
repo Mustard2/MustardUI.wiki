@@ -8,7 +8,7 @@ There are three different type of Morph implemented:
 
 The non-Generic models are simply preset import settings that help the setup. But it is also possible to use the Generic mode for Diffeomorphic models and setup the Morphs manually.
 
-### Generic
+## Generic
 
 ![Immagine 2025-05-03 174810](https://github.com/user-attachments/assets/675256dd-d2c5-4465-bd80-c3b80dd79bce)
 
@@ -20,7 +20,7 @@ When some Morphs are found, clicking on the Section on the list makes a list of 
 
 **Note**: Changes to the Sections Strings and Custom Properties/Shape Keys options are not applied automatically. If you change those options, or add more Custom properties/Shape Keys that you want to add to the Morphs panel, re-run the Search and Add Morphs operator.
 
-### Diffeomorphic Genesis 8/9
+## Diffeomorphic Genesis 8/9
 
 ![Immagine 2025-05-03 174728](https://github.com/user-attachments/assets/94887dea-b881-405b-952f-0ead04504ab9)
 
@@ -30,7 +30,7 @@ After this first configuration, you can also add new custom Sections with the sa
 
 **Note**: Changes to the Sections Strings and Custom Properties/Shape Keys options are not applied automatically. If you change those options, or add more Custom properties/Shape Keys that you want to add to the Morphs panel, re-run the Search and Add Morphs operator.
 
-#### Prevent Drivers disabling on Morphs disabling
+### Prevent Drivers disabling on Morphs disabling
 
 Since the Diffeomorphic support of MustardUI includes the possibility to disable the Morphs entirely (to get better performance), we might also want to define exceptions to this process. In fact, with **Disable Exceptions** it is possible to specify some specific morphs to not disable when morphs are disabled.
 

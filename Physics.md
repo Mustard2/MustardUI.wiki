@@ -21,7 +21,9 @@ This tool can be used to add Surface Deform modifiers to the outfits. In other w
 
 The tool checks if the outfit intersects with the physics item before adding the Surface Deform modifier, in order to avoid adding expensive modifiers that would not affect the mesh.
 
-In addition, the intersections are saved to be used by the Physics panel when physics is enabled/disabled (globally or by single physics items): when an outfit is shown/hidden in MustardUI, only the intersecting cages with that specifig outfit piece will be activated, preventing unnecessary expensive computations on other hidden outfits. It is then important to use again the Setup Outfit Physics tool is some physics items are added/removed, or if their mesh is changed. If you wish, this feature can be completely disabling by clicking on the X button near the Setup Outfit Physics: this will remove the intersection data (but **not** the Surface Deform modifiers!).
+In addition, the intersections are saved to be used by the Physics panel when physics is enabled/disabled (globally or by single physics items): when an outfit is shown/hidden in MustardUI, only the intersecting cages with that specifig outfit piece will be activated, preventing unnecessary expensive computations on other hidden outfits.
+
+It is then important to use again the Setup Outfit Physics tool is some physics items are added/removed, or if their mesh is changed. If you wish, this feature can be completely disabling by clicking on the X button near the Setup Outfit Physics: this will remove the intersection data (but **not** the Surface Deform modifiers!).
 
 #### Note on the Attempt Fix
 

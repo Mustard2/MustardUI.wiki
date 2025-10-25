@@ -22,10 +22,5 @@ The same button is available in some other places of the Configuration panel. Th
 
 See the [previous chapter](MustardUI-Naming-Convention) for more information.
 
-## Presets
-
-<img width="385" alt="Screenshot 2025-03-30 at 22 18 19" src="https://github.com/user-attachments/assets/e6c0c7b3-2249-444f-b2a7-b5c7e56b74ca" />
-
-If some options are used often to configure some models, it is also possible to add presets that can be recalled on any other model configuration. It does not save Body Sections, Outfits collections, Armature bone collections, Physics items, Links and Custom properties.
 
 

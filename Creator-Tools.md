@@ -24,7 +24,7 @@ Example [video](https://s3.gifyu.com/images/b2AXG.gif).
 
 ## Bone Physics tool
 
-Tool to assign cloth physics simulation to a chain of bones. Only a chain of connected bones can be used.
+Tool to assign cloth physics simulation to a chain of bones. There is also an option to create bone physics for several disconnected bone chains.
 
 ![Image](https://github.com/user-attachments/assets/b0a24bf4-fb63-435b-a5f4-7c053152f9d0)
 

@@ -26,13 +26,11 @@ Similar to Outfits, [see the Outfits guide](Outfits#additional-properties).
 
 ## Hair Switcher Collection
 
-<video width="320" height="240" controls>
-  <source src="https://files.catbox.moe/e6dcd2.mp4" type="video/mp4">
-</video>
-
 When an Outfit has a dedicate hair style (e.g. an helmet or a hat), the standard Hair can be hidden. Setting this collection, all the Objects inside it will disable the standard Hair in favor of the Object itself.
 
 To simplify the setup, drag and drop the Object on the Hair Switcher Collection by linking them (press Ctrl while drag and dropping in the collection). In this way you can have the Object as Outfit piece and as a Switcher for this hair functionality.
+
+See the dedicated video: https://files.catbox.moe/e6dcd2.mp4
 
 Note that this works only for Mesh type objects, not Armature.
 

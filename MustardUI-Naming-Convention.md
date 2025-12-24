@@ -18,7 +18,7 @@ Even if not strictly necessary, it is highly advised to use the MustardUI naming
 
 A tool is available to quickly rename the Outfits with MustardUI Naming Convention. In Configuration mode, you can right click on any collection (even if not already added as Outfit), and select Rename Outfit.
 
-A tool will appear that will try to infer the name of the outfit pieces from the Outfit name provided. This is created with some standard and fixed rules, which might not apply in any case.
+A tool will appear that will try to infer the name of the outfit pieces from the Outfit name provided. This is created with some standard and fixed rules, which might not apply in any case. If the guessed names are not correct, it is possible to quickly change the name of the single outfit pieces directly from the tool.
 
 See the image below for more details on how it works.
 

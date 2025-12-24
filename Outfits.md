@@ -29,6 +29,7 @@ The Outfit then appears in the list and is shown in the UI.
 
 There are several buttons:
 * the first two buttons can be used to move the Outfits in the list (the order in this list is used as the order in the UI)
+* a button to rename the outfit (see the bottom part of [MustardUI-Naming-Convetion](MustardUI-Naming-Convetion)
 * the X button removes the Outfit from the UI
 * the trash button removes **and delete** the Outfit from the UI. This means that the collection and the Objects are completely deleted from the Blender file
 

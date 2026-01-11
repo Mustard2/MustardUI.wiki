@@ -1,6 +1,7 @@
 The panel is divided in following sections.
 
 * [General Settings](#general-settings)
+* [Optimization Settings](#optimization-settings)
 * [Outfits List (How to add Outfits)](#outfits-list)
 * [Global Properties](#global-properties)
 * [Additional properties](#additional-properties)
@@ -9,13 +10,23 @@ The panel is divided in following sections.
 Additional features:
 * [Mask Support](#mask-support)
 
-## General properties
+## General Settings
 
 In this section we have some General Settings:
+
 * **Nude outfit**: turn on/off the Nude "outfit" in the Outfits list, which can be useful for SFW models
 * **Physics Support**: if enabled, a physics button is added near all outfit pieces with a cloth, soft body or collision modifier. Moreover, the physics frames of the outfits are affected by changes in the Cache panel in the Physics panel (if enabled)
 * **Add Objects in sub-collections**: if enabled, also sub-collections of the main outfit collection are considered to create the list of outfit pieces
 * **Additional Outfit Options**: as for the Body additional options, you can name shape-keys and specif nodes to make some options appear in the UI. This is a global switcher for Oufit additional options: if disabled no additional option will be shown in the UI.
+
+## Optimization Settings
+
+In this section some options can be enabled to let MustardUI optimize some features of the Outfits while they're switched on/off. All these settings has been tested and they can improve the performance of the model, especially if there are a lot of outfits.
+
+* **Disable Armature Modifiers on Switch**: disables the Armature modifiers when the Outfit is not in use
+* **Disable Heavy Modifiers on Switch**: disables some heavy modifiers on switch (Smooth Correction, Subdivision Surface and Shirnkwrap only)
+* **Disable Shape Keys (and their drivers) on Switch**: disables the shape keys and their drivers when the outfits are not in use
+* **Update Drivers on Switch**: updates drivers on switch. It is adviced to left this on, unless there are some problems with the drivers when switching on/off the outfits. This does not change the viewport performance, but might speed up the outfit visibility operators if switched off
 
 ## Outfits List (How to add Outfits)
 

@@ -28,6 +28,8 @@ In this section some options can be enabled to let MustardUI optimize some featu
 * **Disable Shape Keys (and their drivers) on Switch**: disables the shape keys and their drivers when the outfits are not in use
 * **Update Drivers on Switch**: updates drivers on switch. It is adviced to left this on, unless there are some problems with the drivers when switching on/off the outfits. This does not change the viewport performance, but might speed up the outfit visibility operators if switched off
 
+**Note**: Some options require to manually switch any Outfit in the Outfit list (out of Configuration mode). This is because the optimizations are enabled only on the Outfit switch. The same for the Extras outfits, to enable the optimizations you might need to make them visibile and back to hidden. This procedure should be done only once after enabling the Optimization features.
+
 ## Outfits List (How to add Outfits)
 
 The next part is the Outfit List. To add some outfits, just click on a Collection containing the outfit pieces and click on Add outfit.

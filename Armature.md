@@ -3,7 +3,7 @@
 The panel is divided in following sections.
 
 * [General Settings](#general-settings)
-* [Bone Collections (How to add to the UI)](#bone-collections)
+* [Bone Collections (How to add to the UI)](#bone-collections-how-to-add-to-the-ui)
 
 ## General Settings
 

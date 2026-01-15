@@ -1,3 +1,7 @@
+## Optimization options
+
+In the Outfit panel of the Configuration mode, you can find several options to enable optimization features. If there is no incompatibility, it is advised to turn them on, as they are disabled by default to avoid any confusion.
+
 ## Simplify
 
 If the model provides this function, you can enable this feature. [More information in the dedicated user guide page.](Simplify-Panel)

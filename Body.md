@@ -27,7 +27,10 @@ You can add **Custom Properties** to the Body panel. To do this:
 
 Available options:
 
-- **Add to MustardUI (Un-sorted)**: Adds the property to Body properties without assigning it to a section.
+- **Add to MustardUI (Un-sorted)**
+
+  Adds the property to Body properties without assigning it to a section.
+
 - **Add to _Outfit Name_**: Adds the property to a specific outfit. This is only available when selecting an outfit piece already added to MustardUI.
 - **Add to MustardUI (Section)**: Adds the property to a section. You will be prompted to select the section. Only available if a section already exists.
 - **Add to MustardUI Outfit/Hair**: Similar to the previous option, but assigns the property to a specific outfit or hair.
@@ -44,17 +47,20 @@ From this panel you can:
 - Use **Custom Properties Smart Check** (magnifying glass icon)
 - Modify the order of properties
 - Delete properties
-- Change settings based on property type:
-  - **FLOAT**: min/max, default value, description, or force to **INT** or **BOOLEAN**
-  - **BOOLEAN**: toggle on/off
-  - **Linked properties**: manage links
-
-<img src="https://i.ibb.co/CtD2h42/custom-props-settings-body-expand.png" alt="Custom Properties Expanded Panel"/>
+- Change settings based on property type, see panel below
 
 Additional options:
 
 - Show icons in the UI (not recommended if using sections)
 - Sort properties by name instead of list order
+
+### Single Property panel
+
+<img width="641" height="321" alt="Screenshot 2026-01-20 at 22 00 17" src="https://github.com/user-attachments/assets/4f2d9618-5e3d-4d05-9e98-65f8989c5f61" />
+
+In this panel several settings related to single custom properties can be modified.
+
+
 
 ### Custom Properties Smart Check
 

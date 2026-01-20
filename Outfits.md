@@ -86,9 +86,8 @@ Options include:
 
 * **Custom Properties Smart Check**: Automatically detect and add properties.
 * Modify order, delete properties, and adjust settings.
-* Force FLOAT properties to behave as INT or BOOLEAN.
-* Link multiple properties together for single control.
-* Assign properties to a specific outfit if needed.
+
+As for Body Custom Properties, it is also possible to link several properties in order to control them with one unique property.
 
 ### Single Custom Properties Settings
 

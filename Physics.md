@@ -28,5 +28,9 @@ It is then important to use again the Setup Outfit Physics tool is some physics 
 #### Note on the Attempt Fix
 
 There are two possible fixes for the Concave faces binding error provided in this tool:
-- **Subdivision** (Hacky and not always effective, non-destructive): Attempt the binding with a higher level of subdivision. This is not guaranteed to succeed, and it requires the subdivision modifier to be on for the mesh to follow the body. However, this tool do not modify the mesh.
-- **Concave Split**: Attempt a binding using a Concave Split on the body mesh first. This has a much higher success rate, and it does not require expensive modifiers to be on to use the cages. However, it does modify the mesh: make a backup before using this option!
+
+- **Subdivision** (Hacky and not always effective, non-destructive)  
+  Attempt the binding with a higher level of subdivision. This is not guaranteed to succeed, and it requires the subdivision modifier to be on for the mesh to follow the body. However, this tool do not modify the mesh.
+
+- **Concave Split**  
+  Attempt a binding using a Concave Split on the body mesh first. This has a much higher success rate, and it does not require expensive modifiers to be on to use the cages. However, it does modify the mesh: make a backup before using this option!

@@ -6,6 +6,7 @@ MustardUI provides several options to quickly set up a working UI for your model
 
 <img width="385" alt="Screenshot 2025-03-30 at 22 10 02" src="https://github.com/user-attachments/assets/029fb9ff-fa97-416c-9296-338db26ccaf1" />
 
+
 The **Smart Check** function automatically evaluates the scene and applies recommended settings to make the UI functional.
 
 Depending on the options requested:

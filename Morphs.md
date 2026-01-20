@@ -23,7 +23,8 @@ Once the Sections has been setup, the Search and Add Morphs button should become
 
 When some Morphs are found, clicking on the Section on the list makes a list of Morphs appear. From that list you can re-order, rename or delete the Morphs.
 
-**Note**: Changes to the Sections Strings and Custom Properties/Shape Keys options are not applied automatically. If you change those options, or add more Custom properties/Shape Keys that you want to add to the Morphs panel, re-run the Search and Add Morphs operator.
+> **Note**  
+  Changes to the Sections Strings and Custom Properties/Shape Keys options are not applied automatically. If you change those options, or add more Custom properties/Shape Keys that you want to add to the Morphs panel, re-run the Search and Add Morphs operator.
 
 ## Diffeomorphic Genesis 8/9
 
@@ -33,7 +34,8 @@ In this mode, a first run with the Search and Add Morphs button is necessary. Yo
 
 After this first configuration, you can also add new custom Sections with the same procedure as in the Generic case (see above).
 
-**Note**: Changes to the Sections Strings and Custom Properties/Shape Keys options are not applied automatically. If you change those options, or add more Custom properties/Shape Keys that you want to add to the Morphs panel, re-run the Search and Add Morphs operator.
+> **Note**  
+  Changes to the Sections Strings and Custom Properties/Shape Keys options are not applied automatically. If you change those options, or add more Custom properties/Shape Keys that you want to add to the Morphs panel, re-run the Search and Add Morphs operator.
 
 ### Prevent Drivers disabling on Morphs disabling
 

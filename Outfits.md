@@ -85,7 +85,7 @@ After adding custom properties, a panel appears:
 Options include:
 
 * **Custom Properties Smart Check**: Automatically detect and add properties.
-* Modify order, delete properties, and adjust settings (min/max, default value, description).
+* Modify order, delete properties, and adjust settings.
 * Force FLOAT properties to behave as INT or BOOLEAN.
 * Link multiple properties together for single control.
 * Assign properties to a specific outfit if needed.
@@ -94,9 +94,12 @@ Options include:
 
 <img width="641" height="392" alt="Screenshot 2026-01-20 at 22 11 12" src="https://github.com/user-attachments/assets/d0ded908-559a-45ff-9df7-cce6feeb2254" />
 
-Some settings are self-explanatory for individual custom properties. One particularly useful option is:
+Some settings are self-explanatory for individual custom properties. Some particularly useful options are:
 
-* **Actions on Switch**:  
+* **Force type**  
+  FLOAT properties to behave as INT or BOOLEAN.
+
+* **Actions on Switch**  
   When set to **Enable/Disable**, the custom property will automatically be set to its maximum value or 0, respectively, when the outfit or outfit piece is switched on or off.
 
 

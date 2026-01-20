@@ -58,7 +58,7 @@ To add an outfit:
 
 The outfit will then appear in the list and be visible in the UI.
 
-![Outfit UI example](https://github.com/Mustard2/MustardUI/assets/60780948/09a1777e-fd9b-4466-91fe-af7215677e48)
+<img width="236" height="150" src="https://github.com/user-attachments/assets/b33c2f90-c2d2-4dfe-a3f5-dbda2f0ea6ea" />
 
 Available buttons:
 

@@ -16,7 +16,7 @@ Global Properties control buttons in the UI that automatically switch on/off cer
 
 ## Custom Properties
 
-<img align="right" src="https://github.com/user-attachments/assets/fc8588eb-fc45-47c1-b92c-12509dbc48f8" width="250" alt="Custom Properties Menu"/>
+<img align="right" src="https://github.com/user-attachments/assets/cc6255b6-bf94-48a4-bea0-b4c6e4cd3642" width="250" alt="Custom Properties Menu"/>
 
 You can add **Custom Properties** to the Body panel. To do this:
 

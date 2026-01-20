@@ -8,7 +8,7 @@ The Body panel contains all the properties related to the main character mesh. Y
 
 ## Global Properties
 
-<img align="right" src="https://github.com/Mustard2/MustardUI/assets/60780948/6fc064f7-225d-4c3f-9cd7-b8c293e160ac" width="210" alt="Global Properties"/>
+<img align="right" src="https://github.com/Mustard2/MustardUI/assets/60780948/6fc064f7-225d-4c3f-9cd7-b8c293e160ac" width="250" alt="Global Properties"/>
 
 Global Properties control buttons in the UI that automatically switch on/off certain model settings.
 
@@ -18,7 +18,7 @@ Global Properties control buttons in the UI that automatically switch on/off cer
 
 ## Custom Properties
 
-<img align="right" src="https://github.com/user-attachments/assets/fc8588eb-fc45-47c1-b92c-12509dbc48f8" width="210" alt="Custom Properties Menu"/>
+<img align="right" src="https://github.com/user-attachments/assets/fc8588eb-fc45-47c1-b92c-12509dbc48f8" width="250" alt="Custom Properties Menu"/>
 
 You can add **Custom Properties** to the Body panel. To do this:
 
@@ -27,14 +27,20 @@ You can add **Custom Properties** to the Body panel. To do this:
 
 Available options:
 
-- **Add to MustardUI (Un-sorted)**
-
+- **Add to MustardUI (Un-sorted)**  
   Adds the property to Body properties without assigning it to a section.
 
-- **Add to _Outfit Name_**: Adds the property to a specific outfit. This is only available when selecting an outfit piece already added to MustardUI.
-- **Add to MustardUI (Section)**: Adds the property to a section. You will be prompted to select the section. Only available if a section already exists.
-- **Add to MustardUI Outfit/Hair**: Similar to the previous option, but assigns the property to a specific outfit or hair.
-- **Link to Property**: Links the selected property to an existing MustardUI property. Useful to create one UI control that modifies multiple linked properties. Only properties of the same type can be linked (e.g., BOOLEAN → BOOLEAN).
+- **Add to _Outfit Name_**  
+  Adds the property to a specific outfit. This is only available when selecting an outfit piece already added to MustardUI.
+
+- **Add to MustardUI (Section)**  
+  Adds the property to a section. You will be prompted to select the section. Only available if a section already exists.
+
+- **Add to MustardUI Outfit/Hair**  
+  Similar to the previous option, but assigns the property to a specific outfit or hair.
+
+- **Link to Property**  
+  Links the selected property to an existing MustardUI property. Useful to create one UI control that modifies multiple linked properties. Only properties of the same type can be linked (e.g., BOOLEAN → BOOLEAN).
 
 ### Custom Properties Panel
 

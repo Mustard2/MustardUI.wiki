@@ -21,7 +21,7 @@ Global Properties control buttons in the UI that automatically switch on/off cer
 You can add **Custom Properties** to the Body panel. To do this:
 
 1. Enable **Configuration Mode**.
-2. Right-click any Blender property. A menu like the following will appear:
+2. Right-click any Blender property. A menu like in the picture will appear.
 
 Available options:
 

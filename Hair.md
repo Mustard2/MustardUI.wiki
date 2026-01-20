@@ -1,46 +1,62 @@
-The panel is divided in following sections.
+The Hair panel is divided into the following sections:
 
 * [Hair Collection](#hair-collection)
 * [Global Properties](#global-properties)
 * [Custom Properties](#custom-properties)
 * [Hair Switcher Collection](#hair-switcher-collection)
-* [Particle and Curve hair](#particle-and-curve-hair)
+* [Particle and Curve Hair](#particle-and-curve-hair)
+
 
 ## Hair Collection
 
-In this section you can specify the Hair collection, where you should place all hair mesh (and eventually their armatures).
+In this section, you specify the **Hair collection**, where all hair meshes (and optionally their armatures) should be placed.
 
-The naming convention in this case is the following: the Hair Armature should have the same name as the Hair collection and the name of the object associated + " Armature" (with the space!). If more than one mesh-armature pair is specified, a list of Hair will be shown in the UI.
+The naming convention is as follows:  
+- The Hair Armature should have the same name as the Hair collection.  
+- The mesh object should be named with the pattern: `ObjectName Armature` (note the space before "Armature").  
+
+If more than one mesh-armature pair is specified, a list of available Hair options will appear in the UI.
 
 ![image](https://github.com/Mustard2/MustardUI/assets/60780948/b70838d7-c766-4b91-84d8-cfcba3ce4bac)
 
-**Note:** it is not necessary to have an Armature for each mesh object.
+> **Note**  
+  An Armature is not required for each mesh object.
+
 
 ## Global Properties
 
-Similarly to Body, the Global properties add some options in the UI to quickly enable/disable the selected settings on the hair.
+Similar to the Body section, **Global Properties** allow you to quickly enable or disable selected settings for all hair in the UI.
+
 
 ## Custom Properties
 
-Similar to Outfits, [see the Outfits guide](Outfits#additional-properties).
+Custom properties for hair work similarly to outfits.  
+See the [Outfits guide](Outfits#additional-properties) for instructions on adding and managing custom properties.
+
 
 ## Hair Switcher Collection
 
-When an Outfit has a dedicate hair style (e.g. an helmet or a hat), the standard Hair can be hidden. Setting this collection, all the Objects inside it will disable the standard Hair in favor of the Object itself.
+Some outfits may include a dedicated hairstyle (e.g., a helmet or hat). In this case, the standard hair can be hidden automatically.  
 
-To simplify the setup, drag and drop the Object on the Hair Switcher Collection by linking them (press Ctrl while drag and dropping in the collection). In this way you can have the Object as Outfit piece and as a Switcher for this hair functionality.
+By setting the **Hair Switcher Collection**, all objects in it will disable the standard hair when active.
 
-See the dedicated video: https://files.catbox.moe/e6dcd2.mp4
+To simplify setup:  
+- Drag and drop the object into the Hair Switcher Collection while holding **Ctrl** to link it.  
+- This allows the object to function both as an outfit piece and as a hair switcher.
 
-Note that this works only for Mesh type objects, not Armature.
+See the dedicated video for guidance: [Hair Switcher Demo](https://files.catbox.moe/e6dcd2.mp4)
 
-## Particle and Curve hair
+> **Note:** Hair Switcher functionality works only for **mesh objects**, not armatures.
+
+
+## Particle and Curve Hair
+
+If particle or curve-based hair systems are present in the model, enabling the corresponding options will show them in the Hair section of the UI.
 
 <img width="427" alt="Screenshot 2025-03-30 at 22 46 50" src="https://github.com/user-attachments/assets/14ca4e7f-1fb2-436a-bafb-a9c06c6eb02f" />
 
-In case Particle or Curves hair are available in the model, with these options enabled, they appear on the UI in the Hair section.
+For **particle hair**, it is possible to enable hair simulations for specific particle systems.  
+- To allow a system to simulate, rename the particle hair system with the suffix `Dynamic`.  
+- Not all particle systems require physics simulation; only those ending with `Dynamic` will display the simulation button in the UI.
 
 <img width="963" alt="Screenshot 2025-03-30 at 22 44 52" src="https://github.com/user-attachments/assets/2503274c-9218-45e1-b5e6-1a16886c4dd7" />
-
-In the Particle Hair case, it is possible to enable the Hair Simulation for some particle systems (as in general not all hair systems might need physics simulation). Rename the Particle Hair system with an ending Dynamic to enable the button in the UI.
-

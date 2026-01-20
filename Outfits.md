@@ -71,7 +71,7 @@ Available buttons:
 
 Global properties work like the [Body section](Body#global-properties), allowing quick enabling/disabling of selected settings for all outfits.
 
-![Global Properties](https://github.com/Mustard2/MustardUI/assets/60780948/8ea76b19-763a-458b-b708-eef9c8cec402)
+<img src="https://github.com/user-attachments/assets/92c90199-9c36-4816-84fa-7e2d103a155a" />
 
 ## Custom Properties
 

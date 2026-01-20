@@ -59,7 +59,7 @@ Additional options:
 - Show icons in the UI (not recommended if using sections)
 - Sort properties by name instead of list order
 
-### Single Property panel
+### Custom Properties Single Property Settings
 
 <img width="641" height="321" alt="Screenshot 2026-01-20 at 22 00 17" src="https://github.com/user-attachments/assets/4f2d9618-5e3d-4d05-9e98-65f8989c5f61" />
 

@@ -35,9 +35,9 @@ Available options:
 
 ### Custom Properties Panel
 
-After adding properties to MustardUI, you can modify them in the **Configuration menu**:
+After adding properties to MustardUI, you can modify them in the **Configuration menu**.
 
-<img align="right" src="https://i.ibb.co/wrnG5QG/custom-props-settings-body.png" width="240" alt="Custom Properties Panel"/>
+<img src="https://i.ibb.co/wrnG5QG/custom-props-settings-body.png" width="240" alt="Custom Properties Panel"/>
 
 From this panel you can:
 

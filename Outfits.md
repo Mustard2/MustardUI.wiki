@@ -58,7 +58,7 @@ To add an outfit:
 
 The outfit will then appear in the list and be visible in the UI.
 
-<img width="236" height="150" src="https://github.com/user-attachments/assets/b33c2f90-c2d2-4dfe-a3f5-dbda2f0ea6ea" />
+<img src="https://github.com/user-attachments/assets/b33c2f90-c2d2-4dfe-a3f5-dbda2f0ea6ea" />
 
 Available buttons:
 

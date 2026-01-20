@@ -21,7 +21,7 @@ If MustardUI still does not appear, try saving the model and restarting Blender.
 
 By default, disabling Morphs also disables shape keys to increase performance.  
 
-> **Tip:** You can change this behavior by disabling the **Mute Shape Keys** setting. See the [Morphs Panel](#morphs-panel) for details.
+> **Tip:** You can change this behavior by disabling the **Mute Shape Keys** setting. See the [Morphs Panel](Morphs) for details.
 
 ## My shape key drivers are not working when I disable the Morphs
 

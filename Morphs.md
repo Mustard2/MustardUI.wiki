@@ -2,9 +2,14 @@ This panel shows a list of Blender Custom properties or shape keys, that can be 
 
 There are three different type of Morph implemented:
 
-- **Generic**: for generic models without built-in support for specific configurations as in the other modes
-- **Diffeomorphic Genesis 8**: for models imported to Blender from Daz with Diffeomorphic, whose version is Genesis 8
-- **Diffeomorphic Genesis 9**: for models imported to Blender from Daz with Diffeomorphic, whose version is Genesis 9
+- **Generic**  
+  For generic models without built-in support for specific configurations as in the other modes
+
+- **Diffeomorphic Genesis 8**  
+  for models imported to Blender from Daz with Diffeomorphic, whose version is Genesis 8
+
+- **Diffeomorphic Genesis 9**  
+  for models imported to Blender from Daz with Diffeomorphic, whose version is Genesis 9
 
 The non-Generic models are simply preset import settings that help the setup. But it is also possible to use the Generic mode for Diffeomorphic models and setup the Morphs manually.
 

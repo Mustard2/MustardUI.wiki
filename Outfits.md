@@ -24,9 +24,6 @@ In this section, you can configure some general outfit settings:
 * **Add Objects in Sub-collections**  
   Includes sub-collections of the main outfit collection when creating the list of outfit pieces.
 
-* **Additional Outfit Options**  
-  Similar to Body additional options. You can name shape-keys and specific nodes to make certain options appear in the UI. This acts as a global switcher—if disabled, no additional options will be shown.
-
 ## Optimization Settings
 
 These options allow MustardUI to optimize outfit performance when outfits are switched on/off. Tested to improve performance, especially with many outfits:

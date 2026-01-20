@@ -24,7 +24,12 @@ Several options are available once a bone collection is selected in the list.
 
 <img width="329" alt="Screenshot 2025-03-30 at 22 36 15" src="https://github.com/user-attachments/assets/a9e21aa1-0b3c-4b94-bd34-394f2ed02770" />
 
-* **Advanced**: if enabled, this bone collection is shown only when the user enables Advanced options
-* **Default**: when the Armature bones are reset in the Armature panel, bone collections flagged as Default are shown, while the others are hidden.
-* **Outfit Switcher**: this option will enable automatic show/hide of layers depending on the visibility of the outfit piece selected. Note that if you only select a Collection, and the Object field is left void, the layer will be shown/hidden when accordingly to the collection visibility.
+* **Advanced**  
+  If enabled, this bone collection is shown only when the user enables Advanced options
+
+* **Default**  
+  when the Armature bones are reset in the Armature panel, bone collections flagged as Default are shown, while the others are hidden.
+
+* **Outfit Switcher**  
+  This option will enable automatic show/hide of layers depending on the visibility of the outfit piece selected. Note that if you only select a Collection, and the Object field is left void, the layer will be shown/hidden when accordingly to the collection visibility.
 

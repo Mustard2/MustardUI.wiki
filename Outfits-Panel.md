@@ -1,12 +1,25 @@
 ![Immagine-2022-07-28-190423](https://github.com/user-attachments/assets/8abf0d8e-ade1-48ef-a1f9-c117ecdf152b)
 
+In this section, you can change outfits and their properties (both global and outfit-specific).
 
-In this section you can change outfits and their properties (global and outfit-specific).
+- **(Advanced) Disable Armature Modifiers**  
+  If enabled, Armature modifiers are disabled for outfits that are not in use to improve performance.
 
-- (Advanced) Disable Armature Modifiers button: if enabled, Armature modifiers are disabled for outfits that are not used to increase performance.
-- Outfits List: this is the list of all available outfits. Choose one to get the list of available pieces: clicking on the piece name you can activate/deactivate them.
-   - Near the outfit name it might appear a cogwheel, which explode a list of properties that affect all outfits pieces. Another cogwheel might be available on each outfit piece, and these properties will affect only this specific piece.
-   - Moreover, an “unlocked” lock is available. Clicking on it, the outfit piece will be kept even if you change the outfit in the outfit list. The “locked” pieces can be found in a list that appears after the current outfit pieces list. Clicking on the “locked” icon, you can remove the outfit and it will not be visible until you go back to the outfit which contains it.
+- **Outfits List**  
+  This shows all available outfits. Selecting one will display its individual pieces. Clicking on a piece name activates or deactivates it.  
+  - Near the outfit name, a **cogwheel** may appear. Clicking it reveals properties that affect **all outfit pieces**.  
+  - Another cogwheel may appear on each outfit piece, showing properties that affect **only that specific piece**.  
+  - An **“unlocked” lock icon** is available for each piece. Clicking it keeps the piece active even if you switch outfits.  
+    - “Locked” pieces appear in a separate list below the current outfit pieces.  
+    - Clicking the **locked icon** removes the piece until you return to the outfit that contains it.
 
-- Outfit Global Properties: in general, all the properties in this section affect performance negatively if activated. For the Smooth Correction and Normal Auto Smooth, the explanation is the same as in the Body properties section. The Shrinkwrap helps the outfits not to clip in some specific poses, and it can be switched off during production. The Mask modifiers hide some parts of the body mesh when specific outfits are active: I suggest to turn it off during production as they can negatively impact performance.
-- Extras: this list contains all the outfit pieces that are not part of a set, and in general can be used in pair with all other outfits (for instance a pair of glasses).
+- **Outfit Global Properties**  
+  In general, activating these properties may negatively affect performance.  
+
+  > **Note**  
+  > For **Smooth Correction** and **Normals Auto Smooth**, the behavior is the same as in the **Body properties** section.  
+  > The **Shrinkwrap** modifier prevents outfits from clipping in certain poses and can be disabled during production.  
+  > **Mask modifiers** hide parts of the body mesh when specific outfits are active. It is recommended to disable them during production to improve performance.
+
+- **Extras**  
+  This section contains outfit pieces that are not part of a set and can generally be used with other outfits (e.g., a pair of glasses).

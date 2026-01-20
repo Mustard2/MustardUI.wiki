@@ -1,3 +1,15 @@
+## Morphs
+
+### Contents
+
+- [Morphs Main Switcher](#morphs-main-switcher)
+- [Morph Panel Tools](#morph-panel-tools)
+- [Freeze Morphs](#freeze-morphs)
+- [Presets](#presets)
+  - [Uses](#uses)
+  - [Creating a Preset](#creating-a-preset)
+  - [Notes](#notes)
+
 <img width="272" alt="Screenshot 2025-03-30 at 23 25 27" src="https://github.com/user-attachments/assets/d769c450-d5e9-4463-8270-ccc481117d9f" />
 
 In this section, you can find the available Morphs and the related tools.

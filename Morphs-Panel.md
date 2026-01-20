@@ -8,7 +8,7 @@ In this section, you can find the available Morphs and the related tools. This p
   - [Creating a Preset](#creating-a-preset)
   - [Notes](#notes)
 
-<img width="272" alt="Screenshot 2025-03-30 at 23 25 27" src="https://github.com/user-attachments/assets/d769c450-d5e9-4463-8270-ccc481117d9f" />
+<img width="242" height="141" alt="Screenshot 2026-01-20 at 21 31 07" src="https://github.com/user-attachments/assets/1d4cd2d7-97e3-455a-b205-96d0d1a1152b" />
 
 ## Morphs Main Switcher
 

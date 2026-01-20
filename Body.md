@@ -8,7 +8,7 @@ The Body panel contains all the properties related to the main character mesh. Y
 
 ## Global Properties
 
-<img align="right" src="https://github.com/Mustard2/MustardUI/assets/60780948/6fc064f7-225d-4c3f-9cd7-b8c293e160ac" width="240" alt="Global Properties"/>
+<img align="right" src="https://github.com/Mustard2/MustardUI/assets/60780948/6fc064f7-225d-4c3f-9cd7-b8c293e160ac" width="210" alt="Global Properties"/>
 
 Global Properties control buttons in the UI that automatically switch on/off certain model settings.
 
@@ -18,7 +18,7 @@ Global Properties control buttons in the UI that automatically switch on/off cer
 
 ## Custom Properties
 
-<img align="right" src="https://github.com/user-attachments/assets/fc8588eb-fc45-47c1-b92c-12509dbc48f8" width="240" alt="Custom Properties Menu"/>
+<img align="right" src="https://github.com/user-attachments/assets/fc8588eb-fc45-47c1-b92c-12509dbc48f8" width="210" alt="Custom Properties Menu"/>
 
 You can add **Custom Properties** to the Body panel. To do this:
 

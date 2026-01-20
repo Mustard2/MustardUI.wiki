@@ -65,7 +65,10 @@ Additional options:
 
 In this panel several settings related to single custom properties can be modified.
 
+At the bottom, it is also possible to manually modify the path of the custom property.
 
+> **Note**
+> To apply the changes to the custom property path, rebuild the custom properties.
 
 ### Custom Properties Smart Check
 

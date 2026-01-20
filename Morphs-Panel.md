@@ -1,17 +1,73 @@
 <img width="272" alt="Screenshot 2025-03-30 at 23 25 27" src="https://github.com/user-attachments/assets/d769c450-d5e9-4463-8270-ccc481117d9f" />
 
+In this section, you can find the available Morphs and the related tools.
 
-In this section you can find the Morphs available, and related tools.
+## Morphs Main Switcher
 
-- Morphs main switcher: the button near the Morphs panel activate/deactivate the morphs for the selected character. In order to use this button you should select the armature related to character considered. Activating the morphs can have a great negative impact on performance. I suggest to disable them when making the main animation, and switch it on for facial animations.
+The flag button next to the **Morphs** panel name enables or disables morphs for the selected character. To use this button, you must select the character’s armature.
 
-Note: disabling Morphs will effectively disable all morphs you enabled on the character. But the values of your morphs will not be deleted, if you re-enable the morphs they will be re-activated. Since the face rig drives the morphs, it will not work when Morphs are deactivated.
+Enabling morphs can have a significant impact on performance. It is recommended to keep morphs disabled while creating the main body animation and enable them only when working on facial animations.
 
-In the morph panel, you can find some additional functions, on the right of the Search Button.
-- Filter button: It allows to show in the Morphs list only the morph which have a value different from 0, and it can be useful to quickly check which morphs are active.
-- Restore button: it restores the value of all morphs to 0.
-- Clear pose button: it restores the pose of the character. back to the rest pose. This operator can also be useful to restore the character bones position if they get stuck to some uncorrect values after using/importing poses and actions.
-- Settings: the settings button opens a box with additional options for Morphs. See the list below for more informations on the single settings.
-   - Mute Shape Keys: if enabled, shape keys will be muted when you disable the Morphs. If you want to preserve the values of the shape keys, or use them when the morphs are disabled, you can turn this off. Note that turning this off might have some impacts on performance, but in general it should be negligible.
-   - Mute Corrective Morphs: if enabled, Corrective Morphs will be muted when you disable the Morphs. Note that depending on the outfits available, disabling this option might lead to performance decrease. If this happens, consider deleting the outfits you will not use the scene.
-   - Mute Face Controls: if enabled, Face controllers (and FACS emotions) will be deactivated to improve performance. If disabled with Mute Face Controls Bones enabled the impact on performance will be minimal, but some controllers that rely on bones (i.e. jaw and eye controllers) might not working correctly. If you disable Mute Face Controls Bones, all controllers will work with a bigger impact on performance. However, even with both Mute Face Controls and Mute Face Controls Bones, their overall impact on performance should be smaller than not disabling all Morphs.
+**Note:**  
+Disabling Morphs will deactivate all morphs currently enabled on the character, but their values will not be lost. When morphs are re-enabled, the previous values will be restored. Since the face rig drives the morphs, it will not function while Morphs are disabled. If you look for a less limiting feature, consider the Freeze Morphs feature explained below.
+
+## Morph Panel Tools
+
+On the right side of the **Search** field in the Morphs panel, you can find several additional tools:
+
+- **Filter**  
+  Shows only morphs with a value different from `0`. This is useful for quickly identifying which morphs are currently active.
+
+- **Restore**  
+  Resets all morph values to `0`.
+
+- **Clear Pose**  
+  Restores the character to the rest pose. This can also be useful if character bones end up in incorrect positions after applying or importing poses and actions.
+
+- **Settings**  
+  Opens a panel with additional Morph-related options:
+
+  - **Mute Shape Keys**  
+    When enabled, shape keys are muted when Morphs are disabled. Disable this option if you want to preserve or use shape key values while morphs are turned off. Disabling this option may slightly affect performance, but the impact is usually minimal.
+
+  - **Mute Corrective Morphs**  
+    When enabled, corrective morphs are muted when Morphs are disabled. Depending on the outfits used, disabling this option may reduce performance. If this occurs, consider removing outfits that are not used in the scene.
+
+  - **Mute Face Controls**  
+    When enabled, face controllers (including FACS emotions) are disabled to improve performance.
+
+    - If **Mute Face Controls** is disabled but **Mute Face Controls Bones** is enabled, performance impact will be minimal, but some bone-based controllers (such as jaw and eye controls) may not work correctly.
+    - If **Mute Face Controls Bones** is also disabled, all face controllers will function correctly, but with a higher performance cost.
+
+    Even with both **Mute Face Controls** and **Mute Face Controls Bones** enabled, their performance impact is generally lower than keeping all Morphs enabled.
+
+
+## Presets
+
+Morph Presets allow morph values to be saved, reused, and transferred as a single preset. This removes the need to manually reapply individual morphs when reopening files, updating models, or sharing configurations.
+
+Presets follow Blender’s standard preset behavior and can be stored inside a `.blend` file or exported as a JSON file that can be reopened later.
+
+<img width="593" height="704" alt="534274006-d9db4ed6-c5d0-4e35-9363-9c9e223d2d91" src="https://github.com/user-attachments/assets/afa06164-5ff4-4dc7-b901-35ea74ea77eb" />
+
+### Uses
+
+- Save and recall body, face, or expression morphs
+- Transfer morphs to the same or a different model
+- Share morph configurations using JSON files
+- Distribute predefined morph setups with a model
+
+When applied to a different model, only compatible morphs are used; missing morphs are skipped automatically.
+
+### Creating a Preset
+
+1. Set the desired morph values.
+2. Create a new Morph Preset or export it as a JSON file.
+
+The preset can be reapplied at any time or imported from a saved JSON file.
+
+### Notes
+
+- Morph Presets only affect morphs that exist on the target model.
+- Presets do not create new morphs or modify the model’s structure.
+- Compatibility depends on morph naming and availability.

@@ -13,7 +13,7 @@ To use the UI, you need to install the MustardUI addon from the [Blender Extensi
 
 ## After appending the model, I can’t see the UI
 
-Check if **Viewport Model Selection** is enabled. Click on the Armature of the appended object and look for the [Model Selection](#viewport-model-selection-default) panel in MustardUI.
+Check if **Viewport Model Selection** is enabled. Click on the Armature of the appended object and look for the [Model Selection](Model-Selection) panel in MustardUI.
 
 If MustardUI still does not appear, try saving the model and restarting Blender. Sometimes creators forget to disable **Configuration Mode**, and this procedure should fix it.
 

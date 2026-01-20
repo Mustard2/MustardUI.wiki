@@ -62,7 +62,7 @@ The outfit will then appear in the list and be visible in the UI.
 Available buttons:
 
 * Move outfits up/down in the list (affects UI order).
-* Rename the outfit (see [MustardUI Naming Convention](MustardUI-Naming-Convention)).
+* Rename the outfit (see [MustardUI Naming Convention](MustardUI-Naming-Convention) at the bottom).
 * **X Button**: Removes the outfit from the UI.
 * **Trash Button**: Removes **and deletes** the outfit, including its collection and objects from the Blender file.
 

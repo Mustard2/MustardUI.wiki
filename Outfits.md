@@ -78,14 +78,9 @@ You can add additional properties to the outfits by right-clicking on any Blende
 
 ![Custom Properties Menu](https://i.ibb.co/L8tpjPn/custom-props-settings-outfits-global.png)
 
-After adding custom properties, a panel appears:
+After adding custom properties, a panel appears with similar settings to the Body Custom properties.
 
 ![Custom Properties Panel](https://i.ibb.co/fp4R58Y/custom-props-settings-outfits.png)
-
-Options include:
-
-* **Custom Properties Smart Check**: Automatically detect and add properties.
-* Modify order, delete properties, and adjust settings.
 
 As for Body Custom Properties, it is also possible to link several properties in order to control them with one unique property.
 

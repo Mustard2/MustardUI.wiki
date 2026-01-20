@@ -10,10 +10,17 @@ To add a Physics Item, be sure to click on Enable Physics. Then, in Configuratio
 
 The item added should be visible in the Physics list. It is important to choose the type of all Physics Items in order to show them in the UI. The possible types are
 
-- **Cage**: An item that drives the motion of other Objects through Mesh or Surface Deform modifiers.
-- **Collision**: An object with the purpose of active as a collision surface for other objects with Physics.
-- **Single Item**: An item with Physics modifiers acting only on itself.
-- **Bone Driver**: An item with Physics which drives the motion of bones.
+- **Cage**  
+  An item that drives the motion of other Objects through Mesh or Surface Deform modifiers.
+
+- **Collision**  
+  An object with the purpose of active as a collision surface for other objects with Physics.
+
+- **Single Item**  
+  An item with Physics modifiers acting only on itself.
+
+- **Bone Driver**  
+  An item with Physics which drives the motion of bones.
 
 ## Setup Outfit Physics tool
 

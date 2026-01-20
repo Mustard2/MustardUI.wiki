@@ -46,7 +46,7 @@ To simplify setup:
 
 See the dedicated video for guidance: [Hair Switcher Demo](https://files.catbox.moe/e6dcd2.mp4)
 
-> **Note** 
+> **Note**  
   Hair Switcher functionality works only for **mesh objects**, not armatures.
 
 

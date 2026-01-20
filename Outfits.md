@@ -4,7 +4,7 @@ The panel is divided into the following sections:
 * [Optimization Settings](#optimization-settings)
 * [Outfits List (How to add Outfits)](#outfits-list-how-to-add-outfits)
 * [Global Properties](#global-properties)
-* [Additional Properties](#additional-properties)
+* [Custom Properties](#custom-properties)
 * [Extras](#extras)
 
 Additional features:

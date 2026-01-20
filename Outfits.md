@@ -31,10 +31,17 @@ In this section, you can configure some general outfit settings:
 
 These options allow MustardUI to optimize outfit performance when outfits are switched on/off. Tested to improve performance, especially with many outfits:
 
-* **Disable Armature Modifiers on Switch**: Disables Armature modifiers when the outfit is not in use.
-* **Disable Heavy Modifiers on Switch**: Disables heavy modifiers (Smooth Correction, Subdivision Surface, Shrinkwrap) on switch.
-* **Disable Shape Keys (and Drivers) on Switch**: Disables shape keys and their drivers when the outfit is not active.
-* **Update Drivers on Switch**: Updates drivers on switch. Recommended to keep enabled unless switching outfits causes driver issues. This doesn’t affect viewport performance but may speed up outfit visibility operators if disabled.
+* **Disable Armature Modifiers on Switch**  
+  Disables Armature modifiers when the outfit is not in use.
+
+* **Disable Heavy Modifiers on Switch**  
+  Disables heavy modifiers (Smooth Correction, Subdivision Surface, Shrinkwrap) on switch.
+
+* **Disable Shape Keys (and Drivers) on Switch**  
+  Disables shape keys and their drivers when the outfit is not active.
+
+* **Update Drivers on Switch**  
+  Updates drivers on switch. Recommended to keep enabled unless switching outfits causes driver issues. This doesn’t affect viewport performance but may speed up outfit visibility operators if disabled.
 
 > **Note**
 > Some options require manually switching an outfit in the list (out of Configuration mode) to apply optimizations. For Extras outfits, you may need to make them visible and then hidden again. This procedure should be done only once after enabling optimization features.

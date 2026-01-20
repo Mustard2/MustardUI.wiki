@@ -20,7 +20,7 @@ The Physics Items list shows all available physics-enabled objects. The icon nex
 3. Show/hide the physics object.
 
 > **Note**  
-> Collisions are controlled by the first button. The second button may be disabled as enabling both would be redundant.
+> Collisions are controlled by the first button.
 
 ## Settings
 

@@ -6,8 +6,6 @@ The Body panel contains all the properties related to the main character mesh. Y
 - [Custom Properties](#custom-properties)  
 - [Sections](#sections)
 
----
-
 ## Global Properties
 
 <img align="right" src="https://github.com/Mustard2/MustardUI/assets/60780948/6fc064f7-225d-4c3f-9cd7-b8c293e160ac" width="270" alt="Global Properties"/>
@@ -18,16 +16,14 @@ Global Properties control buttons in the UI that automatically switch on/off cer
 
 > **Note:** The **Eevee Optimized Normals** tool modifies the Normal nodes of all materials in the scene. It **should be disabled** when using Cycles to avoid rendering artifacts.
 
----
-
 ## Custom Properties
+
+<img align="right" src="https://i.ibb.co/cgpRts9/custom-props-menu.png" width="270" alt="Custom Properties Menu"/>
 
 You can add **Custom Properties** to the Body panel. To do this:
 
 1. Enable **Configuration Mode**.
 2. Right-click any Blender property. A menu like the following will appear:
-
-<img align="right" src="https://i.ibb.co/cgpRts9/custom-props-menu.png" width="270" alt="Custom Properties Menu"/>
 
 Available options:
 

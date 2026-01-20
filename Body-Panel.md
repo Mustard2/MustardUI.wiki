@@ -22,8 +22,6 @@ In the **Body** properties, you can find all options related to the main charact
 - **Additional Properties**  
   The remaining sections may contain additional model-specific properties, depending on how the model has been configured by its creator.
 
-**Note:** Some properties may be hidden unless **Advanced Options** are enabled (see the *Settings* section of the documentation). For example, shader options for most Mustard models are not available when Advanced Options are disabled.
-
-!!! note
-    Some properties may be hidden unless **Advanced Options** are enabled (see the *Settings* section of the documentation). For example, shader options for most Mustard models are not available when Advanced Options are disabled.
+> **Note**  
+> Some properties may be hidden unless **Advanced Options** are enabled (see the *Settings* section of the documentation). For example, shader options for most Mustard models are not available when Advanced Options are disabled.
 

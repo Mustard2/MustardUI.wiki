@@ -13,6 +13,8 @@ Additional features:
 
 ## General Settings
 
+<img align="right" src="https://github.com/user-attachments/assets/46e5fd82-5684-4ad2-bdde-df072c4a59c5" width="270" alt="Global Properties"/>
+
 In this section, you can configure some general outfit settings:
 
 * **Nude Outfit**  
@@ -25,6 +27,8 @@ In this section, you can configure some general outfit settings:
   Includes sub-collections of the main outfit collection when creating the list of outfit pieces.
 
 ## Optimization Settings
+
+<img align="right" src="https://github.com/user-attachments/assets/b45c21b1-8b4b-439d-bc56-9347f625114d" width="270" alt="Global Properties"/>
 
 These options allow MustardUI to optimize outfit performance when outfits are switched on/off. Tested to improve performance, especially with many outfits:
 

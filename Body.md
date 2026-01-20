@@ -61,13 +61,13 @@ Additional options:
 This operator automatically adds properties from your materials or shape keys to the UI.
 
 > **Requirements:** Follow the MustardUI naming convention for nodes/shape keys:
-
-- **Shape Keys**:  
-  - `"MustardUI Float - PropertyName"` for float properties  
-  - `"MustardUI Bool - PropertyName"` for Boolean properties
-- **Material Values**:  
-  - Value node: `"MustardUI Float - PropertyName"` or `"MustardUI Bool - PropertyName"`  
-  - RGB node: `"MustardUI - PropertyName"` (for color)
+> 
+> - **Shape Keys**:  
+>   - `"MustardUI Float - PropertyName"` for float properties  
+>   - `"MustardUI Bool - PropertyName"` for Boolean properties
+> - **Material Values**:  
+>   - Value node: `"MustardUI Float - PropertyName"` or `"MustardUI Bool - PropertyName"`  
+>   - RGB node: `"MustardUI - PropertyName"` (for color)
 
 ## Sections
 

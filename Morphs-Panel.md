@@ -45,7 +45,7 @@ On the right side of the **Search** field in the Morphs panel, you can find seve
 
 When this feature is enabled, all non-zero morphs are frozen: they remain active but their values cannot be changed. Morphs with a value of `0` are disabled. While frozen morphs continue to affect the model, none of their values can be edited.
 
-Freezing morphs can improve performance without disabling features required by the model. For example, on Diffeomorphic models, this is useful when the body shape should remain constant during an animation: body morphs can be frozen t
+Freezing morphs can improve performance without disabling features required by the model. For example, on Diffeomorphic models, this is useful when the body shape should remain constant during an animation: body morphs can be frozen to improve performance, while facial morphs and the face rig remain available.
 
 ## Presets
 

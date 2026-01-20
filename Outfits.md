@@ -85,7 +85,7 @@ Options include:
 * Link multiple properties together for single control.
 * Assign properties to a specific outfit if needed.
 
-![Expanded Custom Properties](https://i.ibb.co/qYydM1y/custom-props-settings-outfits-expand.png)
+<img width="641" height="392" alt="Screenshot 2026-01-20 at 22 11 12" src="https://github.com/user-attachments/assets/d0ded908-559a-45ff-9df7-cce6feeb2254" />
 
 ---
 

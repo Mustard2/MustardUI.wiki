@@ -1,36 +1,49 @@
+- [Do I have to install something to use the UI?](#do-i-have-to-install-something-to-use-the-ui)
+- [After appending the model, I can’t see the UI](#after-appending-the-model-i-can’t-see-the-ui)
+- [Morphs are not preserved when I disable them](#morphs-are-not-preserved-when-i-disable-them)
+- [My shape key drivers are not working when I disable the Morphs](#my-shape-key-drivers-are-not-working-when-i-disable-the-morphs)
+- [Armature Modifiers are turned off when switching Outfits / Outfits are not following the Armature](#armature-modifiers-are-turned-off-when-switching-outfits--outfits-are-not-following-the-armature)
+- [Can I modify MustardUI myself? Even if the model has been created by someone else](#can-i-modify-mustardui-myself-even-if-the-model-has-been-created-by-someone-else)
+
+---
+
 ## Do I have to install something to use the UI?
 
-In order to use the UI, you need to install the MustardUI addon from the [Blender Extensions website](https://extensions.blender.org/add-ons/mustardui/).
+To use the UI, you need to install the MustardUI addon from the [Blender Extensions website](https://extensions.blender.org/add-ons/mustardui/).
 
 ## After appending the model, I can’t see the UI
 
-Check if Viewport Model Selection is enabled. Click on the Armature of the appended Object and look for the [Model Selection](Model-Selection) panel in MustardUI.
+Check if **Viewport Model Selection** is enabled. Click on the Armature of the appended object and look for the [Model Selection](#viewport-model-selection-default) panel in MustardUI.
 
-If even selecting the model Armature, MustardUI does not appear, try to save the model, and restart Blender. Sometime creators forget to disable the Configuration mode, and this procedure should fix this.
+If MustardUI still does not appear, try saving the model and restarting Blender. Sometimes creators forget to disable **Configuration Mode**, and this procedure should fix it.
 
-## Morphs are not preserved when I disable them.
+## Morphs are not preserved when I disable them
 
-When you disable the morphs in the default settings, also shape keys are disabled to increase performance. You can change this behaviour disabling the Mute Shape Keys setting (see the [Morphs Panel](Morphs-Panel), MustardUI and Tools -> Morphs for more details).
+By default, disabling Morphs also disables shape keys to increase performance.  
 
-## My shape key drivers are not working when I disable the Morphs.
+> **Tip:** You can change this behavior by disabling the **Mute Shape Keys** setting. See the [Morphs Panel](#morphs-panel) for details.
 
-By default, when you disable the Morphs, all drivers are disabled to increase performance. You can choose to keep some drivers enabled by adding the string “MustardUINotDisable”.
+## My shape key drivers are not working when I disable the Morphs
 
-For instance, if you have a shape key named “Hand” with a driver you made on it, just rename it “MustardUINotDisable Hand”, and the driver will work even if you disable the Morphs.
+By default, all drivers are disabled when Morphs are turned off to improve performance. To keep specific drivers active, add the string `MustardUINotDisable` to their names.  
 
-## Armature Modifiers are turned off when switching Outfits/Outfits are not following the Armature
+For example, if a shape key named `Hand` has a driver, rename it to `MustardUINotDisable Hand` to ensure the driver continues working even when Morphs are disabled.
 
-Armature modifiers can impact performance even if the linked object is not visible in the scene. Therefore, MustardUI automatically turn off the Armature modifiers of the Outfits not used when you switch Outfits.
-Therefore if you manually enable/disable collections containing Outfits, these will not follow the Armature because its modifier is disabled.
+## Armature Modifiers are turned off when switching Outfits / Outfits are not following the Armature
 
-To solve this when you manually switch Outfits from the Outliner:
+Armature modifiers impact performance even if the linked object is hidden. MustardUI automatically disables the Armature modifiers of unused outfits when switching outfits.  
 
-- enable manually the Armature modifier; or
-- switch to another outfit in MustardUi and back. This should revert the correct status of Armature modifiers.
+If you manually enable/disable collections in the Outliner, those outfits will not follow the Armature because the modifier is disabled.
 
-If you want to disable this feature, enable Advanced Options (Settings panel) and disable the option in the Outfit panel.
+**To fix this:**
+
+- Manually enable the Armature modifier; or  
+- Switch to another outfit in MustardUI and back. This will restore the correct modifier status.
+
+> **Tip:** To disable this automatic feature, enable **Advanced Options** (Settings panel) and turn off the option in the Outfit panel.
 
 ## Can I modify MustardUI myself? Even if the model has been created by someone else?
 
-Sure you can! The Configuration panel is in the Settings (if Maintenance Tools is enabled). Just click on the UI Configuration button, and start modifying the UI. More informations are available on the GitHib [Configuration guide](https://github.com/Mustard2/MustardUI/wiki/Installation-and-Configuration).
+Yes! The **Configuration** panel is available in **Settings** (if Maintenance Tools is enabled). Click the **UI Configuration** button to start modifying the UI.  
 
+More information is available in the GitHub [Configuration Guide](https://github.com/Mustard2/MustardUI/wiki/Installation-and-Configuration).

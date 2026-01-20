@@ -33,8 +33,6 @@ Available options:
 - **Add to MustardUI Outfit/Hair**: Similar to the previous option, but assigns the property to a specific outfit or hair.
 - **Link to Property**: Links the selected property to an existing MustardUI property. Useful to create one UI control that modifies multiple linked properties. Only properties of the same type can be linked (e.g., BOOLEAN → BOOLEAN).
 
----
-
 ### Custom Properties Panel
 
 After adding properties to MustardUI, you can modify them in the **Configuration menu**:
@@ -58,8 +56,6 @@ Additional options:
 - Show icons in the UI (not recommended if using sections)
 - Sort properties by name instead of list order
 
----
-
 ### Custom Properties Smart Check
 
 This operator automatically adds properties from your materials or shape keys to the UI.
@@ -72,8 +68,6 @@ This operator automatically adds properties from your materials or shape keys to
 - **Material Values**:  
   - Value node: `"MustardUI Float - PropertyName"` or `"MustardUI Bool - PropertyName"`  
   - RGB node: `"MustardUI - PropertyName"` (for color)
-
----
 
 ## Sections
 

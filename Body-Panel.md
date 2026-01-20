@@ -1,9 +1,25 @@
-In the Body properties, you can find all the properties related to the main character mesh and shaders.  The list of tools/options is:
+In the **Body** properties, you can find all options related to the main character mesh and its shaders. The available tools and settings include:
 
-* **Smooth Correction** (if available): it can decrease performance if activated. It smooths the mesh when you bend it with the armature or other modifiers before the Smooth Correction modifiers in the modifier stack. I suggest to disable it during production, and enable it only when you need the final details of collisions (for instance the skin on a outfit) and for renderings. **Note**: it is extremely important to disable Smooth Correction before sculpting!
-* **Normals Auto Smooth** (if available): it can decrease performance if activated. Also note that from 3.1, activating this option you will effectively turn off the possibility to use GPU subdivision for the body. I suggest to turn this off always during production, and eventually activate it before renderings.
-* **Eevee Optimized Normals**: only during Material Preview and Rendered viewport options (with Eevee), it can increase performance if activated. If disabled, the material uses the standard Normal nodes which are default on Blender. When enabled, a custom Normal node is used to optimize the viewport Eevee rendering. I suggest to enable this option when you animate, if you need to use Material Preview or Rendered options in Viewport, and disable it before renderings. **Note**: if deactivated, also the outfits normal nodes will be changed to the custom node.
-* **Subdivision Surface**: it decreases performance when activated. It smooths the mesh, at the cost of a high impact on performance. The bigger the level, the smoother the mesh will be, but also the performance hit. I suggest to enable it only when you need to check the details of collisions (for instance the skin on a outfit) and for renderings.
-* The remaining sections can contain various properties of the model, and depends on how the model has been configured by its creator.
+- **Smooth Correction** (if available)  
+  When enabled, this option can significantly reduce performance. It smooths the mesh when it is deformed by the armature or by modifiers placed before the Smooth Correction modifier in the modifier stack.  
+  It is recommended to keep this option disabled during production and enable it only when final collision details are required (for example, skin interaction with outfits) or for rendering.  
+  **Note:** It is extremely important to disable Smooth Correction before sculpting.
 
-Note: some properties might be hidden until Advanced options is enabled (see Settings section of the documentation). For instance, the shader options of most of Mustard models are not available if Advanced options is disabled.
+- **Normals Auto Smooth** (if available)  
+  When enabled, this option may reduce performance. Starting from Blender 3.1, enabling this option also disables GPU subdivision for the body.  
+  It is recommended to keep this option disabled during production and enable it only before rendering, if needed.
+
+- **Eevee Optimized Normals**  
+  Available only in **Material Preview** and **Rendered** viewport modes when using Eevee. When enabled, this option can improve viewport performance.  
+  If disabled, the material uses Blender’s standard Normal nodes. When enabled, a custom Normal node is used to optimize Eevee viewport rendering.  
+  It is recommended to enable this option while animating if you need to use Material Preview or Rendered viewport modes, and disable it before final rendering.  
+  **Note:** When this option is disabled, the normal nodes of outfits are also switched to the custom node.
+
+- **Subdivision Surface**  
+  When enabled, this option significantly reduces performance. It smooths the mesh, with higher subdivision levels resulting in smoother geometry but a greater performance impact.  
+  It is recommended to enable subdivision only when checking collision details (for example, skin interaction with outfits) or for final rendering.
+
+- **Additional Properties**  
+  The remaining sections may contain additional model-specific properties, depending on how the model has been configured by its creator.
+
+**Note:** Some properties may be hidden unless **Advanced Options** are enabled (see the *Settings* section of the documentation). For example, shader options for most Mustard models are not available when Advanced Options are disabled.

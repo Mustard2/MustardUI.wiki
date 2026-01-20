@@ -50,7 +50,7 @@ These options allow MustardUI to optimize outfit performance when outfits are sw
 
 To add an outfit:
 
-1. Click on a Collection containing the outfit pieces.
+1. Right-click on a Collection containing the outfit pieces.
 2. Click **Add Outfit**.
 
 ![Screenshot 2023-11-07 225805](https://github.com/Mustard2/MustardUI/assets/60780948/8508c766-beb5-4bfb-a1fa-7254e022e341)

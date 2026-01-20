@@ -85,11 +85,15 @@ This operator automatically adds properties from your materials or shape keys to
 
 ## Sections
 
+
+
 Sections allow you to organize custom properties in the Body panel.  
 
 > The section box appears only if at least one additional property has been added.
 
-<img src="https://github.com/Mustard2/MustardUI/assets/60780948/1bab2e26-8415-427c-9205-e2e31d545fdd" alt="Sections Panel"/>
+<img width="515" height="322" alt="Screenshot 2026-01-20 at 22 50 35" src="https://github.com/user-attachments/assets/45098dc7-9527-41ec-859b-56cd922b00b3" />
+
+With the Assign button as in the image, Custom properties can be assigned to Sections.
 
 - Each property can belong to **only one section**.
 - Properties not assigned to a section will appear in the default material/shape key list.

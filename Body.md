@@ -40,7 +40,8 @@ Available options:
   Similar to the previous option, but assigns the property to a specific outfit or hair.
 
 - **Link to Property**  
-  Links the selected property to an existing MustardUI property. Useful to create one UI control that modifies multiple linked properties. Only properties of the same type can be linked (e.g., BOOLEAN → BOOLEAN).
+  Links the selected property to an existing MustardUI property.  
+  Useful to create one UI control that modifies multiple linked properties. Only properties of the same type can be linked (e.g., BOOLEAN → BOOLEAN).
 
 ### Custom Properties Panel
 

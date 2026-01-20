@@ -1,9 +1,21 @@
-The Simplify function can be used to disable most of the heavy features of the model that might not be useful when you are animating. Some of the options work only when enabling Simplify, and won’t be reverted. Check the descriptions for more informations (put the mouse over the property without clicking).
+## Simplify
 
-Some of the less self-explicative options are:
+The **Simplify** function can be used to disable most heavy features of the model that may not be necessary while animating. Some options only take effect when Simplify is enabled and **won’t be reverted** when disabling it.  
 
-- Blender Simplify: the Blender default Simplify. All subdivision modifier levels will be lowered to the Max.
-- Affect Eeeve Normals optimization: increases performance in Material Preview Viewport mode. For more information, check Eevee Optimized Normals in Body Properties.
-- Disable Physics: all Physics modifiers (including Collisions) are disabled. This works only when enabling Simplify, and the settings are not reverted when disaling Simplify.
+> **Tip**  
+> Hover your mouse over each property to see a brief description without clicking.
 
-Note: When you enable/disable the options, Blender might hang while updating the Simplify options.
+### Key Options
+
+- **Blender Simplify**  
+  Uses Blender’s default Simplify. All subdivision modifier levels are lowered to the maximum specified in Simplify settings.
+
+- **Affect Eevee Normals Optimization**  
+  Improves performance in **Material Preview** viewport mode. For more information, see **Eevee Optimized Normals** in the Body Properties section.
+
+- **Disable Physics**  
+  Disables all physics modifiers, including collisions.  
+  > **Note** This option only works when Simplify is enabled, and the settings **are not reverted** when Simplify is disabled.
+
+> **Warning**  
+> Enabling or disabling Simplify options may cause Blender to hang temporarily while updating the model.

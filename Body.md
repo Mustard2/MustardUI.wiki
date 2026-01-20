@@ -8,7 +8,7 @@ The Body panel contains all the properties related to the main character mesh. Y
 
 ## Global Properties
 
-<img align="right" src="https://github.com/Mustard2/MustardUI/assets/60780948/6fc064f7-225d-4c3f-9cd7-b8c293e160ac" width="270" alt="Global Properties"/>
+<img align="right" src="https://github.com/Mustard2/MustardUI/assets/60780948/6fc064f7-225d-4c3f-9cd7-b8c293e160ac" width="230" alt="Global Properties"/>
 
 Global Properties control buttons in the UI that automatically switch on/off certain model settings.
 

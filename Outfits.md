@@ -68,13 +68,13 @@ Available buttons:
 
 ## Global Properties
 
-Global properties work like the Body section, allowing quick enabling/disabling of selected settings for all outfits.
+Global properties work like the [Body section](Body#global-properties), allowing quick enabling/disabling of selected settings for all outfits.
 
 ![Global Properties](https://github.com/Mustard2/MustardUI/assets/60780948/8ea76b19-763a-458b-b708-eef9c8cec402)
 
 ## Custom Properties
 
-You can add additional properties to the outfits by right-clicking on any Blender property. Options are similar to Body Custom properties:
+You can add additional properties to the outfits by right-clicking on any Blender property. Options are similar to [Body Custom properties](Body#custom-properties):
 
 ![Custom Properties Menu](https://i.ibb.co/L8tpjPn/custom-props-settings-outfits-global.png)
 

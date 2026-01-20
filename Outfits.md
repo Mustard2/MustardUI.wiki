@@ -11,8 +11,6 @@ Additional features:
 
 * [Mask Support](#mask-support)
 
----
-
 ## General Settings
 
 In this section, you can configure some general outfit settings:
@@ -21,8 +19,6 @@ In this section, you can configure some general outfit settings:
 * **Physics Support**: Adds a physics button near all outfit pieces with Cloth, Soft Body, or Collision modifiers. The physics frames of outfits are affected by changes in the Cache panel (if enabled).
 * **Add Objects in Sub-collections**: Includes sub-collections of the main outfit collection when creating the list of outfit pieces.
 * **Additional Outfit Options**: Similar to Body additional options. You can name shape-keys and specific nodes to make certain options appear in the UI. This acts as a global switcher—if disabled, no additional options will be shown.
-
----
 
 ## Optimization Settings
 
@@ -33,9 +29,8 @@ These options allow MustardUI to optimize outfit performance when outfits are sw
 * **Disable Shape Keys (and Drivers) on Switch**: Disables shape keys and their drivers when the outfit is not active.
 * **Update Drivers on Switch**: Updates drivers on switch. Recommended to keep enabled unless switching outfits causes driver issues. This doesn’t affect viewport performance but may speed up outfit visibility operators if disabled.
 
-> **Note:** Some options require manually switching an outfit in the list (out of Configuration mode) to apply optimizations. For Extras outfits, you may need to make them visible and then hidden again. This procedure should be done only once after enabling optimization features.
-
----
+> **Note**
+> Some options require manually switching an outfit in the list (out of Configuration mode) to apply optimizations. For Extras outfits, you may need to make them visible and then hidden again. This procedure should be done only once after enabling optimization features.
 
 ## Outfits List (How to add Outfits)
 
@@ -57,19 +52,15 @@ Available buttons:
 * **X Button**: Removes the outfit from the UI.
 * **Trash Button**: Removes **and deletes** the outfit, including its collection and objects from the Blender file.
 
----
-
 ## Global Properties
 
 Global properties work like the Body section, allowing quick enabling/disabling of selected settings for all outfits.
 
 ![Global Properties](https://github.com/Mustard2/MustardUI/assets/60780948/8ea76b19-763a-458b-b708-eef9c8cec402)
 
----
+## Custom Properties
 
-## Additional Properties
-
-You can add additional properties to the outfits by right-clicking on any Blender property. Options are similar to Body custom properties:
+You can add additional properties to the outfits by right-clicking on any Blender property. Options are similar to Body Custom properties:
 
 ![Custom Properties Menu](https://i.ibb.co/L8tpjPn/custom-props-settings-outfits-global.png)
 
@@ -85,16 +76,20 @@ Options include:
 * Link multiple properties together for single control.
 * Assign properties to a specific outfit if needed.
 
+### Single Custom Properties Settings
+
 <img width="641" height="392" alt="Screenshot 2026-01-20 at 22 11 12" src="https://github.com/user-attachments/assets/d0ded908-559a-45ff-9df7-cce6feeb2254" />
 
----
+Some settings are self-explanatory for individual custom properties. One particularly useful option is:
+
+* **Actions on Switch**:  
+  When set to **Enable/Disable**, the custom property will automatically be set to its maximum value or 0, respectively, when the outfit or outfit piece is switched on or off.
+
 
 ## Extras
 
 Extras are collections of objects not affected by outfit selection.  
 The same procedure for additional properties can be applied to Extras objects.
-
----
 
 ## Mask Support
 

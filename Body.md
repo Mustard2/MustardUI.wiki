@@ -85,11 +85,16 @@ This operator automatically adds properties from your materials or shape keys to
 
 ## Sections
 
+<img width="232" height="298" alt="Screenshot 2026-01-20 at 22 50 23" src="https://github.com/user-attachments/assets/a932234b-5037-4ec3-8929-26a8ed9d1ee5" />
 
+Sections allow you to organize custom properties in the Body panel.
 
-Sections allow you to organize custom properties in the Body panel.  
+It is also possible to flag a Section as Sub-Section, which will be shown in the UI accordingly. This can be done only if there is a Section above the current in the Sections list. Moving any Sub-Section above the parent Section will disable its status of Sub-Section.
 
-> The section box appears only if at least one additional property has been added.
+> **Note**  
+  The section box appears only if at least one additional property has been added.
+
+### Assign Custom Properties
 
 <img width="515" height="322" alt="Screenshot 2026-01-20 at 22 50 35" src="https://github.com/user-attachments/assets/45098dc7-9527-41ec-859b-56cd922b00b3" />
 

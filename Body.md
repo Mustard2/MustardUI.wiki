@@ -1,5 +1,3 @@
-# Body Panel Properties
-
 The Body panel contains all the properties related to the main character mesh. You can organize them into **Global Properties**, **Custom Properties**, and **Sections**.
 
 - [Global Properties](#global-properties)  

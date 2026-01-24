@@ -2,7 +2,7 @@ This User Guide explains how to use MustardUI as model users.
 
 **Documentation version: 2026.2.x**
 
-# Show MustardUI panel
+## Show MustardUI panel
 
 Click on the model Armature and press N in the Viewport to show the panels on the right, as in the image.
 
@@ -14,7 +14,7 @@ Some notes:
 * If you put the mouse over any property in the MustardUI and wait some instants, an explanation of what that property is doing will appear.
 * If you have more MustardUI enabled models on the scene, and Viewport Model Selection is deactivated (see Settings section of the documentation), there will be an additional first panel where you can choose whose the model considered by MustardUI.
 
-# Content
+## Content
 
 * [Installation](Installation)
 

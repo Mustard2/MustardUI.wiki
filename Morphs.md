@@ -56,8 +56,14 @@ Since the Diffeomorphic support of MustardUI includes the possibility to disable
 
 Finally note that an External Morphs enable/disable button will be added near the name of the new tab. This disables all body drivers. To prevent some drivers to be disabled, insert the string `MustardUINotDisable` in the shape key name.
 
-## Freezable option
+## Morph Disable and Freezable option
 
-When this option is active, the Morphs in this section will be disabled when the Freeze Morph operator in the Morph panel is used. Disable this if the Morphs in the section are supposed to change during an animation (e.g. face morphs), and enable it if the Morphs in the section are supposed to keep the same value during an animaion (e.g. body Morphs).
+### Disable Morphs
+
+This operator is only available when using Diffeomorphic models. Near the Morphs panel name a button will appear to disable all Morphs and their drivers, increasing the performance of the model.
+
+### Freeze Morphs
+
+When the Freezable option is active, the Morphs in this section can be disabled by Freeze Morph operator in the Morph panel. Disable this if the Morphs in the section are supposed to change during an animation (e.g. face morphs), and enable it if the Morphs in the section are supposed to keep the same value during an animaion (e.g. body Morphs).
 
 By default in Diffeomorphic models, the correctives and the facial morphs are never frozen.

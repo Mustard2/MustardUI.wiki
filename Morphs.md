@@ -1,5 +1,7 @@
 This panel shows a list of Blender Custom properties or shape keys, that can be divided into sections. For instance, if you have a Diffeomorphic model, you can include some morphs from Diffeomorphic on MustardUI.
 
+<img width="271" height="679" alt="Screenshot 2026-01-24 at 13 44 57" src="https://github.com/user-attachments/assets/12cbc87a-bb33-4c64-a7a9-424c58462dd7" />
+
 There are three different type of Morph implemented:
 
 - **Generic**  
@@ -14,8 +16,6 @@ There are three different type of Morph implemented:
 The non-Generic models are simply preset import settings that help the setup. But it is also possible to use the Generic mode for Diffeomorphic models and setup the Morphs manually.
 
 ## Generic
-
-![Immagine 2025-05-03 174810](https://github.com/user-attachments/assets/675256dd-d2c5-4465-bd80-c3b80dd79bce)
 
 In this mode, morphs can be added for generic models without built-in support for specific configurations as in the other modes.
 
@@ -45,7 +45,7 @@ The procedure is the following:
 
 ![Immagine 2025-05-03 174728](https://github.com/user-attachments/assets/94887dea-b881-405b-952f-0ead04504ab9)
 
-In this mode, a first run with the Search and Add Morphs button is necessary. You can select in the windows that appears, which Morphs you would like to see on the UI. Some default morphs are automatically checked, but you can add new morphs writing their initials on the Custom Morphs. Create them separated by commas, and remember that spaces are considered. If you write "A, B", it will search for properties which contain "A" and " B" (note the space): therefore if you want to search for "A" and "B" (without space), write "A,B".
+In this mode, **a first run with the Search and Add Morphs button is necessary**. You can select in the windows that appears, which Morphs you would like to see on the UI. Some default morphs are automatically checked, but you can add new morphs writing their initials on the Custom Morphs. Create them separated by commas, and remember that spaces are considered. If you write "A, B", it will search for properties which contain "A" and " B" (note the space): therefore if you want to search for "A" and "B" (without space), write "A,B".
 
 After this first configuration, you can also add new custom Sections with the same procedure as in the Generic case (see above).
 

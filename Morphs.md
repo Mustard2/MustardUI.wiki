@@ -43,8 +43,6 @@ The procedure is the following:
 
 ## Diffeomorphic Genesis 8/9
 
-![Immagine 2025-05-03 174728](https://github.com/user-attachments/assets/94887dea-b881-405b-952f-0ead04504ab9)
-
 In this mode, **a first run with the Search and Add Morphs button is necessary**. You can select in the windows that appears, which Morphs you would like to see on the UI. Some default morphs are automatically checked, but you can add new morphs writing their initials on the Custom Morphs. Create them separated by commas, and remember that spaces are considered. If you write "A, B", it will search for properties which contain "A" and " B" (note the space): therefore if you want to search for "A" and "B" (without space), write "A,B".
 
 After this first configuration, you can also add new custom Sections with the same procedure as in the Generic case (see above).

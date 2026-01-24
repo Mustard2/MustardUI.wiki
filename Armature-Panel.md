@@ -4,15 +4,18 @@
 
 In this section, you can find the list of **Bone Collections** for the model. Enabling or disabling any of them has **no impact on performance**.
 
-## Reset Buttons
+## Tools
 
-Some reset buttons are available:
+Some additional buttons are available:
 
 - **Reset Layer Visibility**  
   Resets the visibility of all bone collections to the state defined by the model creator. This also reverts all "solo" statuses (star buttons).
 
 - **Reset Pose**  
   Resets the pose of the armature to the rest pose defined by the model creator.
+
+- **Transfer Animation to Active Object**  
+  Transfer the action, NLA strips and Armature Object World transform from the selected Armature to the Active Object Armature. This tool removes any action or NLA strips already available on the target Armature.
 
 ## Solo Support
 

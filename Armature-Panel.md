@@ -1,4 +1,6 @@
-<img width="255" height="433" alt="Screenshot 2026-01-18 at 00 48 37" src="https://github.com/user-attachments/assets/2695a256-fdb2-4c4e-a02d-5fc876bfe048" />
+
+<img width="274" height="428" alt="Screenshot 2026-01-24 at 13 44 08" src="https://github.com/user-attachments/assets/30d1b176-b850-481d-ba49-9f1a0fe62a9c" />
+
 
 In this section, you can find the list of **Bone Collections** for the model. Enabling or disabling any of them has **no impact on performance**.
 

@@ -17,11 +17,26 @@ The non-Generic models are simply preset import settings that help the setup. Bu
 
 ![Immagine 2025-05-03 174810](https://github.com/user-attachments/assets/675256dd-d2c5-4465-bd80-c3b80dd79bce)
 
-In this mode, firstly create some sections and specify the **String**. This option is used to look for Custom Properties or Shape Keys whose name contain this string. It is also important to specify if we want to look into the Custom Properties list of the selected Armature Object (not the Armature data or the Body mesh), or for the Shape Keys of the Body mesh.
+In this mode, morphs can be added for generic models without built-in support for specific configurations as in the other modes.
 
-Once the Sections has been setup, the Search and Add Morphs button should become available to populate the sections with the Morphs found.
+The procedure is the following:
 
-When some Morphs are found, clicking on the Section on the list makes a list of Morphs appear. From that list you can re-order, rename or delete the Morphs.
+* **Create a section**
+
+* **Specify the String**  
+  This option is used to look for Custom Properties or Shape Keys whose name contain this string. Write the string with entries separated by commas, and remember that spaces are considered. If you write "A, B", it will search for properties which contain "A" and " B" (note the space): therefore if you want to search for "A" and "B" (without space), write "A,B".
+
+* **Specify the Morphs source**  
+  Either as Custom Properties on the Armature Object/Armature Data/Body Object/Body Data (Mesh data); or as Shape Keys from the Body Object.
+
+* **Search and Add Morphs**  
+  Once the Sections has been setup, the Search and Add Morphs button should become available to populate the sections with the Morphs found.
+
+* **Customize Order or Delete Morphs**  
+  When some Morphs are found, clicking on the Section on the list makes a list of Morphs appear. From that list you can re-order, rename or delete the Morphs.
+
+> **Note**  
+  If no Morph were found, check again the string and the Morph source (Shape Keys or Custom Properties). Also remember to run the Search and Add Morphs after creating the sections.
 
 > **Note**  
   Changes to the Sections Strings and Custom Properties/Shape Keys options are not applied automatically. If you change those options, or add more Custom properties/Shape Keys that you want to add to the Morphs panel, re-run the Search and Add Morphs operator.

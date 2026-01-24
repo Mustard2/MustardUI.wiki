@@ -1,5 +1,9 @@
 This User Guide explains how to use MustardUI as model users.
 
+**Documentation version: 2026.2.x**
+
+# Show MustardUI panel
+
 Click on the model Armature and press N in the Viewport to show the panels on the right, as in the image.
 
 <img width="1003" alt="Screenshot 2025-03-30 at 23 03 21" src="https://github.com/user-attachments/assets/7aa9fd9a-01b6-4b11-9895-74a0477137ae" />

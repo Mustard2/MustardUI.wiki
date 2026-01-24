@@ -19,7 +19,7 @@ Some additional buttons are available:
 
 ## Solo Support
 
-<img width="255" height="433" alt="Screenshot 2026-01-18 at 00 44 51" src="https://github.com/user-attachments/assets/a96b86aa-7e29-40ab-ae0d-e9896d1a249b" />
+<img width="275" height="429" alt="Screenshot 2026-01-24 at 13 57 46" src="https://github.com/user-attachments/assets/7f2a73da-565f-45a6-b242-6f939f9f00ef" />
 
 When the **"Solo"** buttons are enabled in the UI or the Armature panel, all other Bone Collections are temporarily disabled, consistent with Blender’s behavior.  
 

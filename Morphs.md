@@ -60,9 +60,13 @@ Finally note that an External Morphs enable/disable button will be added near th
 
 ### Disable Morphs
 
+**Available**: Diffeomorphic models
+
 This operator is only available when using Diffeomorphic models. Near the Morphs panel name a button will appear to disable all Morphs and their drivers, increasing the performance of the model.
 
 ### Freeze Morphs
+
+**Available**: Generic and Diffeomorphic models
 
 When the Freezable option is active, the Morphs in this section can be disabled by Freeze Morph operator in the Morph panel. Disable this if the Morphs in the section are supposed to change during an animation (e.g. face morphs), and enable it if the Morphs in the section are supposed to keep the same value during an animaion (e.g. body Morphs).
 

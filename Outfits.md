@@ -107,6 +107,9 @@ The same procedure for additional properties can be applied to Extras objects.
 
 Masks can be activated based on which outfit piece is visible.  
 
-> To use this feature, name your Mask modifiers to include the **full object name** of the outfit piece.
+To use this feature:
+
+* Name your Mask modifiers to include the **full and exact Object name** of the outfit piece.
+* If one Mask modifier serves different Outfits, add all the **exact Object Outfit names separated by `|`**.
 
 ![Mask Support Example](https://github.com/Mustard2/MustardUI/assets/60780948/d30f5f7d-8514-4387-ac09-d57c325b5cd5)

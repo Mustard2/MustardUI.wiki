@@ -22,6 +22,7 @@
 ### Hints and others
 * [Releasing the Model](releasing-the-model)
 * [Hints](Hints)
+* [Troubleshooting](Troubleshooting)
 * [Common Issues & Limitations](Common-Issues-&-Limitations)
 * [Contribute](Contribute)
 * [Migrating from Version 0.2x](Migrating-from-Version-0.2x)

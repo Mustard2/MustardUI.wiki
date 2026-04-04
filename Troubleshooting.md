@@ -27,7 +27,7 @@ When this error appears, you might want to correct the path.
 > might have the wrong material name `"Tifa Head"`, or the node `"Math.003"` might have been renamed in the Shader editor.
 
 
-- Click on the pencil icon near on the right, and correct the path.
+- Click on the pencil icon on the right, and correct the path.
 
 To speed up the debugging process, enable Python tooltips in Blender settings.
 

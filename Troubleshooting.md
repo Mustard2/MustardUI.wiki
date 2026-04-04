@@ -24,7 +24,7 @@ When this error appears, you might want to correct the path.
 > bpy.data.materials["Tifa Head"].node_tree.nodes["Math.003"].inputs[1]
 > ```
 > 
-> might have the wrong material name `"Tifa Head"`, or the node might have been renamed in the Shader editor `"Math.003"`.
+> might have the wrong material name `"Tifa Head"`, or the node `"Math.003"` might have been renamed in the Shader editor.
 
 
 - Click on the pencil icon near on the right, and correct the path.

@@ -8,15 +8,21 @@ Even if not strictly necessary, it is highly advised to use the MustardUI naming
 
   - Objects/Single Outfit Pieces: `model_name + ' ' + outfit_collection_name + ' - ' + outfit_piece_name`.
 
-![](https://i.imgur.com/P8gAHMt.png)
+    <img width="430" height="223" alt="Screenshot 2026-05-05 at 22 06 35" src="https://github.com/user-attachments/assets/628195b0-005d-40e0-a6db-02bd104ee2cf" />
 
 - **Hair**
 
   Hair: `model_name + ' ' + hair_collection_name + ' - ' + hair_name`.
 
+    <img width="430" height="179" alt="Screenshot 2026-05-05 at 22 06 14" src="https://github.com/user-attachments/assets/e1d7ab46-862f-46b2-a688-88b0a773f1f4" />
+
+
 - **Physics Items**
 
   `model_name + ' ' + physics_item_name`
+
+    <img width="430" height="174" alt="Screenshot 2026-05-05 at 22 07 55" src="https://github.com/user-attachments/assets/45ff82e1-ab5e-4c24-b1db-0b3fb3f2e1ad" />
+
 
 > **Note:** If you choose to use MustardUI Naming Convention, all outfits and hair objects should follow the conventions for a correct visualization of the names in the UI.
 

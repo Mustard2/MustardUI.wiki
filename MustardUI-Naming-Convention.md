@@ -12,7 +12,7 @@ Even if not strictly necessary, it is highly advised to use the MustardUI naming
 
 - Physics Items should contain the name of the model, and a space.
 
-**Note:** If you choose to use MustardUI Naming Convention, it is extremely important to use it for all outfits and hair objects.
+**Note:** If you choose to use MustardUI Naming Convention, it is important to use it for all outfits and hair objects.
 
 ## Renaming Tool
 

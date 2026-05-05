@@ -10,9 +10,11 @@ In the configuration mode, the UI should appear as
 ## General model settings
 
 The first settings that should be set (they are compulsory) are
-* Name of the model: the name of the model, which will be used by the model for various tools. It is important to use the same name as the one considered in the MustardUI Naming Convention (see previous section) to rename collections and objects.
-* Model Body: the Object mesh used as body
+* **Name of the model**: the name of the model, which will be used by the model for various tools.
+* **Model Body**: the Object mesh used as body
 * [MustardUI Naming Convention](MustardUI-Naming-Convention)
+
+> Note: Always use the same Model Name as the one considered in the [MustardUI Naming Convention](MustardUI-Naming-Convention), if enabled.
 
 ## Sections
 

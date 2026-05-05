@@ -4,17 +4,19 @@ Even if not strictly necessary, it is highly advised to use the MustardUI naming
 
 - **Outfits**
 
-  The single outfit should be in a collection named as `model_name + ' ' + outfit_name`, where the model_name variable is the Model Name you will need to set in the first steps of the Configuration. All the parts of the outfit should be put inside the collection and named as the collection with the addition of " ' - ' + outfit_part_name". The same name structure can be used for Armatures. For instance, if the model name is Honoka and the outfit name is School, the structure should be like
+  Collections/Outfits: `model_name + ' ' + outfit_name`
+
+  Objects/Single Outfit Pieces: `model_name + ' ' + outfit_collection_name + ' - ' + outfit_piece_name`.
 
 ![](https://i.imgur.com/P8gAHMt.png)
 
 - **Hair**
 
-  Similarly for the hair, `model_name + ' ' + hair_collection_name + ' - ' + hair_name`.
+  Hair: `model_name + ' ' + hair_collection_name + ' - ' + hair_name`.
 
 - **Physics Items**
 
-  Physics Items should contain the name of the model, and a space.
+  `model_name + ' ' + physics_item_name
 
 > **Note:** If you choose to use MustardUI Naming Convention, all outfits and hair objects should follow the conventions for a correct visualization of the names in the UI.
 

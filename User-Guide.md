@@ -1,6 +1,6 @@
 This User Guide explains how to use MustardUI as model users.
 
-**Documentation version: 2026.2.x**
+**Documentation version: 2026.5.x**
 
 ## Show MustardUI panel
 

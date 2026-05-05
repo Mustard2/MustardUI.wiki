@@ -1,16 +1,22 @@
-Even if not strictly necessary, it is highly advised to use the MustardUI naming convention to set up the objects names and the outfit collections.
+Even if not strictly necessary, it is highly advised to use the MustardUI naming convention to set up the objects names and the outfit collections. This option is enabled by default, but it can be disabled in the Configuration menu.
 
 ## Conventions
 
-- The single outfit should be in a collection named as `model_name + ' ' + outfit_name`, where the model_name variable is the Model Name you will need to set in the first steps of the Configuration. All the parts of the outfit should be put inside the collection and named as the collection with the addition of " ' - ' + outfit_part_name". The same name structure can be used for Armatures. For instance, if the model name is Honoka and the outfit name is School, the structure should be like
+- **Outfits**
+
+  The single outfit should be in a collection named as `model_name + ' ' + outfit_name`, where the model_name variable is the Model Name you will need to set in the first steps of the Configuration. All the parts of the outfit should be put inside the collection and named as the collection with the addition of " ' - ' + outfit_part_name". The same name structure can be used for Armatures. For instance, if the model name is Honoka and the outfit name is School, the structure should be like
 
 ![](https://i.imgur.com/P8gAHMt.png)
 
-- Similarly for the hair, `model_name + ' ' + hair_collection_name + ' - ' + hair_name`.
+- **Hair**
 
-- Physics Items should contain the name of the model, and a space.
+  Similarly for the hair, `model_name + ' ' + hair_collection_name + ' - ' + hair_name`.
 
-**Note:** If you choose to use MustardUI Naming Convention, it is important to use it for all outfits and hair objects.
+- **Physics Items**
+
+  Physics Items should contain the name of the model, and a space.
+
+> **Note:** If you choose to use MustardUI Naming Convention, all outfits and hair objects should follow the conventions for a correct visualization of the names in the UI.
 
 ## Renaming Tool
 

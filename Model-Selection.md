@@ -4,7 +4,7 @@ MustardUI provides two ways to bring up the UI for models in the scene. In the *
 
 <img width="272" alt="Screenshot 2025-03-30 at 23 09 35" src="https://github.com/user-attachments/assets/9cc47300-0f08-4c8b-88bf-48ce03473bd0" />
 
-When **Viewport Model Selection** is enabled (blue as shown in the figure), the MustardUI panel displays the properties of the **currently selected Armature** in the viewport.  
+When **Viewport Model Selection** is enabled (blue as shown in the figure), the MustardUI panel displays the properties of the **currently selected Model** in the viewport. The model selection considers: model armature, its Body or its Object children, Outfits or Hair.  
 
 This allows you to intuitively access the UI of any model selected in the scene, which is especially useful when multiple MustardUI models are present.
 

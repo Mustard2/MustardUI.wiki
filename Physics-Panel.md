@@ -19,14 +19,13 @@ The Physics Items list shows all available physics-enabled objects. The icon nex
 
 ### Item Buttons
 
-<img width="235" alt="Screenshot 2025-03-30 at 23 27 10" src="https://github.com/user-attachments/assets/1707d096-4743-433c-8b59-989eb9837ef7" />
+<img width="260" height="41" alt="Screenshot 2026-05-05 at 22 49 24" src="https://github.com/user-attachments/assets/58595345-6b1f-4051-a981-203abac68a4e" />
 
 1. Enable physics for this specific item.  
 2. Enable collisions for this object.  
-3. Show/hide the physics object.
+3. Enable Smooth Correction modifiers for this item.  
+4. Show/hide the physics object in Viewport.
 
-> **Note**  
-> Collisions are controlled by the first button.
 
 ## Settings
 

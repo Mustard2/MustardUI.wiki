@@ -21,6 +21,7 @@ Different sections are available to customize the UI
 *  [Outfits](Outfits)
 *  [Hair](Hair)
 *  [Armature](Armature)
+*  [Morphs](Morphs)
 *  [Physics](Physics)
 *  [Tools](Tools)
 *  [External Add-ons](External-Add-ons)

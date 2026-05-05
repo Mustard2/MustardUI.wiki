@@ -1,9 +1,7 @@
 MustardUI is a Blender Extension that provides an intuitive and easy-to-use user interface for human models.
 
-**Note: do not download the file from the Code button, use the official release on the [official Blender Extensions website](https://extensions.blender.org/add-ons/mustardui/) instead.**
+> **Note: do not download the file from the Code button, use the official release on the [official Blender Extensions website](https://extensions.blender.org/add-ons/mustardui/) instead.**
 
-
-https://github.com/user-attachments/assets/eaa44485-096b-490c-b35f-6db8ee956ae4
 
 ## Features
 

@@ -1,6 +1,12 @@
-<img width="272" alt="Screenshot 2025-03-30 at 23 24 47" src="https://github.com/user-attachments/assets/4a6f0248-8fdc-4fd2-ae49-ee72a73e54ba" />
 
-If the author of the model provides physics support, this panel may be available. Clicking the button next to the panel name will **activate or deactivate all model physics** with a single click. For more fine-grained control, a list of individual physics items is available (see below).
+<img width="274" height="535" alt="Screenshot 2026-05-05 at 22 45 39" src="https://github.com/user-attachments/assets/edfa427f-97c1-490a-a92e-938603e51736" />
+
+Physics can be **activated or deactivated** with the main control button.
+
+For more fine-grained control, a list of individual physics items is available (see below).
+
+> **Note**  
+  The Physics panel is available if the model creator enabled the support. 
 
 ## Physics Items List
 
@@ -44,10 +50,12 @@ This panel allows you to **bake the simulation** for all objects in the scene (n
 
 - **Odd cage behavior**  
   Cages may behave strangely if the body or outfit mesh is modified via morphs, shape keys, or sculpting/edit mode.  
-  > Most issues can be solved by **rebinding**. A **Rebind** button is available in the Physics Panel to rebind all Mesh/Surface Deform and Smooth Correction modifiers associated with the physics items.
+  > **Note**  
+  Most issues can be solved by **rebinding**. A **Rebind** button is available in the Physics Panel to rebind all Mesh/Surface Deform and Smooth Correction modifiers associated with the physics items.
 
 <img width="262" alt="Screenshot 2025-03-30 at 23 41 13" src="https://github.com/user-attachments/assets/b6f15a6d-0c0c-4eae-b2de-82f1ecac2fe9" />
 
 - **Full body collision cage issues**  
   If a full-body collision cage exists and **Collision Collections** are not assigned to other cages, distorted or odd physics may occur.  
-  > To fix this, create a collection and assign it as the **Collision Collection** in the Collision settings of the physics item (either in MustardUI or Blender’s standard Physics settings).
+  > **Note**  
+  To fix this, create a collection and assign it as the **Collision Collection** in the Collision settings of the physics item (either in MustardUI or Blender’s standard Physics settings).

@@ -9,7 +9,7 @@ When **Viewport Model Selection** is enabled (blue as shown in the figure), the 
 This allows you to intuitively access the UI of any model selected in the scene, which is especially useful when multiple MustardUI models are present.
 
 > **Note**  
-> Selecting any other object type, or an Armature without a MustardUI created, will hide the MustardUI panel.
+> Selecting a model without a MustardUI created, will hide the MustardUI panel.
 
 ## Direct Model Selection
 

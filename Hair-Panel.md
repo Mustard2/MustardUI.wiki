@@ -23,8 +23,3 @@ In this section, you can find the list of all hairstyles and particle hair syste
 - **Optimize**  
   Several options to optimize the Viewport playback performance are available in this section.
 
-## Particle Hair Simulations
-
-![Untitled](https://github.com/user-attachments/assets/cd60c373-215c-4384-940b-7429b241ad41)
-
-If the author has set particle hair for simulations, a button is available to start simulating the particle hair system.

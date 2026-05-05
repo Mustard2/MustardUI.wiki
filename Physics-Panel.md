@@ -27,11 +27,12 @@ The Physics Items list shows all available physics-enabled objects. The icon nex
 4. Show/hide the physics object in Viewport.
 
 
-## Settings
+## Settings and Tools
 
 <img width="271" height="131" alt="Screenshot 2026-05-05 at 22 54 39" src="https://github.com/user-attachments/assets/29650d72-48ae-4e5f-8d0f-df2fd2d530f8" />
 
-- **Influence**: For some physics types, this adjusts the strength of the simulation driven by cages.  
+- **Influence**: For some physics types, this adjusts the strength of the simulation driven by cages. 
+- **Re-bind All Cages**: Re-bind the Physics cages in case of issues. See the Troubleshooting section below for more information. 
 - **Mirror**: Mirrors the settings of an object if a corresponding right/left object exists in the physics list.  
 - **Presets**: Call saved settings for the specific Physics Item. See the [Morphs](Morphs-Panel#Presets) section for more information about the Presets.
 - Other settings are standard Blender physics options. See Blender documentation for more details.

@@ -15,8 +15,10 @@ The main features are:
 * Diffeomorphic Daz Morphs support for Daz based models
 * Various other tools for creators and animators (physics panel, and many others)
 
-![](https://github.com/user-attachments/assets/f688e52d-4b87-4181-86e2-402b82c159ad)
-![](https://github.com/user-attachments/assets/427e5a94-ea03-4c4e-bff4-85bcd1f50c97)
+<div style="display: flex; gap: 10px;">
+  <img src="https://github.com/user-attachments/assets/aa9c7e9c-0c42-4752-8395-db9265cb06f2" width="288" />
+  <img src="https://github.com/user-attachments/assets/2c1907c5-fa3d-45b7-930c-e99565b72a41" width="288" />
+</div>
 
 ## How to install
 

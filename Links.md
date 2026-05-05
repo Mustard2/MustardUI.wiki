@@ -4,6 +4,6 @@
 
 From this section, links can be added to the UI (if the General settings **Show Links** is enabled).
 
-To rename or change the URL of the link, double click on the elements in the list.
+- To rename or change the URL of the link, double click on the elements in the list.
 
-With the buttons on the right of Links List it is possible to save the links list to be imported in another model.
+- With the buttons on the right of Links List it is possible to save the links list to be imported in another model.

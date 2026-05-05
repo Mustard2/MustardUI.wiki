@@ -20,7 +20,8 @@ In this section, you can find the list of all hairstyles and particle hair syste
   > **Note**  
   > Enabling particle hair can have a significant impact on performance. It is recommended to enable particle hair **only for final renderings**.
 
-- **Extras**  
+- **Optimize**  
+  Several options to optimize the Viewport playback performance are available in this section.
 
 ## Particle Hair Simulations
 

@@ -86,6 +86,10 @@ The preset can be reapplied at any time or imported from a saved JSON file.
 > - Presets do not create new morphs or modify the model’s structure.
 > - Compatibility depends on morph naming and availability on the model where the preset is called.
 
+### Apply a Preset
+
+Use the Play button on the right to apply a Preset.
+
 ### Set Preset as Default
 
 With the circle button, one of the Presets can be set as Default. When the Morphs are reverted, instead of resetting the values to 0, the values of this Preset are used instead. All the Morphs not available in the Default are set to 0 anyway.

@@ -34,6 +34,11 @@ Custom properties for hair work similarly to outfits.
 See the [Outfits guide](Outfits#additional-properties) for instructions on adding and managing custom properties.
 
 
+## Hair Extras
+
+Similarly to the Outfits, an Extras collection can be added to show Hair objects independently of the main Hairstyle (e.g., hats, beards, skin hair).
+
+
 ## Hair Switcher Collection
 
 Some outfits may include a dedicated hairstyle (e.g., a helmet or hat). In this case, the standard hair can be hidden automatically.  

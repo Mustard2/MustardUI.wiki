@@ -9,16 +9,15 @@ The panel is divided in following sections.
 ## General Settings
 
 The following options are available:
-* **Mirror from Collection Name**
 
+* **Mirror from Collection Name**  
   If two bone collections are named with last letters ".R" and ".L" or first letters "Right" and "Left", and this option is enabled, they appear in the UI one near the other.
 
 ![image](https://github.com/Mustard2/MustardUI/assets/60780948/2f73213d-61bd-40f7-b8ac-644e24a46a5c)
 
 ![image](https://github.com/Mustard2/MustardUI/assets/60780948/b899d55b-72c9-4bf9-a671-06a73e157de9)
 
-* **Rig External Panel** (only MHX at the moment)
-
+* **Rig External Panel** (only MHX at the moment)  
   If the model is of one of the supported types (MHX), the external panel to manage rig properties (e.g., IK/FK) can be added. This avoid the necessity for the user to install an additional addon.
 
 ## Bone Collections (How to add to the UI)

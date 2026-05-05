@@ -4,9 +4,6 @@
 
 In this section, you can find the list of all hairstyles and particle hair systems applied to the main body mesh.
 
-- **(Advanced) Disable Armature Modifiers**  
-  If enabled, Armature modifiers are disabled for hair that is not in use to improve performance.
-
 - **Hair List**  
   Select the hair you want to display on the character.  
   - Visibility buttons on the right allow you to hide the hair in the viewport or in the render.  

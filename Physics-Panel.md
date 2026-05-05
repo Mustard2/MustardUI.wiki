@@ -54,8 +54,6 @@ This panel allows you to **bake the simulation** for all objects in the scene (n
   > **Note**  
   Most issues can be solved by **rebinding**. A **Rebind** button is available in the Physics Panel to rebind all Mesh/Surface Deform and Smooth Correction modifiers associated with the physics items.
 
-<img width="262" alt="Screenshot 2025-03-30 at 23 41 13" src="https://github.com/user-attachments/assets/b6f15a6d-0c0c-4eae-b2de-82f1ecac2fe9" />
-
 - **Full body collision cage issues**  
   If a full-body collision cage exists and **Collision Collections** are not assigned to other cages, distorted or odd physics may occur.  
   > **Note**  

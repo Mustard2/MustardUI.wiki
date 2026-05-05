@@ -61,7 +61,8 @@ Morph Presets allow morph values to be saved, reused, and transferred as a singl
 
 Presets follow Blender’s standard preset behavior and can be stored inside a `.blend` file or exported as a JSON file that can be reopened later.
 
-<img width="593" height="704" alt="534274006-d9db4ed6-c5d0-4e35-9363-9c9e223d2d91" src="https://github.com/user-attachments/assets/afa06164-5ff4-4dc7-b901-35ea74ea77eb" />
+<img width="240" height="204" alt="Screenshot 2026-05-05 at 22 39 54" src="https://github.com/user-attachments/assets/c3641ac3-eac5-4400-a77b-255acb94f3dc" />
+
 
 ### Uses
 
@@ -83,4 +84,8 @@ The preset can be reapplied at any time or imported from a saved JSON file.
 >
 > - Morph Presets only affect morphs that exist on the target model.
 > - Presets do not create new morphs or modify the model’s structure.
-> - Compatibility depends on morph naming and availability.
+> - Compatibility depends on morph naming and availability on the model where the preset is called.
+
+### Transfer to Another Model in the Scene
+
+With the right arrow button, a model can be selected to send the morph to.

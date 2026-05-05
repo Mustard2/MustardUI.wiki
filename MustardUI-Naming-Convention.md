@@ -6,9 +6,7 @@ Even if not strictly necessary, it is highly advised to use the MustardUI naming
 
 ![](https://i.imgur.com/P8gAHMt.png)
 
-- Similarly for the hair. Be careful about the Armature name which should not contain a '-'.
-
-![](https://i.imgur.com/7gQ2sWc.png)
+- Similarly for the hair, `model_name + ' ' + hair_collection_name + ' - ' + hair_name`.
 
 - Physics Items should contain the name of the model, and a space.
 

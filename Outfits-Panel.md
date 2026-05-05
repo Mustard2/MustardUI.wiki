@@ -1,9 +1,7 @@
-![Immagine-2022-07-28-190423](https://github.com/user-attachments/assets/8abf0d8e-ade1-48ef-a1f9-c117ecdf152b)
+<img width="271" height="509" alt="Screenshot 2026-05-05 at 23 08 06" src="https://github.com/user-attachments/assets/4928bf4f-c8d0-4aad-bbdf-f5ee1461245e" />
 
-In this section, you can change outfits and their properties (both global and outfit-specific).
-
-- **(Advanced) Disable Armature Modifiers**  
-  If enabled, Armature modifiers are disabled for outfits that are not in use to improve performance.
+In this section, you can change outfits and their properties (both global and outfit-specific).  
+On the left of the Outfits panel name, a main switcher to enable/disable all Outfits is available.
 
 - **Outfits List**  
   This shows all available outfits. Selecting one will display its individual pieces. Clicking on a piece name activates or deactivates it.  

@@ -18,6 +18,7 @@
   *  [Links](Links)
   *  [Version and Others](version-and-others)
 * [Creator Tools](Creator-Tools)
+  * [Optimization Tools](Creator-Tools-Optimization)
 
 ### Hints and others
 * [Releasing the Model](releasing-the-model)

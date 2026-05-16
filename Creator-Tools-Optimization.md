@@ -12,4 +12,5 @@ Having several duplicate Shader Groups or Images can increase the memory consump
 
 > **Note**: Duplicates are flagged as such using an hashing algorithm that takes into account the nodes available for the Groups, or the image itself for the Images. This avoids potential false positive duplicates with methods that use just the name.
 
-<img width="1334" height="973" alt="Screenshot 2026-05-16 at 15 42 30" src="https://github.com/user-attachments/assets/78b6be20-ead4-482b-be43-7ae06b5d2687" />
+![](https://github.com/user-attachments/assets/78b6be20-ead4-482b-be43-7ae06b5d2687)
+

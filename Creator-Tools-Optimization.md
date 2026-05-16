@@ -14,3 +14,6 @@ Having several duplicate Shader Groups or Images can increase the memory consump
 
 ![](https://github.com/user-attachments/assets/78b6be20-ead4-482b-be43-7ae06b5d2687)
 
+## Optimize Shape Keys
+
+Even when their value is null, the Shape Keys are evaluated in Viewport. This tool enables drivers to the Shape Keys mute buttons, to automatically mute the Shape Keys based on their value.

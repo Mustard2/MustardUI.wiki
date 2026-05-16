@@ -35,6 +35,9 @@ The procedure is the following:
 * **Customize Order or Delete Morphs**  
   When some Morphs are found, clicking on the Section on the list makes a list of Morphs appear. From that list you can re-order, rename or delete the Morphs.
 
+* (Optional) **Enable `Freeze Morphs` or `Automatically mute null Shape Keys`**
+  Enable one of these options if you are using Custom Sections (in addition to Diffeomorphic Genesis ones) to increase Viewport performance. See the sections below.
+
 > **Note**  
   If no Morph were found, check again the string and the Morph source (Shape Keys or Custom Properties). Also remember to run the Search and Add Morphs after creating the sections.
 
@@ -71,3 +74,15 @@ This operator is only available when using Diffeomorphic models. Near the Morphs
 When the Freezable option is active, the Morphs in this section can be disabled by Freeze Morph operator in the Morph panel. Disable this if the Morphs in the section are supposed to change during an animation (e.g. face morphs), and enable it if the Morphs in the section are supposed to keep the same value during an animaion (e.g. body Morphs).
 
 By default in Diffeomorphic models, the correctives and the facial morphs are never frozen.
+
+> **Note**  
+  This option is mutually exclusive with `Automatically mute null Shape Keys (with Drivers)` for the Custom Sections.
+
+### Automatically mute null Shape Keys (with Drivers)
+
+Even when their value is null, the Shape Keys are evaluated in Viewport. This option enables drivers to the Shape Keys mute buttons, to automatically mute the Shape Keys based on their value.
+
+> **Note**  
+  This option is mutually exclusive with `Freeze Morphs` for the Custom Sections.
+
+![](https://github.com/user-attachments/assets/125803c6-84d8-4d38-b42c-bddfb220e3ca)

@@ -30,9 +30,10 @@ To remove hidden content from dependency-graph evaluation entirely (not just hid
 
 | Optimization | What it does | Creator setup | User control |
 | --- | --- | --- | --- |
-| Extras collection exclusion | When all Extras are hidden, the Extras collection is hidden and **excluded** from the View Layer; re-included when an Extra is shown. | [Outfits → Extras](Creator-Outfits#extras) | Automatic (UI) |
-| Hair collection exclusion | When Simplify hides hair, the Hair collection is hidden and **excluded** from the View Layer. | [Simplify](User-Simplify) | Automatic (UI) |
-| Hair switcher | Showing a hair-switcher outfit piece hides the main hair; hiding it restores the hair selection (only if no other switcher piece is still active), avoiding duplicate hair meshes. | [Hair](Creator-Hair) | Automatic (UI) |
+| Outfit collection exclusion | When an Outfit is changed, its collection is hidden and **excluded** from the View Layer. | Always on | Automatic (UI) |
+| Extras collection exclusion | When all Extras are hidden, the Extras collection is hidden and **excluded** from the View Layer; re-included when an Extra is shown. | Always on | Automatic (UI) |
+| Hair collection exclusion | When disabling the Hair panel or using Simplify, the Hair collection is hidden and **excluded** from the View Layer. | Always on or [Simplify](User-Simplify) | Automatic (UI) |
+| Hair switcher | Showing a hair-switcher outfit piece hides the main hair; hiding it restores the hair selection (only if no other switcher piece is still active), avoiding duplicate hair meshes. | Always on | Automatic (UI) |
 
 ## Simplify
 

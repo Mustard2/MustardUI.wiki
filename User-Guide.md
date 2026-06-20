@@ -17,7 +17,7 @@ Some notes:
 ## Content
 
 * [Installation](Installation)
-* [Quick Setup](Quick Setup)
+* [Quick Setup](Quick-Setup)
 
 ### Panels
 * [Model Selection](Model-Selection)

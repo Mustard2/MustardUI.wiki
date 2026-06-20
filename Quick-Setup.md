@@ -1,5 +1,3 @@
-# Quick Setup
-
 The **Quick Setup** tool lets you set up a working UI on **any model** in a few clicks, without going through the whole [Configuration](Creator-Configuration) process. It is the fastest way to get a usable MustardUI on a model that does not ship with one.
 
 ![Quick Setup](https://github.com/user-attachments/assets/803b1ba2-ad1c-40ba-a430-8db712a60bc9)

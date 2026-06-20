@@ -35,6 +35,14 @@ To remove hidden content from dependency-graph evaluation entirely (not just hid
 | Hair collection exclusion | When disabling the Hair panel or using Simplify, the Hair collection is hidden and **excluded** from the View Layer. | Always on or [Simplify](User-Simplify) | Automatic (UI) |
 | Hair switcher | Showing a hair-switcher outfit piece hides the main hair; hiding it restores the hair selection (only if no other switcher piece is still active), avoiding duplicate hair meshes. | Always on | Automatic (UI) |
 
+## Eevee Viewport
+
+Eevee Viewport performance can be improved by enabling some options.
+
+| Optimization | What it does | Creator setup | User control |
+| --- | --- | --- | --- |
+| Eevee Optimized Normals | Switches materials to the optimized normals nodes. | Always on | [Body panel](User-Body) |
+
 ## Simplify
 
 The [Simplify](User-Simplify) panel applies many optimizations at once with a single toggle. When disabled, the previous state can be restored automatically (*Revert Settings on Disable*), since the pre-Simplify settings are cached on the model. The Simplify tool must first be enabled by the creator in [Tools Options](Creator-Tools-Options).

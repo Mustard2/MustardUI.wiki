@@ -32,6 +32,9 @@ In addition, the intersections are saved to be used by the Physics panel when ph
 
 It is then important to use again the Setup Outfit Physics tool is some physics items are added/removed, or if their mesh is changed. If you wish, this feature can be completely disabling by clicking on the X button near the Setup Outfit Physics: this will remove the intersection data (but **not** the Surface Deform modifiers!).
 
+> [!NOTE]
+> The same physics setup can also be run on a **single** outfit directly from the [Outfits](Outfits#general-settings) panel (when the Physics UI is enabled), instead of all outfits at once.
+
 #### Note on the Attempt Fix
 
 There are two possible fixes for the Concave faces binding error provided in this tool:

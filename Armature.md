@@ -11,14 +11,25 @@ The panel is divided in following sections.
 The following options are available:
 
 * **Mirror from Collection Name**  
-  If two bone collections are named with last letters ".R" and ".L" or first letters "Right" and "Left", and this option is enabled, they appear in the UI one near the other.
+  If two bone collections are named with a matching left/right pattern, and this option is enabled, they appear in the UI one near the other. The supported patterns are the suffixes `.R`/`.L`, `_R`/`_L` and `R_`/`L_`, and the prefixes "Right" and "Left".
 
 ![image](https://github.com/Mustard2/MustardUI/assets/60780948/2f73213d-61bd-40f7-b8ac-644e24a46a5c)
 
 ![image](https://github.com/Mustard2/MustardUI/assets/60780948/b899d55b-72c9-4bf9-a671-06a73e157de9)
 
-* **Rig External Panel** (only MHX at the moment)  
-  If the model is of one of the supported types (MHX), the external panel to manage rig properties (e.g., IK/FK) can be added. This avoid the necessity for the user to install an additional addon.
+* **Rig External Panel** (MHX, ARP and Rigify)  
+  If the model is of one of the supported types, the external panel to manage rig properties (e.g., IK/FK) can be added. This avoid the necessity for the user to install an additional addon.
+
+## Generic IK/FK Snapper
+
+For models that are **not** directly supported by the external panels (i.e. not standard MHX, ARP or Rigify), MustardUI can build a generic IK/FK snapper. This adds the IK/FK switch and snap buttons to the Armature panel so the user can switch and align the chains without installing the rig's original add-on.
+
+> [!NOTE]
+> The generic snapper relies on common rig patterns. On heavily customized rigs the automatic detection may need manual adjustments.
+
+## Smart Check on unknown armatures
+
+When running the [Smart Check](Quick-Start#smart-check), MustardUI auto-detects the Armature type. If the armature is not a standard MHX, ARP or Rigify rig, it is treated as **"unknown"** and the Armature panel is built using common bone-collection patterns, so even unsupported rigs get a usable panel as a starting point.
 
 ## Bone Collections (How to add to the UI)
 

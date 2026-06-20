@@ -4,6 +4,7 @@
 
 * [Installation](Installation)
 * [MustardUI Naming Convention](MustardUI-Naming-Convention)
+* [Quick Setup](Quick-Setup)
 
 ### Panels
 * [Configuration Mode](Configuration)

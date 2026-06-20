@@ -23,6 +23,9 @@ In this section, you can configure some general outfit settings:
 * **Physics Support**  
   Adds a physics button near all outfit pieces with Cloth, Soft Body, or Collision modifiers. The physics frames of outfits are affected by changes in the Cache panel (if enabled).
 
+  > [!NOTE]
+  > Physics support via Surface Deform can be added to a **single** outfit directly from the Outfits panel. This is the same feature available in the [Physics](Physics#setup-outfit-physics-tool) panel, but it sets up the physics for just one outfit instead of all of them.
+
 * **Add Objects in Sub-collections**  
   Includes sub-collections of the main outfit collection when creating the list of outfit pieces.
 
@@ -57,6 +60,9 @@ To add an outfit:
 ![Screenshot 2023-11-07 225805](https://github.com/Mustard2/MustardUI/assets/60780948/8508c766-beb5-4bfb-a1fa-7254e022e341)
 
 The outfit will then appear in the list and be visible in the UI.
+
+> [!TIP]
+> Outfits can be selected directly while in **Configuration mode**, without switching back to user mode. This makes it more convenient to add Custom Properties or tweak settings for a specific outfit without having to go back and forth between user and configuration modes.
 
 <img src="https://github.com/user-attachments/assets/b33c2f90-c2d2-4dfe-a3f5-dbda2f0ea6ea" />
 

@@ -19,3 +19,7 @@ Having several duplicate Shader Groups or Images can increase the memory consump
 ## Optimize Shape Keys
 
 Even when their value is null, the Shape Keys are evaluated in Viewport. This tool enables drivers to the Shape Keys mute buttons, to automatically mute the Shape Keys based on their value.
+
+## Texture Solid Mode
+
+This tool selects the correct Image nodes to be used for the Texture Solid Mode in the Viewport. This ensures the intended textures are shown when the Viewport shading is set to Solid mode with Texture color.

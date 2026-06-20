@@ -2,12 +2,13 @@
 
 The guide provides a documentation for developers and creators to help them create a UI for their models.
 
-**Documentation version: 2026.5.x**
+**Documentation version: 2026.6.x**
 
 # Content
 
 * [Installation](Installation)
 * [MustardUI Naming Convention](MustardUI-Naming-Convention)
+* [Quick Setup](Quick-Setup)
 
 ### Panels
 * [Configuration Mode](Configuration)

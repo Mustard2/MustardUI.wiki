@@ -64,7 +64,7 @@ The main focus of this release is on the new Clean Model tool, and on some UI im
 - revised particle systems support
 - tons of bug fixes
 
-**Note:** although this version is compatible with 0.20, some things should be redone. To readd custom properties for the body, you'll need to use the Custom Properties Smart Check button (https://github.com/Mustard2/MustardUI/wiki/Installation-and-configuration#custom-properties-smart-check) to re-add them. Unfortunately due to incompatibilities with the new/old system, you will have do add outfit properties again with the new system.
+**Note:** although this version is compatible with 0.20, some things should be redone. To readd custom properties for the body, you'll need to use the Custom Properties Smart Check button to re-add them. Unfortunately due to incompatibilities with the new/old system, you will have do add outfit properties again with the new system.
 
 # Version 0.20
 
@@ -154,7 +154,7 @@ Note: the IK/FK has been deleted if the users has Diffeomorphic 1.6 or above, be
                 You will be able to costumize the MustardUI as you wish, enabling/disabling properties/tools/etc.. It is now easy to put your own social newtork links too!
     - **Armature setting panel**: you can build your own armature panel, naming and ordering the different armature layers in one nice and clean UI panel. You can also assign some layers to specific outfits/pieces of outfits, so they will be shown/hidden depending on the visibility of the assigned objects.
     - **Smart settings detector**: if MustardUI Naming Convention is enabled, you can use this tool (the lens button at the right top of the configuration panel) to quickly find the majority of the properties. In a few clicks you can have a working UI! Note that we highly advise you to check the results, since it might be not so smart always.
-    - Much more, see [Installation and Configuration](Installation-and-Configuration)
+    - Much more, see the [Developer Guide](Developer-Guide)
 - support for more characters on the same scene. The two implemented selection methods are the following.
     - **Viewport Model Selection**: selecting an armature, a tab will appear with all the settings of the selected model.
       This is useful when more models are available on the scene, and you want to quickly switch from one to another just clicking on the armatures.

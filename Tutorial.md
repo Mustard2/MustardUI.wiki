@@ -1,1 +1,0 @@
-The full User Guide is now available at [User Guide](User-Guide).

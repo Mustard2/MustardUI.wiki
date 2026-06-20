@@ -48,4 +48,4 @@ If you manually enable/disable collections in the Outliner, those outfits will n
 
 Yes! The **Configuration** panel is available in **Settings** (if Maintenance Tools is enabled). Click the **UI Configuration** button to start modifying the UI.  
 
-More information is available in the GitHub [Configuration Guide](https://github.com/Mustard2/MustardUI/wiki/Installation-and-Configuration).
+More information is available in the [Developer Guide](Developer-Guide).

@@ -20,6 +20,8 @@
   *  [Links](Creator-Links)
   *  [Version and Others](Creator-Version-and-Others)
 * [Creator Tools](Creator-Tools)
+  * [Armature Tools](Creator-Tools-Armature)
+  * [Physics Tools](Creator-Tools-Physics)
   * [Optimization Tools](Creator-Tools-Optimization)
 
 ### Hints and others

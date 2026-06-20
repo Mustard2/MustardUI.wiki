@@ -23,8 +23,8 @@ In this section, you can configure some general outfit settings:
 * **Physics Support**  
   Adds a physics button near all outfit pieces with Cloth, Soft Body, or Collision modifiers. The physics frames of outfits are affected by changes in the Cache panel (if enabled).
 
-  > [!NOTE]
-  > Physics support via Surface Deform can be added to a **single** outfit directly from the Outfits panel. This is the same feature available in the [Physics](Creator-Physics#setup-outfit-physics-tool) panel, but it sets up the physics for just one outfit instead of all of them.
+> [!NOTE]
+> Physics support via Surface Deform can be added to a **single** outfit directly from the Outfits panel. This is the same feature available in the [Physics](Creator-Physics#setup-outfit-physics-tool) panel, but it sets up the physics for just one outfit instead of all of them.
 
 * **Add Objects in Sub-collections**  
   Includes sub-collections of the main outfit collection when creating the list of outfit pieces.

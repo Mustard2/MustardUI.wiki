@@ -1,3 +1,4 @@
+# Physics Panel
 
 <img width="274" height="535" alt="Screenshot 2026-05-05 at 22 45 39" src="https://github.com/user-attachments/assets/edfa427f-97c1-490a-a92e-938603e51736" />
 
@@ -5,8 +6,8 @@ Physics can be **activated or deactivated** with the main control button.
 
 For more fine-grained control, a list of individual physics items is available (see below).
 
-> **Note**  
-  The Physics panel is available if the model creator enabled the support. 
+> [!NOTE]
+> The Physics panel is available if the model creator enabled the support.
 
 ## Physics Items List
 

@@ -47,15 +47,19 @@ This panel allows you to **bake the simulation** for all objects in the scene (n
 ## Troubleshooting
 
 - **Collision meshes not working**  
-  Collisions may fail if the collision mesh is hidden. Make it visible by clicking the cage button next to the collision object. After baking, the collision cage can be hidden again.  
-  > **Note:** This is a known Blender bug.
+  Collisions may fail if the collision mesh is hidden. Make it visible by clicking the cage button next to the collision object. After baking, the collision cage can be hidden again.
+
+> [!NOTE]
+> This is a known Blender bug.
 
 - **Odd cage behavior**  
-  Cages may behave strangely if the body or outfit mesh is modified via morphs, shape keys, or sculpting/edit mode.  
-  > **Note**  
-  Most issues can be solved by **rebinding**. A **Rebind** button is available in the Physics Panel to rebind all Mesh/Surface Deform and Smooth Correction modifiers associated with the physics items.
+  Cages may behave strangely if the body or outfit mesh is modified via morphs, shape keys, or sculpting/edit mode.
+
+> [!NOTE]
+> Most issues can be solved by **rebinding**. A **Rebind** button is available in the Physics Panel to rebind all Mesh/Surface Deform and Smooth Correction modifiers associated with the physics items.
 
 - **Full body collision cage issues**  
-  If a full-body collision cage exists and **Collision Collections** are not assigned to other cages, distorted or odd physics may occur.  
-  > **Note**  
-  To fix this, create a collection and assign it as the **Collision Collection** in the Collision settings of the physics item (either in MustardUI or Blender’s standard Physics settings).
+  If a full-body collision cage exists and **Collision Collections** are not assigned to other cages, distorted or odd physics may occur.
+
+> [!NOTE]
+> To fix this, create a collection and assign it as the **Collision Collection** in the Collision settings of the physics item (either in MustardUI or Blender’s standard Physics settings).

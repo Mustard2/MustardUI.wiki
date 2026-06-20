@@ -26,7 +26,6 @@
 * [Hints](Creator-Hints)
 * [Troubleshooting](Creator-Troubleshooting)
 * [Common Issues & Limitations](Creator-Common-Issues-&-Limitations)
-* [Migrating from Version 0.2x](Creator-Migrating-from-Version-0.2x)
 
 ## [User Guide](User-Guide)
 

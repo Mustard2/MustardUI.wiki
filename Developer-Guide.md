@@ -28,4 +28,3 @@ The guide provides a documentation for developers and creators to help them crea
 * [Releasing the Model](Creator-Releasing-the-Model)
 * [Hints](Creator-Hints)
 * [Common Issues & Limitations](Creator-Common-Issues-&-Limitations)
-* [Migrating from Version 0.2x](Creator-Migrating-from-Version-0.2x)

@@ -1,6 +1,6 @@
 # Introduction
 
-The guide provides a documentation for developers and creators to help them create a UI for their models.
+This guide helps developers and creators build a UI for their own models.
 
 **Documentation version: 2026.6.x**
 

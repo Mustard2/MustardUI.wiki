@@ -5,6 +5,7 @@
 * [Installation](Installation)
 * [MustardUI Naming Convention](MustardUI-Naming-Convention)
 * [Quick Setup](Quick-Setup)
+* [Automatic Optimizations](Automatic-Optimizations)
 
 ### Panels
 * [Configuration Mode](Creator-Configuration)

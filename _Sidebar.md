@@ -7,7 +7,6 @@
 * [Quick Setup](Quick-Setup)
 
 ### Panels
-
 * [Configuration Mode](Creator-Configuration)
   *  [Quick Start](Creator-Smart-Check)
   *  [Body](Creator-Body)
@@ -23,7 +22,6 @@
   * [Optimization Tools](Creator-Tools-Optimization)
 
 ### Hints and others
-
 * [Releasing the Model](Creator-Releasing-the-Model)
 * [Hints](Creator-Hints)
 * [Troubleshooting](Creator-Troubleshooting)
@@ -36,7 +34,6 @@
 * [Quick Setup](Quick-Setup)
 
 ### Panels
-
 * [Model Selection](User-Model-Selection)
 * [Body](User-Body)
 * [Morphs](User-Morphs)
@@ -47,7 +44,6 @@
 * [Physics](User-Physics)
 
 ### Hints and others
-
 * [Performance Issues](User-Performance)
 * [Hints](User-Hints)
 * [FAQs](User-FAQs)

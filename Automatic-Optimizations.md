@@ -41,7 +41,7 @@ Eevee Viewport performance can be improved by enabling some options.
 
 | Optimization | What it does | Creator setup | User control |
 | --- | --- | --- | --- |
-| Eevee Optimized Normals | Switches materials to the optimized normals nodes. | Always on | [Body panel](User-Body) |
+| Eevee Optimized Normals | Switches materials to the optimized normals nodes. | [Body → Global Properties](https://github.com/Mustard2/MustardUI/wiki/Creator-Body#global-properties) | [Body panel](User-Body) |
 
 ## Simplify
 

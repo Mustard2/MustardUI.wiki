@@ -15,9 +15,9 @@ On the left of the Outfits panel name, a main switcher to enable/disable all Out
   This section contains outfit pieces that are not part of a set and can generally be used with other outfits (e.g., a pair of glasses).
 
 - **Optimize**  
-  In general, activating these properties may negatively affect performance.  
+  In general, activating these properties may negatively affect performance.
 
-  > **Note**  
-  > For **Smooth Correction** and **Normals Auto Smooth**, the behavior is the same as in the **Body properties** section.  
-  > The **Shrinkwrap** modifier prevents outfits from clipping in certain poses and can be disabled during production.  
-  > **Mask modifiers** hide parts of the body mesh when specific outfits are active. It is recommended to disable them during production to improve performance.
+> [!NOTE]
+> For **Smooth Correction** and **Normals Auto Smooth**, the behavior is the same as in the **Body properties** section.
+> The **Shrinkwrap** modifier prevents outfits from clipping in certain poses and can be disabled during production.
+> **Mask modifiers** hide parts of the body mesh when specific outfits are active. It is recommended to disable them during production to improve performance.

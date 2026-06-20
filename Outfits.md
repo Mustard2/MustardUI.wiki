@@ -44,8 +44,8 @@ These options allow MustardUI to optimize outfit performance when outfits are sw
 * **Update Drivers on Switch**  
   Updates drivers on switch. Recommended to keep enabled unless switching outfits causes driver issues. This doesn’t affect viewport performance but may speed up outfit visibility operators if disabled.
 
-> **Note**  
-  Some options require manually switching an outfit in the list (out of Configuration mode) to apply optimizations. For Extras outfits, you may need to make them visible and then hidden again. This procedure should be done only once after enabling optimization features.
+> [!NOTE]
+> Some options require manually switching an outfit in the list (out of Configuration mode) to apply optimizations. For Extras outfits, you may need to make them visible and then hidden again. This procedure should be done only once after enabling optimization features.
 
 ## Outfits List (How to add Outfits)
 

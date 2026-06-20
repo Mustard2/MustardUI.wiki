@@ -8,7 +8,7 @@ When **Viewport Model Selection** is enabled (blue as shown in the figure), the 
 
 This allows you to intuitively access the UI of any model selected in the scene, which is especially useful when multiple MustardUI models are present.
 
-> **Note**  
+> [!NOTE]
 > Selecting a model without a MustardUI created, will hide the MustardUI panel.
 
 ## Direct Model Selection
@@ -26,8 +26,8 @@ If multiple models are available, you can choose which model to display from the
 
 Sometimes, especially if models are manually deleted, some Armature data may become **dangling or corrupted**.  
 
-> **Note**  
+> [!NOTE]
 > The Deletion and Cleaning tools can be used only in Direct Model Selection.
 
-> **Tip**  
+> [!TIP]
 > To remove a corrupted entry from the model list, click the **Broom** button. This also automatically purges all unused data from the scene.

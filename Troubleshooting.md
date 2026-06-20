@@ -45,8 +45,9 @@ Moreover, you do not need to manually write paths (which can also lead to typos)
 
 <img width="227" height="339" alt="Screenshot 2026-03-21 at 16 56 03" src="https://github.com/user-attachments/assets/256a842a-341a-472b-9d2d-91243fb8b462" />
 
-> **Important**: if you use this method, remove the last dot and the final path specification.
-> 
+> [!IMPORTANT]
+> if you use this method, remove the last dot and the final path specification.
+>
 > ```python
 > # Copy-pasted from Copy Full Data Path: Wrong!
 > bpy.data.materials["Tifa Head"].node_tree.nodes["Math.003"].inputs[1].default_value

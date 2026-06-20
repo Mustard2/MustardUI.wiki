@@ -1,4 +1,3 @@
-
 <img width="271" height="268" alt="Screenshot 2026-05-05 at 23 00 28" src="https://github.com/user-attachments/assets/9cc3c218-9425-4856-b93e-6e9cc85bb66d" />
 
 
@@ -17,8 +16,8 @@ In this section, you can find the list of all hairstyles and particle hair syste
 - **Extras**  
   Select the particle hair systems to render in viewport or final render. Also Particle Hair assigned to the main Body mesh are shown.
 
-  > **Note**  
-  > Enabling particle hair can have a significant impact on performance. It is recommended to enable particle hair **only for final renderings**.
+> [!NOTE]
+> Enabling particle hair can have a significant impact on performance. It is recommended to enable particle hair **only for final renderings**.
 
 - **Optimize**  
   Several options to optimize the Viewport playback performance are available in this section.

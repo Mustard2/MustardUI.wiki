@@ -14,7 +14,8 @@ The first settings that should be set (they are compulsory) are
 * **Model Body**: the Object mesh used as body
 * [MustardUI Naming Convention](MustardUI-Naming-Convention)
 
-> **Note**: If enabled, always use the [MustardUI Naming Convention](MustardUI-Naming-Convention) Model name to name Objects and Collections.
+> [!NOTE]
+> If enabled, always use the [MustardUI Naming Convention](MustardUI-Naming-Convention) Model name to name Objects and Collections.
 
 ## Sections
 

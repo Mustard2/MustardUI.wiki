@@ -10,9 +10,11 @@ The Body panel contains all the properties related to the main character mesh. Y
 
 Global Properties control buttons in the UI that automatically switch on/off certain model settings.
 
-> **Note:** Modifiers and Auto-Normals are switched off only for the current model.  
+> [!NOTE]
+> Modifiers and Auto-Normals are switched off only for the current model.
 
-> **Note:** The **Eevee Optimized Normals** tool modifies the Normal nodes of all materials in the scene. It **should be disabled** when using Cycles to avoid rendering artifacts.
+> [!NOTE]
+> The **Eevee Optimized Normals** tool modifies the Normal nodes of all materials in the scene. It **should be disabled** when using Cycles to avoid rendering artifacts.
 
 ## Custom Properties
 
@@ -67,20 +69,21 @@ In this panel several settings related to single custom properties can be modifi
 
 At the bottom, it is also possible to manually modify the path of the custom property.
 
-> **Note**
+> [!NOTE]
 > To apply the changes to the custom property path, rebuild the custom properties.
 
 ### Custom Properties Smart Check
 
 This operator automatically adds properties from your materials or shape keys to the UI.
 
-> **Requirements:** Follow the MustardUI naming convention for nodes/shape keys:
-> 
-> - **Shape Keys**:  
->   - `"MustardUI Float - PropertyName"` for float properties  
+> [!IMPORTANT]
+> Follow the MustardUI naming convention for nodes/shape keys:
+>
+> - **Shape Keys**:
+>   - `"MustardUI Float - PropertyName"` for float properties
 >   - `"MustardUI Bool - PropertyName"` for Boolean properties
-> - **Material Values**:  
->   - Value node: `"MustardUI Float - PropertyName"` or `"MustardUI Bool - PropertyName"`  
+> - **Material Values**:
+>   - Value node: `"MustardUI Float - PropertyName"` or `"MustardUI Bool - PropertyName"`
 >   - RGB node: `"MustardUI - PropertyName"` (for color)
 
 ## Sections
@@ -91,8 +94,8 @@ Sections allow you to organize custom properties in the Body panel.
 
 It is also possible to flag a Section as Sub-Section, which will be shown in the UI accordingly. This can be done only if there is a Section above the current in the Sections list. Moving any Sub-Section above the parent Section will disable its status of Sub-Section.
 
-> **Note**  
-  The section box appears only if at least one additional property has been added.
+> [!NOTE]
+> The section box appears only if at least one additional property has been added.
 
 ### Assign Custom Properties
 

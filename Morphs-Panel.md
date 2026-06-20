@@ -13,7 +13,7 @@ The flag button next to the **Morphs** panel name enables or disables morphs for
 
 Enabling morphs can have a significant impact on performance. It is recommended to keep morphs disabled while creating the main body animation and enable them only when working on facial animations.
 
-> **Note:**  
+> [!NOTE]
 > Disabling Morphs will deactivate all morphs currently enabled on the character, but their values will not be lost. When morphs are re-enabled, the previous values will be restored. Since the face rig drives the morphs, it will not function while Morphs are disabled. If you look for a less limiting feature, consider the Freeze Morphs feature explained below.
 
 ## Morph Panel Tools
@@ -77,7 +77,7 @@ When applied to a different model, only compatible morphs are used; missing morp
 
 The preset can be reapplied at any time or imported from a saved JSON file.
 
-> **Notes**
+> [!NOTE]
 >
 > - Morph Presets only affect morphs that exist on the target model.
 > - Presets do not create new morphs or modify the model’s structure.

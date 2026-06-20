@@ -20,7 +20,7 @@ Depending on the options requested:
 
 Some additional minor checks and automatic additions are also performed. All imported settings can be modified later in the **Configuration** menu.
 
-> **Warning**  
+> [!WARNING]
 > Most Smart Check operations will **override existing settings**. Only use this button if you are okay with losing manually configured options.
 
 The same **Smart Check** button is also available in other sections of the **Configuration** panel. Those buttons only check settings for the associated panel.

@@ -24,7 +24,8 @@ Even if not strictly necessary, it is highly advised to use the MustardUI naming
    <img width="430" height="174" alt="Screenshot 2026-05-05 at 22 07 55" src="https://github.com/user-attachments/assets/45ff82e1-ab5e-4c24-b1db-0b3fb3f2e1ad" />
 
 
-> **Note:** If you choose to use MustardUI Naming Convention, all outfits and hair objects should follow the conventions for a correct visualization of the names in the UI.
+> [!NOTE]
+> If you choose to use MustardUI Naming Convention, all outfits and hair objects should follow the conventions for a correct visualization of the names in the UI.
 
 ## Renaming Tool
 

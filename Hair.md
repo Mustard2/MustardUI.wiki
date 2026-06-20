@@ -19,8 +19,8 @@ If more than one mesh-armature pair is specified, a list of available Hair optio
 
 ![image](https://github.com/Mustard2/MustardUI/assets/60780948/b70838d7-c766-4b91-84d8-cfcba3ce4bac)
 
-> **Note**  
-  An Armature is not required for each mesh object.
+> [!NOTE]
+> An Armature is not required for each mesh object.
 
 
 ## Global Properties
@@ -51,8 +51,8 @@ To simplify setup:
 
 See the dedicated video for guidance: [Hair Switcher Demo](https://files.catbox.moe/e6dcd2.mp4)
 
-> **Note**  
-  Hair Switcher functionality works only for **mesh objects**, not armatures.
+> [!NOTE]
+> Hair Switcher functionality works only for **mesh objects**, not armatures.
 
 
 ## Particle and Curve Hair

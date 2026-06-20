@@ -38,11 +38,11 @@ The procedure is the following:
 * (Optional) **Enable `Freeze Morphs` or `Automatically mute null Shape Keys`**
   Enable one of these options if you are using Custom Sections (in addition to Diffeomorphic Genesis ones) to increase Viewport performance. See the sections below.
 
-> **Note**  
-  If no Morph were found, check again the string and the Morph source (Shape Keys or Custom Properties). Also remember to run the Search and Add Morphs after creating the sections.
+> [!NOTE]
+> If no Morph were found, check again the string and the Morph source (Shape Keys or Custom Properties). Also remember to run the Search and Add Morphs after creating the sections.
 
-> **Note**  
-  Changes to the Sections Strings and Custom Properties/Shape Keys options are not applied automatically. If you change those options, or add more Custom properties/Shape Keys that you want to add to the Morphs panel, re-run the Search and Add Morphs operator.
+> [!NOTE]
+> Changes to the Sections Strings and Custom Properties/Shape Keys options are not applied automatically. If you change those options, or add more Custom properties/Shape Keys that you want to add to the Morphs panel, re-run the Search and Add Morphs operator.
 
 ## Diffeomorphic Genesis 8/9
 
@@ -50,8 +50,8 @@ In this mode, **a first run with the Search and Add Morphs button is necessary**
 
 After this first configuration, you can also add new custom Sections with the same procedure as in the Generic case (see above).
 
-> **Note**  
-  Changes to the Sections Strings and Custom Properties/Shape Keys options are not applied automatically. If you change those options, or add more Custom properties/Shape Keys that you want to add to the Morphs panel, re-run the Search and Add Morphs operator.
+> [!NOTE]
+> Changes to the Sections Strings and Custom Properties/Shape Keys options are not applied automatically. If you change those options, or add more Custom properties/Shape Keys that you want to add to the Morphs panel, re-run the Search and Add Morphs operator.
 
 ### Prevent Drivers disabling on Morphs disabling
 
@@ -75,14 +75,14 @@ When the Freezable option is active, the Morphs in this section can be disabled 
 
 By default in Diffeomorphic models, the correctives and the facial morphs are never frozen.
 
-> **Note**  
-  This option is mutually exclusive with `Automatically mute null Shape Keys (with Drivers)` for the Custom Sections.
+> [!NOTE]
+> This option is mutually exclusive with `Automatically mute null Shape Keys (with Drivers)` for the Custom Sections.
 
 ### Automatically mute null Shape Keys (with Drivers)
 
 Even when their value is null, the Shape Keys are evaluated in Viewport. This option enables drivers to the Shape Keys mute buttons, to automatically mute the Shape Keys based on their value.
 
-> **Note**  
-  This option is mutually exclusive with `Freeze Morphs` for the Custom Sections.
+> [!NOTE]
+> This option is mutually exclusive with `Freeze Morphs` for the Custom Sections.
 
 ![](https://github.com/user-attachments/assets/125803c6-84d8-4d38-b42c-bddfb220e3ca)

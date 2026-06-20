@@ -29,6 +29,5 @@ Different sections are available to customize the UI
 *  [Physics](Physics)
 *  [Morphs](Morphs)
 *  [Tools](Tools)
-*  [External Add-ons](External-Add-ons)
 *  [Links](Links)
 *  [Version and Others](version-and-others)

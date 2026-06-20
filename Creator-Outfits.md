@@ -24,7 +24,7 @@ In this section, you can configure some general outfit settings:
   Adds a physics button near all outfit pieces with Cloth, Soft Body, or Collision modifiers. The physics frames of outfits are affected by changes in the Cache panel (if enabled).
 
   > [!NOTE]
-  > Physics support via Surface Deform can be added to a **single** outfit directly from the Outfits panel. This is the same feature available in the [Physics](Physics#setup-outfit-physics-tool) panel, but it sets up the physics for just one outfit instead of all of them.
+  > Physics support via Surface Deform can be added to a **single** outfit directly from the Outfits panel. This is the same feature available in the [Physics](Creator-Physics#setup-outfit-physics-tool) panel, but it sets up the physics for just one outfit instead of all of them.
 
 * **Add Objects in Sub-collections**  
   Includes sub-collections of the main outfit collection when creating the list of outfit pieces.
@@ -75,13 +75,13 @@ Available buttons:
 
 ## Global Properties
 
-Global properties work like the [Body section](Body#global-properties), allowing quick enabling/disabling of selected settings for all outfits.
+Global properties work like the [Body section](Creator-Body#global-properties), allowing quick enabling/disabling of selected settings for all outfits.
 
 <img src="https://github.com/user-attachments/assets/92c90199-9c36-4816-84fa-7e2d103a155a" />
 
 ## Custom Properties
 
-You can add additional properties to the outfits by right-clicking on any Blender property. Options are similar to [Body Custom properties](Body#custom-properties):
+You can add additional properties to the outfits by right-clicking on any Blender property. Options are similar to [Body Custom properties](Creator-Body#custom-properties):
 
 ![Custom Properties Menu](https://i.ibb.co/L8tpjPn/custom-props-settings-outfits-global.png)
 

@@ -33,7 +33,7 @@ The Physics Items list shows all available physics-enabled objects. The icon nex
 - **Influence**: For some physics types, this adjusts the strength of the simulation driven by cages. 
 - **Re-bind All Cages**: Re-bind the Physics cages in case of issues. See the Troubleshooting section below for more information. 
 - **Mirror**: Mirrors the settings of an object if a corresponding right/left object exists in the physics list.  
-- **Presets**: Call saved settings for the specific Physics Item. See the [Morphs](Morphs-Panel#Presets) section for more information about the Presets.
+- **Presets**: Call saved settings for the specific Physics Item. See the [Morphs](User-Morphs#Presets) section for more information about the Presets.
 - Other settings are standard Blender physics options. See Blender documentation for more details.
 
 ## Cache

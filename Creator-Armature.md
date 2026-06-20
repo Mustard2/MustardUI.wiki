@@ -29,7 +29,7 @@ For models that are **not** directly supported by the external panels (i.e. not 
 
 ## Smart Check on unknown armatures
 
-When running the [Smart Check](Quick-Start#smart-check), MustardUI auto-detects the Armature type. If the armature is not a standard MHX, ARP or Rigify rig, it is treated as **"unknown"** and the Armature panel is built using common bone-collection patterns, so even unsupported rigs get a usable panel as a starting point.
+When running the [Smart Check](Creator-Smart-Check#smart-check), MustardUI auto-detects the Armature type. If the armature is not a standard MHX, ARP or Rigify rig, it is treated as **"unknown"** and the Armature panel is built using common bone-collection patterns, so even unsupported rigs get a usable panel as a starting point.
 
 ## Bone Collections (How to add to the UI)
 

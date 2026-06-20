@@ -4,9 +4,9 @@ In the Outfit panel of the Configuration mode, you can find several options to e
 
 ## Simplify
 
-If the model provides this function, you can enable this feature. [More information in the dedicated user guide page.](Simplify-Panel)
+If the model provides this function, you can enable this feature. [More information in the dedicated user guide page.](User-Simplify)
 
-If the model does not provide a Simplify panel, you can try to enable it yourself. [Check the Developer guide for more information.](Tools)
+If the model does not provide a Simplify panel, you can try to enable it yourself. [Check the Developer guide for more information.](Creator-Tools-Options)
 
 ## Clean Model tool
 

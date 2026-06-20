@@ -12,7 +12,7 @@ The **Smart Check** function automatically evaluates the scene and applies recom
 Depending on the options requested:
 
 - **Outfits/Extras/Hair Collections**: If [MustardUI Naming Convention](MustardUI-Naming-Convention) is enabled, Outfits/Extras/Hair collections are automatically added to the panel.
-- **Bone Collections**: If the armature is **MHX**, **ARP** or **Rigify**, bone collections are added to the Armature panel. The Armature type is auto-detected: if it does not match a known rig it is treated as **"unknown"** and the panel is built using common bone-collection patterns. See [Armature](Armature#smart-check-on-unknown-armatures).
+- **Bone Collections**: If the armature is **MHX**, **ARP** or **Rigify**, bone collections are added to the Armature panel. The Armature type is auto-detected: if it does not match a known rig it is treated as **"unknown"** and the panel is built using common bone-collection patterns. See [Armature](Creator-Armature#smart-check-on-unknown-armatures).
 - **Global Modifiers**: Detects available modifiers on Body, Outfits, or Hair and adds the corresponding global settings. For example, if the Body has a **Triangulate** modifier, it will appear as a global setting for the Body.
 - **Body Custom Properties**: Adds properties with names starting with `MustardUI Bool -` or `MustardUI Float -`.
 

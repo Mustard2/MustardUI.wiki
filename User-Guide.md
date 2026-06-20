@@ -20,16 +20,16 @@ Some notes:
 * [Quick Setup](Quick-Setup)
 
 ### Panels
-* [Model Selection](Model-Selection)
-* [Body](Body-Panel)
-* [Morphs](Morphs-Panel)
-* [Outfits](Outfits-Panel)
-* [Hair](Hair-Panel)
-* [Armature](Armature-Panel)
-* [Simplify](Simplify-Panel)
-* [Physics](Physics-Panel)
+* [Model Selection](User-Model-Selection)
+* [Body](User-Body)
+* [Morphs](User-Morphs)
+* [Outfits](User-Outfits)
+* [Hair](User-Hair)
+* [Armature](User-Armature)
+* [Simplify](User-Simplify)
+* [Physics](User-Physics)
 
 ### Hints and others
-* [Performance Issues](Performance)
+* [Performance Issues](User-Performance)
 * [Hints](User-Hints)
-* [FAQs](FAQs)
+* [FAQs](User-FAQs)

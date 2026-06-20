@@ -21,13 +21,13 @@ The first settings that should be set (they are compulsory) are
 
 Different sections are available to customize the UI
 
-*  [Quick Start](Quick-Start)
-*  [Body](Body)
-*  [Outfits](Outfits)
-*  [Hair](Hair)
-*  [Armature](Armature)
-*  [Physics](Physics)
-*  [Morphs](Morphs)
-*  [Tools](Tools)
-*  [Links](Links)
-*  [Version and Others](version-and-others)
+*  [Quick Start](Creator-Smart-Check)
+*  [Body](Creator-Body)
+*  [Outfits](Creator-Outfits)
+*  [Hair](Creator-Hair)
+*  [Armature](Creator-Armature)
+*  [Physics](Creator-Physics)
+*  [Morphs](Creator-Morphs)
+*  [Tools](Creator-Tools-Options)
+*  [Links](Creator-Links)
+*  [Version and Others](Creator-Version-and-Others)

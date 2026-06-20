@@ -31,6 +31,7 @@
 
 * [Introduction](User-Guide)
 * [Installation](Installation)
+* [Quick Setup](Quick-Setup)
 
 ### Panels
 * [Model Selection](Model-Selection)

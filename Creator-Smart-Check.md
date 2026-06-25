@@ -1,5 +1,3 @@
-# Quick UI Setup
-
 MustardUI provides several options to quickly set up a working UI for your models.
 
 ## Smart Check

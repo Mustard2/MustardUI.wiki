@@ -59,10 +59,10 @@ See the dedicated video for guidance: [Hair Switcher Demo](https://files.catbox.
 
 If particle or curve-based hair systems are present in the model, enabling the corresponding options will show them in the Hair section of the UI.
 
-<img width="427" alt="Screenshot 2025-03-30 at 22 46 50" src="https://github.com/user-attachments/assets/14ca4e7f-1fb2-436a-bafb-a9c06c6eb02f" />
+<img width="427" alt="" src="https://github.com/user-attachments/assets/14ca4e7f-1fb2-436a-bafb-a9c06c6eb02f" />
 
 For **particle hair**, it is possible to enable hair simulations for specific particle systems.  
 - To allow a system to simulate, rename the particle hair system with the suffix `Dynamic`.  
 - Not all particle systems require physics simulation; only those ending with `Dynamic` will display the simulation button in the UI.
 
-<img width="963" alt="Screenshot 2025-03-30 at 22 44 52" src="https://github.com/user-attachments/assets/2503274c-9218-45e1-b5e6-1a16886c4dd7" />
+<img width="963" alt="" src="https://github.com/user-attachments/assets/2503274c-9218-45e1-b5e6-1a16886c4dd7" />

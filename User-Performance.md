@@ -10,7 +10,7 @@ If the model does not provide a Simplify panel, you can try to enable it yoursel
 
 ## Clean Model tool
 
-<img width="1263" alt="Screenshot 2025-03-31 at 00 09 46" src="https://github.com/user-attachments/assets/eb5db512-653a-4262-850b-5957d4f57567" />
+<img width="1263" alt="" src="https://github.com/user-attachments/assets/eb5db512-653a-4262-850b-5957d4f57567" />
 
 
 This tool cleans some settings and meshes in order to make the model lighter. Note that using this tool might delete some features of the model.

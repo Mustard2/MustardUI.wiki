@@ -1,6 +1,6 @@
 This panel shows a list of Blender Custom properties or shape keys, that can be divided into sections. For instance, if you have a Diffeomorphic model, you can include some morphs from Diffeomorphic on MustardUI.
 
-<img width="271" height="679" alt="Screenshot 2026-01-24 at 13 44 57" src="https://github.com/user-attachments/assets/12cbc87a-bb33-4c64-a7a9-424c58462dd7" />
+<img width="271" height="679" alt="" src="https://github.com/user-attachments/assets/12cbc87a-bb33-4c64-a7a9-424c58462dd7" />
 
 There are three different type of Morph implemented:
 

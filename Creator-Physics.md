@@ -1,10 +1,10 @@
-<img width="385" alt="Screenshot 2025-03-30 at 22 25 32" src="https://github.com/user-attachments/assets/76f017aa-c926-48f5-a246-ede92d269b80" />
+<img width="385" alt="" src="https://github.com/user-attachments/assets/76f017aa-c926-48f5-a246-ede92d269b80" />
 
 From this panel, objects driving physics can be added to the UI.
 
 ## Adding a Physics Item
 
-<img width="385" alt="Screenshot 2025-03-30 at 22 27 28" src="https://github.com/user-attachments/assets/c96f4504-9ac7-465d-be6a-666e0c74e76f" />
+<img width="385" alt="" src="https://github.com/user-attachments/assets/c96f4504-9ac7-465d-be6a-666e0c74e76f" />
 
 To add a Physics Item, be sure to click on Enable Physics. Then, in Configuration mode, right-click on the Object and select Add Physics Item.
 

@@ -63,7 +63,7 @@ Additional options:
 
 ### Custom Properties Single Property Settings
 
-<img width="641" height="321" alt="Screenshot 2026-01-20 at 22 00 17" src="https://github.com/user-attachments/assets/4f2d9618-5e3d-4d05-9e98-65f8989c5f61" />
+<img width="641" height="321" alt="" src="https://github.com/user-attachments/assets/4f2d9618-5e3d-4d05-9e98-65f8989c5f61" />
 
 In this panel several settings related to single custom properties can be modified.
 
@@ -88,7 +88,7 @@ This operator automatically adds properties from your materials or shape keys to
 
 ## Sections
 
-<img width="232" height="298" alt="Screenshot 2026-01-20 at 22 50 23" src="https://github.com/user-attachments/assets/a932234b-5037-4ec3-8929-26a8ed9d1ee5" />
+<img width="232" height="298" alt="" src="https://github.com/user-attachments/assets/a932234b-5037-4ec3-8929-26a8ed9d1ee5" />
 
 Sections allow you to organize custom properties in the Body panel.
 
@@ -99,7 +99,7 @@ It is also possible to flag a Section as Sub-Section, which will be shown in the
 
 ### Assign Custom Properties
 
-<img width="515" height="322" alt="Screenshot 2026-01-20 at 22 50 35" src="https://github.com/user-attachments/assets/45098dc7-9527-41ec-859b-56cd922b00b3" />
+<img width="515" height="322" alt="" src="https://github.com/user-attachments/assets/45098dc7-9527-41ec-859b-56cd922b00b3" />
 
 With the Assign button as in the image, Custom properties can be assigned to Sections.
 

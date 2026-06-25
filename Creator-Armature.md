@@ -1,4 +1,4 @@
-<img width="272" height="327" alt="Screenshot 2026-05-05 at 22 22 05" src="https://github.com/user-attachments/assets/cdc91824-fea5-4533-b050-d0f4abbf2d38" />
+<img width="272" height="327" alt="" src="https://github.com/user-attachments/assets/cdc91824-fea5-4533-b050-d0f4abbf2d38" />
 
 
 The panel is divided in following sections.
@@ -35,11 +35,11 @@ When running the [Smart Check](Creator-Smart-Check#smart-check), MustardUI auto-
 
 In order to show a bone collection in the UI, click on the button near the layer name.
 
-<img width="329" alt="Screenshot 2025-03-30 at 22 34 52" src="https://github.com/user-attachments/assets/7e1c35b1-49d3-45f2-b367-e140550548ab" />
+<img width="329" alt="" src="https://github.com/user-attachments/assets/7e1c35b1-49d3-45f2-b367-e140550548ab" />
 
 Several options are available once a bone collection is selected in the list.
 
-<img width="329" alt="Screenshot 2025-03-30 at 22 36 15" src="https://github.com/user-attachments/assets/a9e21aa1-0b3c-4b94-bd34-394f2ed02770" />
+<img width="329" alt="" src="https://github.com/user-attachments/assets/a9e21aa1-0b3c-4b94-bd34-394f2ed02770" />
 
 * **Advanced**  
   If enabled, this bone collection is shown only when the user enables Advanced options

@@ -15,11 +15,11 @@ There are two supported ways to install the add-on:
 
 If you're in the Get Extensions panel, open the extension's details first.
 
-<img width="670" alt="Screenshot 2025-03-31 at 00 12 30" src="https://github.com/user-attachments/assets/14f6d394-6c78-4c25-a88c-267f96ef61be" />
+<img width="670" alt="" src="https://github.com/user-attachments/assets/14f6d394-6c78-4c25-a88c-267f96ef61be" />
 
 * **Click the model's armature** and the tab below should appear (press **N** in the viewport if the tabs aren't visible).
 
-<img width="1003" alt="Screenshot 2025-03-30 at 23 03 21" src="https://github.com/user-attachments/assets/3ec6e3c8-bab7-4935-a1b7-c7826e384d0e" />
+<img width="1003" alt="" src="https://github.com/user-attachments/assets/3ec6e3c8-bab7-4935-a1b7-c7826e384d0e" />
 
 **Note:** the MustardUI Configuration panel appears only when no MustardUI is defined on the model yet. If one already exists, enabling Developer Tools shows the user panel instead.
 

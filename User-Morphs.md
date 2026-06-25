@@ -5,7 +5,7 @@ In this section, you can find the available Morphs and the related tools. This p
 - [Freeze Morphs](#freeze-morphs)
 - [Presets](#presets)
 
-<img width="242" height="141" alt="Screenshot 2026-01-20 at 21 31 07" src="https://github.com/user-attachments/assets/1d4cd2d7-97e3-455a-b205-96d0d1a1152b" />
+<img width="242" height="141" alt="" src="https://github.com/user-attachments/assets/1d4cd2d7-97e3-455a-b205-96d0d1a1152b" />
 
 ## Morphs Main Switcher
 
@@ -58,7 +58,7 @@ Morph Presets allow morph values to be saved, reused, and transferred as a singl
 
 Presets follow Blender’s standard preset behavior and can be stored inside a `.blend` file or exported as a JSON file that can be reopened later.
 
-<img width="240" height="204" alt="Screenshot 2026-05-05 at 22 39 54" src="https://github.com/user-attachments/assets/c3641ac3-eac5-4400-a77b-255acb94f3dc" />
+<img width="240" height="204" alt="" src="https://github.com/user-attachments/assets/c3641ac3-eac5-4400-a77b-255acb94f3dc" />
 
 
 ### Uses

@@ -8,20 +8,20 @@ Even if not strictly necessary, it is highly advised to use the MustardUI naming
 
   - Objects/Single Outfit Pieces: `Model Name + ' ' + Outfit Collection Name + ' - ' + Outfit Piece Name`.
 
-  <img width="430" height="223" alt="Screenshot 2026-05-05 at 22 06 35" src="https://github.com/user-attachments/assets/628195b0-005d-40e0-a6db-02bd104ee2cf" />
+  <img width="430" height="223" alt="" src="https://github.com/user-attachments/assets/628195b0-005d-40e0-a6db-02bd104ee2cf" />
 
 - **Hair**
 
   Hair: `Model Name + ' ' + Hair Collection Name + ' - ' + Hair Name`.
 
-  <img width="430" height="179" alt="Screenshot 2026-05-05 at 22 06 14" src="https://github.com/user-attachments/assets/e1d7ab46-862f-46b2-a688-88b0a773f1f4" />
+  <img width="430" height="179" alt="" src="https://github.com/user-attachments/assets/e1d7ab46-862f-46b2-a688-88b0a773f1f4" />
 
 
 - **Physics Items**
 
   `Model Name + ' ' + Physics Item Name`
 
-   <img width="430" height="174" alt="Screenshot 2026-05-05 at 22 07 55" src="https://github.com/user-attachments/assets/45ff82e1-ab5e-4c24-b1db-0b3fb3f2e1ad" />
+   <img width="430" height="174" alt="" src="https://github.com/user-attachments/assets/45ff82e1-ab5e-4c24-b1db-0b3fb3f2e1ad" />
 
 
 > [!NOTE]

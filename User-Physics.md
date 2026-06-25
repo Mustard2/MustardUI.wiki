@@ -1,4 +1,4 @@
-<img width="274" height="535" alt="Screenshot 2026-05-05 at 22 45 39" src="https://github.com/user-attachments/assets/edfa427f-97c1-490a-a92e-938603e51736" />
+<img width="274" height="535" alt="" src="https://github.com/user-attachments/assets/edfa427f-97c1-490a-a92e-938603e51736" />
 
 Physics can be **activated or deactivated** with the main control button.
 
@@ -18,7 +18,7 @@ The Physics Items list shows all available physics-enabled objects. The icon nex
 
 ### Item Buttons
 
-<img width="260" height="41" alt="Screenshot 2026-05-05 at 22 49 24" src="https://github.com/user-attachments/assets/58595345-6b1f-4051-a981-203abac68a4e" />
+<img width="260" height="41" alt="" src="https://github.com/user-attachments/assets/58595345-6b1f-4051-a981-203abac68a4e" />
 
 1. Enable physics for this specific item.  
 2. Enable collisions for this object.  
@@ -28,7 +28,7 @@ The Physics Items list shows all available physics-enabled objects. The icon nex
 
 ## Settings and Tools
 
-<img width="271" height="131" alt="Screenshot 2026-05-05 at 22 54 39" src="https://github.com/user-attachments/assets/29650d72-48ae-4e5f-8d0f-df2fd2d530f8" />
+<img width="271" height="131" alt="" src="https://github.com/user-attachments/assets/29650d72-48ae-4e5f-8d0f-df2fd2d530f8" />
 
 - **Influence**: For some physics types, this adjusts the strength of the simulation driven by cages. 
 - **Re-bind All Cages**: Re-bind the Physics cages in case of issues. See the Troubleshooting section below for more information. 

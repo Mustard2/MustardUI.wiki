@@ -93,7 +93,7 @@ As for Body Custom Properties, it is also possible to link several properties in
 
 ### Single Custom Properties Settings
 
-<img width="641" height="392" alt="Screenshot 2026-01-20 at 22 11 12" src="https://github.com/user-attachments/assets/d0ded908-559a-45ff-9df7-cce6feeb2254" />
+<img width="641" height="392" alt="" src="https://github.com/user-attachments/assets/d0ded908-559a-45ff-9df7-cce6feeb2254" />
 
 Some settings are self-explanatory for individual custom properties. Some particularly useful options are:
 

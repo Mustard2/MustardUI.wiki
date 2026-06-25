@@ -6,7 +6,7 @@ This User Guide explains how to use a model that ships with MustardUI.
 
 Select the model's armature and press **N** in the viewport to reveal the panels on the right, as shown below.
 
-<img width="1003" alt="Screenshot 2025-03-30 at 23 03 21" src="https://github.com/user-attachments/assets/7aa9fd9a-01b6-4b11-9895-74a0477137ae" />
+<img width="1003" alt="" src="https://github.com/user-attachments/assets/7aa9fd9a-01b6-4b11-9895-74a0477137ae" />
 
 A few notes:
 

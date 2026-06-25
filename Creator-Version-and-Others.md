@@ -1,4 +1,4 @@
-<img width="272" height="292" alt="Screenshot 2026-05-05 at 22 28 34" src="https://github.com/user-attachments/assets/38299274-9077-4cd2-86a9-8004d9eaf935" />
+<img width="272" height="292" alt="" src="https://github.com/user-attachments/assets/38299274-9077-4cd2-86a9-8004d9eaf935" />
 
 
 The available options are:

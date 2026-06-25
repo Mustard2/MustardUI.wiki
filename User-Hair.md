@@ -1,4 +1,4 @@
-<img width="271" height="268" alt="Screenshot 2026-05-05 at 23 00 28" src="https://github.com/user-attachments/assets/9cc3c218-9425-4856-b93e-6e9cc85bb66d" />
+<img width="271" height="268" alt="" src="https://github.com/user-attachments/assets/9cc3c218-9425-4856-b93e-6e9cc85bb66d" />
 
 
 In this section, you can find the list of all hairstyles and particle hair systems applied to the main body mesh.

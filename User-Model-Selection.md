@@ -2,7 +2,7 @@ MustardUI provides two ways to bring up the UI for models in the scene. In the *
 
 ## Viewport Model Selection (Default)
 
-<img width="271" height="86" alt="Screenshot 2026-05-05 at 23 11 50" src="https://github.com/user-attachments/assets/6da74a40-4ee9-4a09-82d7-ee90834eefd2" />
+<img width="271" height="86" alt="" src="https://github.com/user-attachments/assets/6da74a40-4ee9-4a09-82d7-ee90834eefd2" />
 
 When **Viewport Model Selection** is enabled (blue as shown in the figure), the MustardUI panel displays the properties of the **currently selected Model** in the viewport. The model selection considers: model armature, its Body or its Object children, Outfits or Hair.  
 
@@ -13,7 +13,7 @@ This allows you to intuitively access the UI of any model selected in the scene,
 
 ## Direct Model Selection
 
-<img width="271" height="86" alt="Screenshot 2026-05-05 at 23 11 46" src="https://github.com/user-attachments/assets/d770c770-2856-49b7-9566-e6ebac2435d2" />
+<img width="271" height="86" alt="" src="https://github.com/user-attachments/assets/d770c770-2856-49b7-9566-e6ebac2435d2" />
 
 When **Viewport Model Selection** is disabled, **Direct Model Selection** is active. In this mode, the panel displays the properties of the selected model regardless of the object selected in the viewport.  
 
@@ -21,7 +21,7 @@ If multiple models are available, you can choose which model to display from the
 
 ## Troubleshooting
 
-<img width="207" height="103" alt="Screenshot 2026-05-05 at 23 12 53" src="https://github.com/user-attachments/assets/5e8e3dec-31ac-4eff-8910-8e1643aa2f95" />
+<img width="207" height="103" alt="" src="https://github.com/user-attachments/assets/5e8e3dec-31ac-4eff-8910-8e1643aa2f95" />
 
 
 Sometimes, especially if models are manually deleted, some Armature data may become **dangling or corrupted**.  

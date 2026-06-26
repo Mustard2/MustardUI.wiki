@@ -7,6 +7,10 @@ MustardUI provides several options to quickly set up a working UI for your model
 
 The **Smart Check** function automatically evaluates the scene and applies recommended settings to make the UI functional.
 
+
+> [!WARNING]
+> Most Smart Check operations will **override existing settings**. Only use this button if you are okay with losing manually configured options.
+
 ### Categories
 
 - **Outfits/Extras/Hair Collections**: If [MustardUI Naming Convention](MustardUI-Naming-Convention) is enabled, Outfits/Extras/Hair collections are automatically added to the panel.
@@ -25,8 +29,5 @@ The Smart Check dialog includes a dedicated **Mask** section with two options:
 
 
 Some additional minor checks and automatic additions are also performed. All imported settings can be modified later in the **Configuration** menu.
-
-> [!WARNING]
-> Most Smart Check operations will **override existing settings**. Only use this button if you are okay with losing manually configured options.
 
 The same **Smart Check** button is also available in other sections of the **Configuration** panel. Those buttons only check settings for the associated panel.

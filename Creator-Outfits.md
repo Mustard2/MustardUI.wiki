@@ -109,6 +109,8 @@ Some settings are self-explanatory for individual custom properties. Some partic
 Extras are collections of objects not affected by outfit selection.  
 The same procedure for additional properties can be applied to Extras objects.
 
+The following settings are available:
+
 * **Group by Sub-collections**  
   If there are sub-collections in the Extras Collection, these will be grouped in the UI.
 

@@ -109,6 +109,12 @@ Some settings are self-explanatory for individual custom properties. Some partic
 Extras are collections of objects not affected by outfit selection.  
 The same procedure for additional properties can be applied to Extras objects.
 
+* **Group by Sub-collections**  
+  If there are sub-collections in the Extras Collection, these will be grouped in the UI.
+
+> [!TIP]
+> The **Group by Sub-collections** setting might also help to improve performance, especially in models with several Extras Objects. Instead of enabling a unique collection with several Objects (case with just one collection for Extras), the UI enables only the ones with the requested Objects.
+
 ## Mask Support
 
 Masks can be activated based on which outfit piece is visible.  

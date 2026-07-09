@@ -85,4 +85,7 @@ Even when their value is null, the Shape Keys are evaluated in Viewport. This op
 > [!NOTE]
 > This option is mutually exclusive with `Freeze Morphs` for the Custom Sections.
 
+> [!IMPORTANT]
+> This tool might decrease Viewport performance in certain cases. Make some tests before using this with the final model.
+
 ![](https://github.com/user-attachments/assets/125803c6-84d8-4d38-b42c-bddfb220e3ca)

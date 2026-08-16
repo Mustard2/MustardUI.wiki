@@ -22,7 +22,9 @@ Example [video](https://s3.gifyu.com/images/b2AXG.gif).
 
 Similar to the tool above, a jiggle cage is created, with more accuracy than the previous tool. This can be used if advanced collisions are needed, at the cost of a bigger viewport overhead.
 
-<img width="1267" height="713" alt="Screen Recording 2026-08-16 at 23 00 21" src="https://github.com/user-attachments/assets/341c4784-8d48-401e-816c-27f59ea15d8b" />
+This tool can also be used to quickly add accurate physics to any outfit.
+
+![Image](https://github.com/user-attachments/assets/341c4784-8d48-401e-816c-27f59ea15d8b)
 
 
 ## Bone Physics tool

@@ -18,7 +18,8 @@ The **Smart Check** function automatically evaluates the scene and applies recom
 - **Global Modifiers**: Detects available modifiers on Body, Outfits, or Hair and adds the corresponding global settings. For example, if the Body has a **Triangulate** modifier, it will appear as a global setting for the Body.
 - **Body Custom Properties**: Adds properties with names starting with `MustardUI Bool -` or `MustardUI Float -`.
 
-  > Note: This works only for Body Custom Properties, not for Outfits or Hair.
+> [!NOTE]
+> This works only for Body Custom Properties, not for Outfits or Hair.
 
 ### Mask
 

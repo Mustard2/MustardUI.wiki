@@ -10,8 +10,6 @@ Example [video](https://github.com/user-attachments/assets/70cbbd7c-4f6d-45e0-be
 
 Tool to quickly create a jiggle cage from the selection of vertices on edit mode. This cage might be good if no collision with the body mesh is expected, otherwise more precise solution than this tool might be preferred.
 
-Example [video](https://s3.gifyu.com/images/b2AXG.gif).
-
 > [!TIP]
 > If the direction of the pin group is inverted, try to use the opposite sign, e.g. "-Y" if you tried "+Y". If needed, you can also change the axis, e.g. "+Z" if you need the pin group to increase from up up to down.
 

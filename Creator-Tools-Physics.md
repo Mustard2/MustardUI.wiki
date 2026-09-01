@@ -4,7 +4,7 @@ Physics tools for creators are available.
 
 Create a cage around a very dense mesh, in order to get cheaper physics simulations. One notable example is the hair, from which the name of the tool.
 
-Example [video](https://s3.gifyu.com/images/b2AXy.gif).
+Example [video](https://github.com/user-attachments/assets/70cbbd7c-4f6d-45e0-be35-994a701fba07).
 
 ## Jiggle Cage tool (Quick)
 

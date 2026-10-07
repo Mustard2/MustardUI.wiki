@@ -60,7 +60,7 @@ With the Assign button as in the image, Custom properties can be assigned to Sec
 - Each property can belong to **only one section**.
 - Properties not assigned to a section appear at the top of the Model panel.
 
-### Custom Properties Panel
+## Custom Properties Panel
 
 <img align="right" src="https://github.com/user-attachments/assets/43c2732d-0a55-4900-8fab-2a9ac4f02742" width="250" alt="Custom Properties Menu"/>
 
@@ -88,7 +88,7 @@ Additional options:
 
 In this panel several settings related to single custom properties can be modified.
 
-At the bottom, it is also possible to manually modify the path of the custom property.
+At the bottom, it is also possible to manually modify the path of the custom property if **Debug** is enabled in the addon settings.
 
 > [!NOTE]
 > To apply the changes to the custom property path, rebuild the custom properties.

@@ -2,55 +2,64 @@ In this section, you can find the available Morphs and the related tools. This p
 
 - [Morphs Main Switcher](#morphs-main-switcher)
 - [Morph Panel Tools](#morph-panel-tools)
-- [Freeze Morphs](#freeze-morphs)
+- [Morph Settings](#morph-settings)
 - [Presets](#presets)
 
 <img width="242" height="141" alt="" src="https://github.com/user-attachments/assets/1d4cd2d7-97e3-455a-b205-96d0d1a1152b" />
 
 ## Morphs Main Switcher
 
-The flag button next to the **Morphs** panel name enables or disables morphs for the selected character. To use this button, you must select the character’s armature.
+The checkbox next to the **Morphs** panel name enables or disables morphs for the selected character, on any model (Diffeomorphic or not).
 
 Enabling morphs can have a significant impact on performance. It is recommended to keep morphs disabled while creating the main body animation and enable them only when working on facial animations.
 
 > [!NOTE]
-> Disabling Morphs will deactivate all morphs currently enabled on the character, but their values will not be lost. When morphs are re-enabled, the previous values will be restored. Since the face rig drives the morphs, it will not function while Morphs are disabled. If you look for a less limiting feature, consider the Freeze Morphs feature explained below.
+> Disabling Morphs will deactivate all morphs currently enabled on the character, but their values will not be lost. When morphs are re-enabled, the previous values will be restored. While disabled, the morphs can not be changed, and the face rig driving them will not work.
+>
+> The model creator can exclude some morph sections from this (e.g. face morphs), so that they keep working when the Morphs are disabled.
 
 ## Morph Panel Tools
 
-On the right side of the **Search** field in the Morphs panel, you can find several additional tools:
+At the top of the Morphs panel, you can find a **Search** field to find the morphs by name, and several additional tools:
 
 - **Filter**  
   Shows only morphs with a value different from `0`. This is useful for quickly identifying which morphs are currently active.
 
 - **Restore**  
-  Resets all morph values to `0`.
-
-- **Clear Pose**  
-  Restores the character to the rest pose. This can also be useful if character bones end up in incorrect positions after applying or importing poses and actions.
+  Resets all morph values to their default value (or to the values of the [Default Preset](#set-preset-as-default), if set).
 
 - **Settings**  
-  Opens a panel with additional Morph-related options:
+  Opens the [Morph Settings](#morph-settings) panel. It is available only when the Morphs are enabled.
 
-  - **Mute Shape Keys**  
-    When enabled, shape keys are muted when Morphs are disabled. Disable this option if you want to preserve or use shape key values while morphs are turned off. Disabling this option may slightly affect performance, but the impact is usually minimal.
+- **Presets**  
+  Opens the [Presets](#presets) panel.
 
-  - **Mute Corrective Morphs**  
-    When enabled, corrective morphs are muted when Morphs are disabled. Depending on the outfits used, disabling this option may reduce performance. If this occurs, consider removing outfits that are not used in the scene.
+## Morph Settings
 
-  - **Mute Face Controls**  
-    When enabled, face controllers (including FACS emotions) are disabled to improve performance.
+<img width="377" alt="" src="images/user-morphs.png" />
 
-    - If **Mute Face Controls** is disabled but **Mute Face Controls Bones** is enabled, performance impact will be minimal, but some bone-based controllers (such as jaw and eye controls) may not work correctly.
-    - If **Mute Face Controls Bones** is also disabled, all face controllers will function correctly, but with a higher performance cost.
+The options applied when the Morphs are disabled, and some display options:
 
-    Even with both **Mute Face Controls** and **Mute Face Controls Bones** enabled, their performance impact is generally lower than keeping all Morphs enabled.
+- **Mute Shape Keys**  
+  - **All** — mutes all the shape keys of the disabled morphs. The model goes back to its base shape, for the best performance.
+  - **Unused** — mutes only the shape keys of the disabled morphs with a null value. The model keeps its current shape: use this to keep the body shape set with the morphs while animating.
 
-## Freeze Morphs
+- **Mute Corrective Morphs**  
+  When enabled, corrective morphs are muted when Morphs are disabled. Depending on the outfits used, disabling this option may reduce performance. If this occurs, consider removing outfits that are not used in the scene.
 
-When this feature is enabled, all non-zero morphs are frozen: they remain active but their values cannot be changed. Morphs with a value of `0` are disabled. While frozen morphs continue to affect the model, none of their values can be edited.
+- **Mute Face Controls**  
+  When enabled, face controllers (including FACS emotions) are disabled to improve performance.
 
-Freezing morphs can improve performance without disabling features required by the model. For example, on Diffeomorphic models, this is useful when the body shape should remain constant during an animation: body morphs can be frozen to improve performance, while facial morphs and the face rig remain available.
+  - If **Mute Face Controls** is disabled but **Mute Face Controls Bones** is enabled, performance impact will be minimal, but some bone-based controllers (such as jaw and eye controls) may not work correctly.
+  - If **Mute Face Controls Bones** is also disabled, all face controllers will function correctly, but with a higher performance cost.
+
+  Even with both **Mute Face Controls** and **Mute Face Controls Bones** enabled, their performance impact is generally lower than keeping all Morphs enabled.
+
+- **Show Morphs Count**  
+  Shows the number of morphs matching the search in the header of each morphs section. Disabled by default, as it slows down the UI on models with many morphs.
+
+> [!NOTE]
+> **Mute Corrective Morphs** and the **Mute Face Controls** options are available only on Diffeomorphic models.
 
 ## Presets
 

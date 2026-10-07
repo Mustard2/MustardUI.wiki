@@ -13,6 +13,9 @@ The **Simplify** function can be used to disable most heavy features of the mode
 - **Affect Eevee Normals Optimization**  
   Improves performance in **Material Preview** viewport mode. For more information, see **Eevee Optimized Normals** in the Body Properties section.
 
+- **Disable Morphs**  
+  Disables the Morphs, as the [Morphs Main Switcher](User-Morphs#morphs-main-switcher). Available on all morph types.
+
 - **Disable Physics**  
   Disables all physics modifiers, including collisions.
 

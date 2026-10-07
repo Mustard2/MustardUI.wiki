@@ -31,7 +31,9 @@ Similar to the Body section, **Global Properties** allow you to quickly enable o
 ## Custom Properties
 
 Custom properties for hair work similarly to outfits.  
-See the [Outfits guide](Creator-Outfits#additional-properties) for instructions on adding and managing custom properties.
+See the [Outfits guide](Creator-Outfits#custom-properties) for instructions on adding and managing custom properties.
+
+**Actions on Switch** are also available for hair custom properties: the property value is set automatically when the hair is shown or hidden. See [Single Custom Properties Settings](Creator-Outfits#single-custom-properties-settings) for the available options.
 
 
 ## Hair Extras

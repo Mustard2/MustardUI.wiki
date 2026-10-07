@@ -26,7 +26,7 @@ The **Smart Check** function automatically evaluates the scene and applies recom
 The Smart Check dialog includes a dedicated **Mask** section with two options:
 
 - **Create Masks from Vertex Groups**: Automatically creates the Body masks by matching Body vertex groups whose names contain the **exact Outfit/Extras Object name** (use `|` to target multiple objects). For each match a **Vertex Weight Mix** modifier is added to the Body and tied to the corresponding outfit piece, and the global Mask setting is enabled. See [Mask Support](Creator-Outfits#mask-support).
-- **Optimize Mask modifiers**: Replaces existing **Mask** modifiers with **Vertex Weight Mix** modifiers. This greatly improves viewport performance when several masks are used. See [Optimization Tools](Creator-Tools-Optimization).
+- **Optimize Mask modifiers**: Replaces existing **Mask** modifiers with **Vertex Weight Mix** modifiers. This greatly improves viewport performance when several masks are used. See [Optimization Tools](Model-Toolkit-Optimization).
 
 
 Some additional minor checks and automatic additions are also performed. All imported settings can be modified later in the **Configuration** menu.

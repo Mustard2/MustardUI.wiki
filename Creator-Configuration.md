@@ -22,6 +22,7 @@ The first settings that should be set (they are compulsory) are
 Different sections are available to customize the UI
 
 *  [Quick Start](Creator-Smart-Check)
+*  [Model](Creator-Model)
 *  [Body](Creator-Body)
 *  [Outfits](Creator-Outfits)
 *  [Hair](Creator-Hair)

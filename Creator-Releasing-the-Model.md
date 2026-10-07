@@ -1,6 +1,7 @@
 ## Check-list
 
 * End the configuration (click on the End Configuration button). Do not leave a model in Configuration mode, as in some older MustardUI version this status might create issues.
+* Tell your users which MustardUI version is needed. The MustardUI version used to save the model is stored in the file: if a user opens it with an older MustardUI version, a warning asks to update MustardUI.
 
 ## Useful links for users
 

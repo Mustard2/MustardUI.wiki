@@ -2,9 +2,11 @@
 
 This guide helps developers and creators build a UI for their own models.
 
-**Documentation version: 2026.6.x**
+**Documentation version: 2026.10.x**
 
 # Content
+
+To edit models (add outfits, physics and effects, optimize them), see the [Model Toolkit](Model-Toolkit) guide.
 
 * [Installation](Installation)
 * [MustardUI Naming Convention](MustardUI-Naming-Convention)
@@ -13,6 +15,7 @@ This guide helps developers and creators build a UI for their own models.
 ### Panels
 * [Configuration Mode](Creator-Configuration)
   *  [Quick Start](Creator-Smart-Check)
+  *  [Model](Creator-Model)
   *  [Body](Creator-Body)
   *  [Outfits](Creator-Outfits)
   *  [Hair](Creator-Hair)
@@ -22,7 +25,6 @@ This guide helps developers and creators build a UI for their own models.
   *  [Morphs](Creator-Morphs)
   *  [Links](Creator-Links)
   *  [Version and Others](Creator-Version-and-Others)
-* [Creator Tools](Creator-Tools)
 
 ### Hints and others
 * [Releasing the Model](Creator-Releasing-the-Model)

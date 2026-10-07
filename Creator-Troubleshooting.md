@@ -12,7 +12,7 @@ The error is notified in both the Custom Properties list and in the single custo
 
 ## How To Solve the error
 
-- Try to Rebuild the Custom Properties (enable Developer Mode in the addon settings) or click the Fix Path button (in the Custom properties tab, in Configuration mode). Most of the paths can be fixed with this procedure.
+- Try to Rebuild the Custom Properties (enable Developer Mode in the addon settings; **Keep Current Values** restores the current values after the rebuild) or click the Fix Path button (in the Custom properties tab, in Configuration mode). Most of the paths can be fixed with this procedure.
 
 If the above operator does not work, you might want to correct the path for the remaining unfixed custom properties.
 

@@ -10,6 +10,7 @@
 ### Panels
 * [Configuration Mode](Creator-Configuration)
   *  [Quick Start](Creator-Smart-Check)
+  *  [Model](Creator-Model)
   *  [Body](Creator-Body)
   *  [Outfits](Creator-Outfits)
   *  [Hair](Creator-Hair)
@@ -19,10 +20,6 @@
   *  [Tools](Creator-Tools-Options)
   *  [Links](Creator-Links)
   *  [Version and Others](Creator-Version-and-Others)
-* [Creator Tools](Creator-Tools)
-  * [Armature Tools](Creator-Tools-Armature)
-  * [Physics Tools](Creator-Tools-Physics)
-  * [Optimization Tools](Creator-Tools-Optimization)
 
 ### Hints and others
 * [Releasing the Model](Creator-Releasing-the-Model)
@@ -38,6 +35,7 @@
 
 ### Panels
 * [Model Selection](User-Model-Selection)
+* [Model](User-Model)
 * [Body](User-Body)
 * [Morphs](User-Morphs)
 * [Outfits](User-Outfits)
@@ -45,8 +43,20 @@
 * [Armature](User-Armature)
 * [Simplify](User-Simplify)
 * [Physics](User-Physics)
+* [Tools](User-Tools)
 
 ### Hints and others
 * [Performance Issues](User-Performance)
 * [Hints](User-Hints)
 * [FAQs](User-FAQs)
+
+## [Model Toolkit](Model-Toolkit)
+
+* [Introduction](Model-Toolkit)
+* [Model Tools](Model-Toolkit-Model)
+* [Armature Tools](Model-Toolkit-Armature)
+* [Outfits Tools](Model-Toolkit-Outfits)
+* [Mesh Tools](Model-Toolkit-Mesh)
+* [Physics Tools](Model-Toolkit-Physics)
+* [Effects](Model-Toolkit-Effects)
+* [Optimization Tools](Model-Toolkit-Optimization)

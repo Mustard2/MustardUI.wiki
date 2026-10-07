@@ -22,7 +22,7 @@ If MustardUI still does not appear, try saving the model and restarting Blender.
 By default, disabling Morphs also disables shape keys to increase performance.  
 
 > [!TIP]
-> You can change this behavior by disabling the **Mute Shape Keys** setting. See the [Morphs Panel](Creator-Morphs) for details.
+> You can change this behavior setting **Mute Shape Keys** to **Unused** in the Morph Settings: the model then keeps its current shape. See [Morph Settings](User-Morphs#morph-settings) for details.
 
 ## My shape key drivers are not working when I disable the Morphs
 
@@ -46,6 +46,6 @@ If you manually enable/disable collections in the Outliner, those outfits will n
 
 ## Can I modify MustardUI myself? Even if the model has been created by someone else?
 
-Yes! The **Configuration** panel is available in **Settings** (if Maintenance Tools is enabled). Click the **UI Configuration** button to start modifying the UI.  
+Yes! Enable **Developer Tools** in the add-on settings: the **Development** panel appears, with the **UI Configuration** button to start modifying the UI.  
 
 More information is available in the [Developer Guide](Developer-Guide).

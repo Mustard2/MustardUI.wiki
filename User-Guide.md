@@ -1,6 +1,6 @@
 This User Guide explains how to use a model that ships with MustardUI.
 
-**Documentation version: 2026.6.x**
+**Documentation version: 2026.10.x**
 
 ## Showing the MustardUI panel
 
@@ -16,11 +16,14 @@ A few notes:
 
 ## Content
 
+To edit models (add outfits, physics and effects, optimize them), see the [Model Toolkit](Model-Toolkit) guide.
+
 * [Installation](Installation)
 * [Quick Setup](Quick-Setup)
 
 ### Panels
 * [Model Selection](User-Model-Selection)
+* [Model](User-Model)
 * [Body](User-Body)
 * [Morphs](User-Morphs)
 * [Outfits](User-Outfits)
@@ -28,6 +31,7 @@ A few notes:
 * [Armature](User-Armature)
 * [Simplify](User-Simplify)
 * [Physics](User-Physics)
+* [Tools](User-Tools)
 
 ### Hints and others
 * [Performance Issues](User-Performance)

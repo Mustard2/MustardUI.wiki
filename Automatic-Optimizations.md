@@ -21,7 +21,7 @@ These optimizations run automatically every time an outfit piece is shown or hid
 | Disable Heavy Modifiers on Switch | Disables Subdivision Surface, Smooth Correction and Shrinkwrap modifiers of hidden pieces (only those whose Global Property is enabled). | [Outfits → Optimization Settings](Creator-Outfits#optimization-settings) | Automatic (creator) |
 | Update Drivers on Switch | Refreshes drivers and object tags after a switch so dependent values recompute correctly. | [Outfits → Optimization Settings](Creator-Outfits#optimization-settings) | Automatic (creator) |
 | Body Mask modifiers | Enables/disables the body Mask modifiers tied to the outfit, so the body is masked only where needed. | [Outfits → Global Properties](Creator-Outfits#global-properties) / [Mask Support](Creator-Outfits#mask-support) | [Outfits panel](User-Outfits) (Mask global) |
-| Custom properties on Switch | Sets outfit custom properties flagged *Enable/Disable on Switch* to their max/default value when the piece is shown/hidden. | [Outfits → Custom Properties](Creator-Outfits#custom-properties) | Automatic (creator) |
+| Custom properties on Switch | Sets outfit and hair custom properties with *Actions on Switch* to the chosen value (Max, Min, Default or Custom) when the piece or hair is shown/hidden. | [Outfits → Custom Properties](Creator-Outfits#single-custom-properties-settings) | Automatic (creator) |
 | Armature layers | Shows/hides the armature collections (bone layers) associated with the outfit. | [Armature](Creator-Armature) | Automatic (creator) |
 
 ## Collection Exclusion
@@ -41,7 +41,7 @@ Eevee Viewport performance can be improved by enabling some options.
 
 | Optimization | What it does | Creator setup | User control |
 | --- | --- | --- | --- |
-| Eevee Optimized Normals | Switches materials to the optimized normals nodes. | [Body → Global Properties](https://github.com/Mustard2/MustardUI/wiki/Creator-Body#global-properties) | [Body panel](User-Body) |
+| Eevee Optimized Normals | Switches materials to the optimized normals nodes. | [Model → Global Properties](Creator-Model#global-properties) | [Model panel](User-Model) |
 
 ## Simplify
 
@@ -57,7 +57,7 @@ The [Simplify](User-Simplify) panel applies many optimizations at once with a si
 | Hair | Hides the Hair collection (and excludes it) and disables the global Subdivision Surface, Smooth Correction, Solidify and Particles properties. | [Tools Options](Creator-Tools-Options) | [Simplify panel](User-Simplify) |
 | Particle Systems | Disables particle system modifiers on the body and hair. | [Tools Options](Creator-Tools-Options) | [Simplify panel](User-Simplify) |
 | Armature children | Hides objects parented to the Armature (except the Body and objects already handled as outfits/hair/extras/physics) and disables their heavy modifiers (Subdivision Surface, Shrinkwrap, Smooth Correction, Solidify, Particle System, Cloth). | [Tools Options](Creator-Tools-Options) | [Simplify panel](User-Simplify) |
-| Morphs | Freezes Morphs (see below) or disables Diffeomorphic evaluation for Genesis models. | [Tools Options](Creator-Tools-Options) | [Simplify panel](User-Simplify) |
+| Morphs | Disables the Morphs (see below). | [Tools Options](Creator-Tools-Options) | [Simplify panel](User-Simplify) |
 | Physics | Disables the model's physics. | [Tools Options](Creator-Tools-Options) | [Simplify panel](User-Simplify) |
 | Globally Disable Physics | Disables Soft Body, Cloth and Collision modifiers on **all** scene objects. | [Tools Options](Creator-Tools-Options) | [Simplify panel](User-Simplify) |
 | Globally Disable Particles | Disables particle systems on **all** scene objects. | [Tools Options](Creator-Tools-Options) | [Simplify panel](User-Simplify) |
@@ -66,13 +66,20 @@ The [Simplify](User-Simplify) panel applies many optimizations at once with a si
 
 | Optimization | What it does | Creator setup | User control |
 | --- | --- | --- | --- |
-| Freeze Morphs | Mutes shape keys and drivers of frozen Morph sections. Frozen Morphs cannot be changed until unfrozen. | [Morphs → Freeze Morphs](Creator-Morphs#freeze-morphs) | [Morphs → Freeze Morphs](User-Morphs#freeze-morphs) |
-| Automatically mute null Shape Keys | Adds drivers to the shape key mute buttons so Morphs with a null value are not evaluated in the Viewport. | [Morphs → Automatically mute null Shape Keys](Creator-Morphs#automatically-mute-null-shape-keys-with-drivers) | Automatic (creator) |
-| Disable Morphs | Disables all Morphs and their drivers (Diffeomorphic models only). | [Morphs → Disable Morphs](Creator-Morphs#disable-morphs) | [Morphs Main Switcher](User-Morphs#morphs-main-switcher) |
+| Disable Morphs | Disables the Morphs of the sections that *Can Be Disabled* and their drivers, muting all their shape keys or only the unused ones (null value). Available on all morph types. | [Morphs → Disable Morphs](Creator-Morphs#disable-morphs) | [Morphs Main Switcher](User-Morphs#morphs-main-switcher) and [Morph Settings](User-Morphs#morph-settings) |
+
+## Optimization level (Experimental)
+
+With **Experimental Features** enabled in the add-on settings, an **Optimization** level can be chosen (also from the [Model Selection](User-Model-Selection#optimization-experimental) panel, if *Show Optimization in UI Panel* is enabled):
+
+- **Standard** — the standard set of optimizations, tested to work in all models.
+- **Aggressive** — stores the MustardUI settings of the models in hidden Text datablocks instead of the Armatures, so that Blender does not follow their pointers to hidden outfits. This avoids Cycles loading the textures of hidden outfits and speeds up the Viewport, but has some limitations: older MustardUI versions can not read the models saved with this option, linked or overridden models are not supported, and keyframes and drivers on MustardUI settings stop working (Morphs and Custom Properties work as intended).
+
+By default, the level is switched back to Standard at startup (*Use Standard at Startup*).
 
 ## Related manual tools
 
 Some optimizations are not automatic but can be applied on demand by the model creator. See:
 
-- [Optimization Tools](Creator-Tools-Optimization) — Optimize Modifiers, Optimize Shaders, Optimize Shape Keys, Texture Solid Mode.
-- [Clean Model tool](User-Outfits) — permanently removes unused data to make the model lighter.
+- [Optimization Tools](Model-Toolkit-Optimization) — Optimize Modifiers, Optimize Shaders, Optimize Shape Keys, Convert Images.
+- [Clean Model tool](User-Performance#clean-model-tool) — permanently removes unused data to make the model lighter.

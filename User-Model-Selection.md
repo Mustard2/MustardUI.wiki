@@ -19,15 +19,27 @@ When **Viewport Model Selection** is disabled, **Direct Model Selection** is act
 
 If multiple models are available, you can choose which model to display from the **Model Selection** panel.
 
-## Troubleshooting
+## Clean and Remove models
+
+<img width="377" alt="" src="images/user-model-selection.png" />
+
+Next to each model in the list, two buttons are available (no Developer Tools needed):
+
+- **Broom** — opens the [Clean Model tool](User-Performance#clean-model-tool), to make the model lighter.
+- **Trash** — removes the MustardUI from the model. Its options allow to delete only the UI settings, or also the model Objects and Collections (optionally including data shared with other models).
+
+> [!NOTE]
+> These tools can be used only in Direct Model Selection, on the selected model.
+
+### Troubleshooting
 
 <img width="207" height="103" alt="" src="https://github.com/user-attachments/assets/5e8e3dec-31ac-4eff-8910-8e1643aa2f95" />
 
-
-Sometimes, especially if models are manually deleted, some Armature data may become **dangling or corrupted**.  
-
-> [!NOTE]
-> The Deletion and Cleaning tools can be used only in Direct Model Selection.
+Sometimes, especially if models are manually deleted, some Armature data may become **dangling or corrupted**. These models are shown with an error icon.
 
 > [!TIP]
-> To remove a corrupted entry from the model list, click the **Broom** button. This also automatically purges all unused data from the scene.
+> To remove a corrupted entry from the model list, click the **Broom** button next to it. This also automatically purges all unused data from the scene.
+
+## Optimization (Experimental)
+
+If **Experimental Features** and **Show Optimization in UI Panel** are enabled in the add-on settings, the Optimization level (Standard or Aggressive) can be switched from this panel. See [Automatic Optimizations](Automatic-Optimizations#optimization-level-experimental).

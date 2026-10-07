@@ -9,19 +9,10 @@ In the **Body** properties, you can find all options related to the main charact
   When enabled, this option may reduce performance. Starting from Blender 3.1, enabling this option also disables GPU subdivision for the body.  
   It is recommended to keep this option disabled during production and enable it only before rendering, if needed.
 
-- **Eevee Optimized Normals**  
-  Available only in **Material Preview** and **Rendered** viewport modes when using Eevee. When enabled, this option can improve viewport performance.  
-  If disabled, the material uses Blender’s standard Normal nodes. When enabled, a custom Normal node is used to optimize Eevee viewport rendering.  
-  It is recommended to enable this option while animating if you need to use Material Preview or Rendered viewport modes, and disable it before final rendering.  
-  **Note:** When this option is disabled, the normal nodes of outfits are also switched to the custom node.
-
 - **Subdivision Surface**  
   When enabled, this option significantly reduces performance. It smooths the mesh, with higher subdivision levels resulting in smoother geometry but a greater performance impact.  
   It is recommended to enable subdivision only when checking collision details (for example, skin interaction with outfits) or for final rendering.
 
-- **Additional Properties**  
-  The remaining sections may contain additional model-specific properties, depending on how the model has been configured by its creator.
-
 > [!NOTE]
-> Some properties may be hidden unless **Advanced Options** are enabled (see the *Settings* section of the documentation). For example, shader options for most Mustard models are not available when Advanced Options are disabled.
+> The model-specific properties (e.g. shader options) and the **Eevee Optimized Normals** option are in the [Model](User-Model) panel.
 

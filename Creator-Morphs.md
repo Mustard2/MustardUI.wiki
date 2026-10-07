@@ -35,8 +35,11 @@ The procedure is the following:
 * **Customize Order or Delete Morphs**  
   When some Morphs are found, clicking on the Section on the list makes a list of Morphs appear. From that list you can re-order, rename or delete the Morphs.
 
-* (Optional) **Enable `Freeze Morphs` or `Automatically mute null Shape Keys`**
-  Enable one of these options if you are using Custom Sections (in addition to Diffeomorphic Genesis ones) to increase Viewport performance. See the sections below.
+* (Optional) **Set `Can Be Disabled`**
+  Choose whether the Morphs of the section are disabled when the user disables the Morphs. See [Disable Morphs](#disable-morphs) below.
+
+* (Optional) **Set `Hidden`**
+  Hide the section from the UI. This can be useful to use the Morphs in the list just as targets for the Disable Morphs feature.
 
 > [!NOTE]
 > If no Morph were found, check again the string and the Morph source (Shape Keys or Custom Properties). Also remember to run the Search and Add Morphs after creating the sections.
@@ -59,33 +62,17 @@ Since the Diffeomorphic support of MustardUI includes the possibility to disable
 
 Finally note that an External Morphs enable/disable button will be added near the name of the new tab. This disables all body drivers. To prevent some drivers to be disabled, insert the string `MustardUINotDisable` in the shape key name.
 
-## Morph Disable and Freezable option
+## Disable Morphs
 
-### Disable Morphs
-
-**Available**: Diffeomorphic models
-
-This operator is only available when using Diffeomorphic models. Near the Morphs panel name a button will appear to disable all Morphs and their drivers, increasing the performance of the model.
-
-### Freeze Morphs
+<img width="377" alt="" src="images/config-morphs.png" />
 
 **Available**: Generic and Diffeomorphic models
 
-When the Freezable option is active, the Morphs in this section can be disabled by Freeze Morph operator in the Morph panel. Disable this if the Morphs in the section are supposed to change during an animation (e.g. face morphs), and enable it if the Morphs in the section are supposed to keep the same value during an animaion (e.g. body Morphs).
+A switch near the Morphs panel name lets the user disable all Morphs and their drivers, increasing the performance of the model. See [Morphs Main Switcher](User-Morphs#morphs-main-switcher).
 
-By default in Diffeomorphic models, the correctives and the facial morphs are never frozen.
+Each section has a **Can Be Disabled** option (enabled by default, also for Diffeomorphic sections):
 
-> [!NOTE]
-> This option is mutually exclusive with `Automatically mute null Shape Keys (with Drivers)` for the Custom Sections.
+- If enabled, the Morphs of the section are disabled when the Morphs are disabled.
+- If disabled, the Morphs of the section and the drivers depending on them stay active. Use it for Morphs that should keep working during an animation (e.g. face morphs).
 
-### Automatically mute null Shape Keys (with Drivers)
-
-Even when their value is null, the Shape Keys are evaluated in Viewport. This option enables drivers to the Shape Keys mute buttons, to automatically mute the Shape Keys based on their value.
-
-> [!NOTE]
-> This option is mutually exclusive with `Freeze Morphs` for the Custom Sections.
-
-> [!IMPORTANT]
-> This tool might decrease Viewport performance in certain cases. Make some tests before using this with the final model.
-
-![](https://github.com/user-attachments/assets/125803c6-84d8-4d38-b42c-bddfb220e3ca)
+When the Morphs are disabled, the user can choose to mute **All** the shape keys of the disabled Morphs (the model goes back to its base shape), or only the **Unused** ones with a null value (the model keeps its current shape). See [Morph Settings](User-Morphs#morph-settings).

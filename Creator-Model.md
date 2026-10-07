@@ -64,7 +64,7 @@ Additional options:
 
 ### Custom Properties Single Property Settings
 
-<img width="641" height="321" alt="" src="https://github.com/user-attachments/assets/a973d67f-f52e-4dd4-8560-14c60c184db8" />
+<img alt="" src="https://github.com/user-attachments/assets/a973d67f-f52e-4dd4-8560-14c60c184db8" />
 
 In this panel several settings related to single custom properties can be modified.
 

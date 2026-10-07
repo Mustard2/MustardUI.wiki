@@ -5,6 +5,10 @@ Effects that can be added to the model and its outfits in a few clicks.
 > [!IMPORTANT]
 > All the effects except **Squish** require **Blender 5.2 or above**.
 
+
+***
+
+
 In the Model Toolkit, the icon on the left of each effect tells how it is made:
 
 - **Shape Key** — the effect is baked in a Shape Key.

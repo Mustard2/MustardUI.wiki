@@ -42,7 +42,7 @@ Available options:
 
 ### Custom Properties Panel
 
-<img align="right" src="https://github.com/user-attachments/assets/7d43c2aa-a434-481b-a0be-96e40a8ae3ee" width="250" alt="Custom Properties Menu"/>
+<img align="right" src="https://github.com/user-attachments/assets/43c2732d-0a55-4900-8fab-2a9ac4f02742" width="250" alt="Custom Properties Menu"/>
 
 After adding properties to MustardUI, you can modify them in the **Configuration menu**.
 
@@ -64,7 +64,7 @@ Additional options:
 
 ### Custom Properties Single Property Settings
 
-<img width="641" height="321" alt="" src="https://github.com/user-attachments/assets/4f2d9618-5e3d-4d05-9e98-65f8989c5f61" />
+<img width="641" height="321" alt="" src="https://github.com/user-attachments/assets/a973d67f-f52e-4dd4-8560-14c60c184db8" />
 
 In this panel several settings related to single custom properties can be modified.
 

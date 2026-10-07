@@ -63,9 +63,6 @@ Tool to create a cage collision from the selected object in Object mode, or from
 > [!WARNING]
 > Adding a whole body collision cage might create issues with the jiggle and other body cages, especially if those collides at frame 0 by default. It is highly suggested to create a Collection and assign it to all cages that collides with the body collision cage, as the Collision Collection in the Physics settings. In this way only the object within this collection will act as colliders. For instance, cages for thighs collides with full body collision cages, and should have a Collision Collection assigned; but a hair cage might not need a Collision Cage as in general it does not collide with the body (and if it does, it can be quickly solved with a bit of sculpting).
 
-> [!TIP]
-> The **Inflate** custom property of the Collision, Hair and Jiggle (Accurate) cages goes from -1 to 1, so the cage can also be shrunk.
-
 ## Assign Physics
 
 Assigns the physics of a preset to the selected meshes. This is the same simulation the cage tools add, on any mesh and without generating anything: it replaces the physics the meshes already have.

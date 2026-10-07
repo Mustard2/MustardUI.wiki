@@ -40,6 +40,26 @@ Available options:
 > [!TIP]
 > The minimum and maximum values given to new Float and Int properties can be set in the add-on settings (Developer Settings → **Limits of new Properties**): use the limits of the property, always 0 to 1, or a mix of the two. They can always be changed later in the property settings.
 
+## Sections
+
+<img width="232" height="298" alt="" src="https://github.com/user-attachments/assets/a932234b-5037-4ec3-8929-26a8ed9d1ee5" />
+
+Sections allow you to organize custom properties in the Model panel.
+
+It is also possible to flag a Section as Sub-Section, which will be shown in the UI accordingly. This can be done only if there is a Section above the current in the Sections list. Moving any Sub-Section above the parent Section will disable its status of Sub-Section.
+
+> [!NOTE]
+> The section box appears only if at least one additional property has been added.
+
+### Assign Custom Properties
+
+<img width="515" height="322" alt="" src="https://github.com/user-attachments/assets/45098dc7-9527-41ec-859b-56cd922b00b3" />
+
+With the Assign button as in the image, Custom properties can be assigned to Sections.
+
+- Each property can belong to **only one section**.
+- Properties not assigned to a section appear at the top of the Model panel.
+
 ### Custom Properties Panel
 
 <img align="right" src="https://github.com/user-attachments/assets/43c2732d-0a55-4900-8fab-2a9ac4f02742" width="250" alt="Custom Properties Menu"/>
@@ -91,22 +111,3 @@ This operator automatically adds properties from your materials or shape keys to
 
 The **Re-build Custom Properties** button in the Development panel (Developer Tools enabled) recreates all the custom properties and their drivers from the stored settings. With **Keep Current Values** (enabled by default) the current value of every property is restored after the rebuild; if disabled, all the properties are reset to their default value.
 
-## Sections
-
-<img width="232" height="298" alt="" src="https://github.com/user-attachments/assets/a932234b-5037-4ec3-8929-26a8ed9d1ee5" />
-
-Sections allow you to organize custom properties in the Model panel.
-
-It is also possible to flag a Section as Sub-Section, which will be shown in the UI accordingly. This can be done only if there is a Section above the current in the Sections list. Moving any Sub-Section above the parent Section will disable its status of Sub-Section.
-
-> [!NOTE]
-> The section box appears only if at least one additional property has been added.
-
-### Assign Custom Properties
-
-<img width="515" height="322" alt="" src="https://github.com/user-attachments/assets/45098dc7-9527-41ec-859b-56cd922b00b3" />
-
-With the Assign button as in the image, Custom properties can be assigned to Sections.
-
-- Each property can belong to **only one section**.
-- Properties not assigned to a section appear at the top of the Model panel.

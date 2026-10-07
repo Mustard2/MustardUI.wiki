@@ -18,7 +18,7 @@ Global Properties add buttons to the user UI that switch on/off settings affecti
 
 ## Custom Properties
 
-<img align="right" src="https://github.com/user-attachments/assets/cc6255b6-bf94-48a4-bea0-b4c6e4cd3642" width="250" alt="Custom Properties Menu"/>
+<img align="right" src="https://github.com/user-attachments/assets/ea29d627-06a9-4919-890c-12ec83d23393" width="250" alt="Custom Properties Menu"/>
 
 You can add **Custom Properties** to the Model panel. To do this:
 

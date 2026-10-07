@@ -13,7 +13,7 @@ MustardUI is a Blender extension that gives human models a clean, easy-to-use in
 * **Morphs support**: add morphs to any model, with dedicated support for Diffeomorphic Daz models.
 * **Automatic optimization**: as you use the UI, modifiers, shape keys, drivers and collections are toggled and muted for you to keep the Viewport fast.
 * **Custom Simplify**: disable modifiers and settings that slow down the viewport in one click.
-* **Creator tools**: add physics and optimize your model in a few clicks.
+* **Model Toolkit**: add outfits, physics and effects, transfer shape keys and weights, and optimize your model in a few clicks.
 * ...and much more.
 
 <div style="display: flex; gap: 10px;">
@@ -31,6 +31,7 @@ There are two supported ways to install the add-on:
 ## Configuration and Tutorial
 
 - Building a UI for your model? Follow the [Developer Guide](https://github.com/Mustard2/MustardUI/wiki/Developer-Guide).
+- Editing a model (outfits, physics, effects, optimizations)? See the [Model Toolkit](https://github.com/Mustard2/MustardUI/wiki/Model-Toolkit) guide.
 - Using a model? See the [tutorial](https://mustard3d.eu/documentation/#mustardui-and-tools) (MustardUI section).
 
 ## Feedback

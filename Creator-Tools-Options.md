@@ -1,4 +1,4 @@
-<img width="377" alt="" src="images/config-tools.png" />
+<img width="377" alt="" src="https://raw.githubusercontent.com/wiki/Mustard2/MustardUI/images/config-tools.png" />
 
 ## Tools Options
 

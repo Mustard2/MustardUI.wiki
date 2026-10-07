@@ -1,4 +1,4 @@
-<img width="377" alt="" src="images/user-model.png" />
+<img width="377" alt="" src="https://raw.githubusercontent.com/wiki/Mustard2/MustardUI/images/user-model.png" />
 
 The **Model** panel contains the settings affecting the whole model, and the model-specific properties added by its creator.
 

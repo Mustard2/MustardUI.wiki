@@ -64,7 +64,7 @@ Finally note that an External Morphs enable/disable button will be added near th
 
 ## Disable Morphs
 
-<img width="377" alt="" src="images/config-morphs.png" />
+<img width="377" alt="" src="https://raw.githubusercontent.com/wiki/Mustard2/MustardUI/images/config-morphs.png" />
 
 **Available**: Generic and Diffeomorphic models
 

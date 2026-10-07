@@ -1,4 +1,4 @@
-<img width="377" alt="" src="images/model-toolkit-outfits.png" />
+<img width="377" alt="" src="https://raw.githubusercontent.com/wiki/Mustard2/MustardUI/images/model-toolkit-outfits.png" />
 
 Tools to add, share and fit outfits on a model.
 

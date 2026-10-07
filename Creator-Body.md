@@ -1,4 +1,4 @@
-<img width="377" alt="" src="images/config-body.png" />
+<img width="377" alt="" src="https://raw.githubusercontent.com/wiki/Mustard2/MustardUI/images/config-body.png" />
 
 The Body panel contains the settings related to the main character mesh.
 

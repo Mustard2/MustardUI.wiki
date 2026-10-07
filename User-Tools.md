@@ -2,7 +2,7 @@ The **Tools** panel contains tools to quickly animate the model. Each tool is av
 
 ## Lip Sync
 
-<img width="377" alt="" src="images/user-tools-lipsync.png" />
+<img width="377" alt="" src="https://raw.githubusercontent.com/wiki/Mustard2/MustardUI/images/user-tools-lipsync.png" />
 
 Creates a viseme lip sync animation for the model mouth.
 

@@ -1,4 +1,4 @@
-<img width="377" alt="" src="images/model-toolkit-effects.png" />
+<img width="377" alt="" src="https://raw.githubusercontent.com/wiki/Mustard2/MustardUI/images/model-toolkit-effects.png" />
 
 Effects that can be added to the model and its outfits in a few clicks.
 

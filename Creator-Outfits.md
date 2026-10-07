@@ -81,7 +81,7 @@ When an outfit is selected in the list, a **Hair** can be assigned to it: the Ha
 
 ## Thumbnails
 
-<img width="377" alt="" src="images/config-outfits.png" />
+<img width="377" alt="" src="https://raw.githubusercontent.com/wiki/Mustard2/MustardUI/images/config-outfits.png" />
 
 The **Outfits List** setting chooses how the Outfits list is shown to the user:
 

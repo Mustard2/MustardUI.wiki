@@ -1,4 +1,4 @@
-<img width="377" alt="" src="images/config-model.png" />
+<img width="377" alt="" src="https://raw.githubusercontent.com/wiki/Mustard2/MustardUI/images/config-model.png" />
 
 The **Model** panel contains the model-wide settings and the **Custom Properties** of the model, organized in **Sections**. Custom Properties can point to anything in the model (body, outfits, materials, other objects), not only to the Body.
 

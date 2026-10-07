@@ -1,4 +1,4 @@
-<img width="377" alt="" src="images/model-toolkit-armature.png" />
+<img width="377" alt="" src="https://raw.githubusercontent.com/wiki/Mustard2/MustardUI/images/model-toolkit-armature.png" />
 
 Armature tools for creators are available.
 

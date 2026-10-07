@@ -1,4 +1,4 @@
-<img width="377" alt="" src="images/model-toolkit-model.png" />
+<img width="377" alt="" src="https://raw.githubusercontent.com/wiki/Mustard2/MustardUI/images/model-toolkit-model.png" />
 
 Tools to rename the model and its data. This section is shown only for a MustardUI model in [Configuration mode](Creator-Configuration).
 

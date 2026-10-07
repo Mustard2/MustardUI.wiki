@@ -36,7 +36,7 @@ At the top of the Morphs panel, you can find a **Search** field to find the morp
 
 ## Morph Settings
 
-<img width="377" alt="" src="images/user-morphs.png" />
+<img width="377" alt="" src="https://raw.githubusercontent.com/wiki/Mustard2/MustardUI/images/user-morphs.png" />
 
 The options applied when the Morphs are disabled, and some display options:
 

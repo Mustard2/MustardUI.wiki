@@ -1,4 +1,4 @@
-<img width="377" alt="" src="images/model-toolkit-optimization.png" />
+<img width="377" alt="" src="https://raw.githubusercontent.com/wiki/Mustard2/MustardUI/images/model-toolkit-optimization.png" />
 
 Tools to make the model lighter. This section is shown only for a MustardUI model in [Configuration mode](Creator-Configuration).
 

@@ -21,7 +21,7 @@ If multiple models are available, you can choose which model to display from the
 
 ## Clean and Remove models
 
-<img width="377" alt="" src="images/user-model-selection.png" />
+<img width="377" alt="" src="https://raw.githubusercontent.com/wiki/Mustard2/MustardUI/images/user-model-selection.png" />
 
 Next to each model in the list, two buttons are available (no Developer Tools needed):
 

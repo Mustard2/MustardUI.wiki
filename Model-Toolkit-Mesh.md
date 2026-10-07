@@ -1,4 +1,4 @@
-<img width="377" alt="" src="images/model-toolkit-mesh.png" />
+<img width="377" alt="" src="https://raw.githubusercontent.com/wiki/Mustard2/MustardUI/images/model-toolkit-mesh.png" />
 
 Tools to transfer and edit Shape Keys and Vertex Groups between meshes.
 

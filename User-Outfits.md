@@ -1,4 +1,4 @@
-<img width="377" alt="" src="images/user-outfits.png" />
+<img width="377" alt="" src="https://raw.githubusercontent.com/wiki/Mustard2/MustardUI/images/user-outfits.png" />
 
 In this section, you can change outfits and their properties (both global and outfit-specific).  
 On the left of the Outfits panel name, a main switcher to enable/disable all Outfits is available.

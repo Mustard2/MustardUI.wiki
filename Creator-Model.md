@@ -42,7 +42,7 @@ Available options:
 
 ### Custom Properties Panel
 
-<img align="right" src="https://i.ibb.co/wrnG5QG/custom-props-settings-body.png" width="250" alt="Custom Properties Menu"/>
+<img align="right" src="https://github.com/user-attachments/assets/5f330d1e-b743-43c7-bc2c-0d0ec6dcd5f2" width="250" alt="Custom Properties Menu"/>
 
 After adding properties to MustardUI, you can modify them in the **Configuration menu**.
 

@@ -82,6 +82,9 @@ Additional options:
 > [!NOTE]
 > Properties without a Section are shown at the top of the Model panel, in a **Properties** box. They are not considered an error.
 
+> [!WARNING]
+> If some custom properties show a Warning icon, it might be that the paths are corrupted. Please check the [Troubleshooting guide](https://github.com/Mustard2/MustardUI/wiki/Creator-Troubleshooting#custom-properties-error) to solve these issues.
+
 ### Custom Properties Single Property Settings
 
 <img width="464" height="339" alt="Screenshot 2026-10-08 at 00 48 50" src="https://github.com/user-attachments/assets/13c49682-8ab1-4e30-b31e-bebc2d7f1d20" />
@@ -92,9 +95,6 @@ At the bottom, it is also possible to manually modify the path of the custom pro
 
 > [!NOTE]
 > To apply the changes to the custom property path, rebuild the custom properties.
-
-> [!WARNING]
-> If some custom properties show a Warning icon, it might be that the paths are corrupted. Please check the [Troubleshooting guide](https://github.com/Mustard2/MustardUI/wiki/Creator-Troubleshooting#custom-properties-error) to solve these issues.
 
 ### Custom Properties Smart Check
 

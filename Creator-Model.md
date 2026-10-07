@@ -64,7 +64,7 @@ Additional options:
 
 ### Custom Properties Single Property Settings
 
-<img alt="" src="https://github.com/user-attachments/assets/a973d67f-f52e-4dd4-8560-14c60c184db8" />
+<img width="464" height="339" alt="Screenshot 2026-10-08 at 00 48 50" src="https://github.com/user-attachments/assets/13c49682-8ab1-4e30-b31e-bebc2d7f1d20" />
 
 In this panel several settings related to single custom properties can be modified.
 

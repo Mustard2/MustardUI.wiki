@@ -62,7 +62,7 @@ With the Assign button as in the image, Custom properties can be assigned to Sec
 
 ## Custom Properties Panel
 
-<img align="right" src="https://github.com/user-attachments/assets/43c2732d-0a55-4900-8fab-2a9ac4f02742" width="250" alt="Custom Properties Menu"/>
+<img width="381" height="302" alt="Screenshot 2026-10-08 at 00 46 38" src="https://github.com/user-attachments/assets/e16be23a-7fd2-436e-a6fe-3e98aae0a3f2" />
 
 After adding properties to MustardUI, you can modify them in the **Configuration menu**.
 

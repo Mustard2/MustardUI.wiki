@@ -93,6 +93,9 @@ At the bottom, it is also possible to manually modify the path of the custom pro
 > [!NOTE]
 > To apply the changes to the custom property path, rebuild the custom properties.
 
+> [!WARNING]
+> If some custom properties show a Warning icon, it might be that the paths are corrupted. Please check the [https://github.com/Mustard2/MustardUI/wiki/Creator-Troubleshooting#custom-properties-error](Troubleshooting guide) to solve these issues.
+
 ### Custom Properties Smart Check
 
 This operator automatically adds properties from your materials or shape keys to the UI.

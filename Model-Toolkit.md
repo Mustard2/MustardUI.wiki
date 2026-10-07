@@ -17,13 +17,13 @@ The Model Toolkit is not reserved to creators: users can also use it on any mode
 
 ## Sections
 
-* [Model Tools](Model-Toolkit-Model) — Rename Model, Enforce Naming on Data, Rename Image Nodes.
-* [Armature Tools](Model-Toolkit-Armature) — IK Spline, Face Controller.
-* [Outfits Tools](Model-Toolkit-Outfits) — Add Outfit, Add Outfit from File, Export Outfits, Fit to Body.
-* [Mesh Tools](Model-Toolkit-Mesh) — Transfer Shape Keys, Link Shape Keys, Smooth Shape Key, Transfer Vertex Groups, Select Solid Preview Texture.
-* [Physics Tools](Model-Toolkit-Physics) — Jiggle Cages, Hair Cage, Accessory Physics, Bone Physics, Collision Cage and Assign Physics.
+* [Model](Model-Toolkit-Model) — Rename Model, Enforce Naming on Data, Rename Image Nodes.
+* [Armature](Model-Toolkit-Armature) — IK Spline, Face Controller.
+* [Outfits](Model-Toolkit-Outfits) — Add Outfit, Add Outfit from File, Export Outfits, Fit to Body.
+* [Mesh](Model-Toolkit-Mesh) — Transfer Shape Keys, Link Shape Keys, Smooth Shape Key, Transfer Vertex Groups, Select Solid Preview Texture.
+* [Physics](Model-Toolkit-Physics) — Jiggle Cages, Hair Cage, Accessory Physics, Bone Physics, Collision Cage and Assign Physics.
 * [Effects](Model-Toolkit-Effects) — Squish, Ripple, Sticky Strands, Disintegration, Hex Dissolve, Rope, Tape and Fireball.
-* [Optimization Tools](Model-Toolkit-Optimization) — Optimize Modifiers, Optimize Shaders, Optimize Shape Keys, Convert Images.
+* [Optimization](Model-Toolkit-Optimization) — Optimize Modifiers, Optimize Shaders, Optimize Shape Keys, Convert Images.
 
 ## Live preview tools
 
